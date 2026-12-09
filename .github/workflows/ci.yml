@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  # By hand ("Run workflow"): this also runs the click-through in a private repository, to prove
+  # it there before a release is copied to the public one.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -46,9 +49,9 @@ jobs:
 
   # The whole app clicked through in Chrome, with stand-ins for the AI programs (about 7 minutes).
   # Only once the repository is public (there these minutes are free; a private repository has a
-  # monthly allowance that the release itself needs).
+  # monthly allowance that the release itself needs), or when the workflow is started by hand.
   click-through:
-    if: github.event.repository.private == false
+    if: github.event.repository.private == false || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:

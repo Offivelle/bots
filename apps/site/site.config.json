@@ -5,5 +5,7 @@
   "github": "https://github.com/Offivelle/bots",
   "email": "hello@offivelle.com",
   "windows": "yes",
-  "linux": "yes"
+  "linux": "yes",
+  "cluster": "yes",
+  "clusterDocs": "https://github.com/Offivelle/cluster"
 }

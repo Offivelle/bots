@@ -10,8 +10,6 @@ Offivelle Cluster is the makers' own free app for local AI on Macs with an Apple
 
 It is free and nothing leaves your Macs. As with Ollama, there is **no web research** for a bot on Cluster, and a small helper program (Codex, about 130 MB, no account) lets the model use tools.
 
-> **Note:** The makers' website says Offivelle Cluster is still being built. If its installer is not online yet, the app tells you: "Offivelle Cluster can't be downloaded yet — it is not online." Ollama works in the meantime. See [Ollama](ollama.html).
-
 ## Found by itself
 
 Offivelle Bots looks for Cluster on your Mac (it answers at `127.0.0.1:7420`). If it is installed and running, the **Offivelle Cluster** card shows it as found. Under **Free local AI apps on this computer** in the first-run setup you see the same: "Found, running", "Found, not running" or "Not installed".
@@ -59,6 +57,8 @@ Cluster can link Macs with a Thunderbolt cable, so they work as one and run mode
 
 ## If it does not work
 
+- "Offivelle Cluster can't be downloaded yet — it is not online": the app did not find Cluster's installer on the makers' site. Try again later. Ollama works in the meantime: see [Ollama](ollama.html).
 - "Offivelle Cluster is not running": start it from its icon in the menu bar.
+- "Offivelle Cluster is not running", but its icon is in the menu bar: Offivelle Bots 0.2.0 gave Cluster too little time to answer, which showed while one of your linked Macs was switched off. Update Offivelle Bots to 0.2.1 or newer: it updates itself when you quit and open it again, or press **Check for updates** in Settings (see [Settings](settings.html)). Until then, send your message again. It also helps to update Offivelle Cluster: run its install line from [offivelle.com/cluster](https://offivelle.com/cluster.html) again. Your models stay where they are.
 - "Offivelle Cluster has no model yet": download one in Settings → Brains.
 - To compare all choices: [Choosing an AI](choosing-an-ai.html).

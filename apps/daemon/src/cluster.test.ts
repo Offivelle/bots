@@ -49,7 +49,11 @@ async function serve(handle: (req: IncomingMessage, res: ServerResponse, body: s
  * A stand-in Cluster with these models on two Macs: this one (24 GB, 10 free) and a Studio
  * (32 GB, 29 free). POST /api/install adds the model after a few job reports, on the Mac it names.
  */
-async function fakeCluster(models: Array<{ id: string; owned_by?: string }>, opts: { fail?: string } = {}) {
+async function fakeCluster(
+  models: Array<{ id: string; owned_by?: string }>,
+  /** `slowMs`: its lists take this long, as when it waits for a linked Mac that is switched off. */
+  opts: { fail?: string; slowMs?: number } = {},
+) {
   const installs: Array<{ link: string; node?: string }> = [];
   let polls = 0;
   const STUDIO = 'http://studio.local:7420';
@@ -67,7 +71,7 @@ async function fakeCluster(models: Array<{ id: string; owned_by?: string }>, opt
       error: done && opts.fail ? opts.fail : null,
     };
   };
-  const url = await serve((req, res, body) => {
+  const answer = (req: IncomingMessage, res: ServerResponse, body: string) => {
     res.setHeader('content-type', 'application/json');
     const onStudio = !!installs.at(-1)?.node;
     if (req.url === '/v1/models') {
@@ -108,9 +112,21 @@ async function fakeCluster(models: Array<{ id: string; owned_by?: string }>, opt
       res.statusCode = 404;
       res.end('{}');
     }
+  };
+  // How many of its slow lists were being waited for at the same moment, at most.
+  let waiting = 0;
+  let atOnce = 0;
+  const url = await serve((req, res, body) => {
+    if (opts.slowMs && (req.url === '/v1/models' || req.url === '/api/cluster')) {
+      atOnce = Math.max(atOnce, ++waiting);
+      setTimeout(() => {
+        waiting--;
+        answer(req, res, body);
+      }, opts.slowMs);
+    } else answer(req, res, body);
   });
   process.env.OFFIVELLE_CLUSTER_URL = url;
-  return { url, installs, STUDIO };
+  return { url, installs, STUDIO, atOnce: () => atOnce };
 }
 
 async function finished(setup: Setup, job: SetupJob): Promise<SetupJob> {
@@ -151,6 +167,21 @@ describe('finding Offivelle Cluster', () => {
 
   it('nothing answering: not running', async () => {
     expect((await clusterInfo(true)).running).toBe(false);
+  });
+
+  // Measured on 9 December 2026: while a linked Mac is switched off, Cluster takes 5 seconds for
+  // its model list and for its list of Macs (it waits for that Mac). It is running all the same;
+  // the first release gave it 1.5 seconds and then told the owner it was not running.
+  it('slow to answer because a linked Mac is off: still running, with its models and Macs', async () => {
+    const cluster = await fakeCluster([{ id: 'mlx-community/Qwen3-8B-4bit', owned_by: 'This Mac' }], {
+      slowMs: 1800,
+    });
+    const info = await clusterInfo(true);
+    expect(info.running).toBe(true);
+    expect(info.models).toEqual([{ id: 'mlx-community/Qwen3-8B-4bit', mac: 'This Mac' }]);
+    expect(info.macs?.map((m) => m.name)).toEqual(['Studio', 'This Mac']);
+    // Both lists were asked for together: one after the other would double what the owner waits.
+    expect(cluster.atOnce()).toBe(2);
   });
 
   it("keeps a bot's own model when Cluster still has it, else picks one made for tools", () => {
@@ -284,6 +315,28 @@ describe.skipIf(process.platform === 'win32')('installing Offivelle Cluster with
     expect(job.status).toBe('failed');
     expect(job.error).toContain('not Offivelle Cluster’s installer');
     expect(readdirSync(tmp())).toEqual([]);
+  });
+
+  // What Cluster's installer prints, word for word, on a Mac without Apple's Command Line Tools
+  // (most Macs that were never used for programming): it opens Apple's own window and stops.
+  it('a Mac without Apple’s developer tools: says to click Install there, then Try again', async () => {
+    const site = await serve((_req, res) =>
+      res.end(
+        [
+          '#!/bin/sh',
+          "printf '\\nOffivelle Cluster could not be installed: %s\\n' \"this Mac first needs Apple's developer tools (free, about 1 GB). A macOS window has opened:",
+          'click Install, wait for it to finish (a few minutes), then paste the same line again."',
+          'exit 1',
+          '',
+        ].join('\n'),
+      ),
+    );
+    const setup = new Setup({ clusterInstallUrl: `${site}/install.sh` });
+    const job = await finished(setup, setup.installCluster());
+    expect(job.status).toBe('failed');
+    expect(job.error).toBe(
+      'Apple’s installer for its Command Line Tools opened. Click Install in that window, wait until it finishes, then press Try again.',
+    );
   });
 });
 

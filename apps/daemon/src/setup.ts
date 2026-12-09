@@ -461,8 +461,13 @@ export class Setup {
           await this.exec(job.id, ['/bin/sh', script], log, 45 * 60_000);
         } catch (err) {
           const why = (err as Error).message;
-          // Without Apple's Command Line Tools the installer opens Apple's own installer and stops.
-          if (/command line tools|xcode-select/i.test(`${why}\n${job.lines.join('\n')}`))
+          // Without Apple's Command Line Tools the installer opens Apple's own installer and stops
+          // (it calls them "Apple's developer tools"; its last line alone would read as half a sentence).
+          if (
+            /command line tools|xcode-select|needs Apple.s developer tools/i.test(
+              `${why}\n${job.lines.join('\n')}`,
+            )
+          )
             throw new Error(
               'Apple’s installer for its Command Line Tools opened. Click Install in that window, wait until it finishes, then press Try again.',
             );

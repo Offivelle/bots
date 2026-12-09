@@ -24,7 +24,7 @@
         "Models from Hugging Face that fit your Mac",
         "Mac with an Apple chip only"
       ],
-      "ready": false,
+      "ready": true,
       "button": "See Offivelle Cluster"
     }
   ]

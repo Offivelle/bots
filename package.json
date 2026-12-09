@@ -1,6 +1,6 @@
 {
   "name": "offivelle",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "Apache-2.0",
   "private": true,
   "description": "A living 3D world where your AI agents do real work — local-first, open source.",
@@ -37,7 +37,7 @@
     "check:languages": "tsx scripts/check-languages.ts",
     "logo:icons": "tsx scripts/logo-icons.ts",
     "site:build": "tsx apps/site/build.ts",
-    "site:deploy": "pnpm site:build && npx -y wrangler deploy --config apps/site/wrangler.jsonc",
+    "site:deploy": "tsx apps/site/deploy.ts",
     "site:preview": "tsx apps/site/serve.ts",
     "site:stills": "tsx apps/site/capture.ts",
     "launch:capture": "tsx launch/capture.ts",

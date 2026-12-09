@@ -175,14 +175,18 @@ jobs:
           # into words, or nothing starts at all.
           perl -e 'alarm 180; exec { $ARGV[0] } @ARGV or die "could not start $ARGV[0]: $!\n"' "release/mac-arm64/Offivelle Bots.app/Contents/MacOS/Offivelle Bots" || true
           { test -s "$OFFIVELLE_SMOKE" && grep -q '"connection":"live"' "$OFFIVELLE_SMOKE.json"; } || { echo "::error::The app didn't open its window and connect. Its log:"; cat "$OFFIVELLE_SMOKE.json" 2>/dev/null || true; tail -n 80 ~/Library/Logs/*/daemon.log || true; exit 1; }
-      # Where Rosetta is installed, the Intel build runs too.
+      # Where Rosetta is installed, the Intel build runs too. Rosetta first translates the whole app,
+      # and how long that takes depends on the machine GitHub hands out: the step took 2.5 minutes
+      # for 0.2.0, 3.6 on 1 December 2026, and for 0.2.1 the app needed 2 minutes just to start,
+      # so a limit of 4 stopped it shortly before its picture (it had started its service). The
+      # limit is there for an app that hangs, not to time a slow machine.
       - name: Smoke test the Intel build (Rosetta)
         working-directory: apps/desktop
         run: |
           if ! arch -x86_64 /usr/bin/true 2>/dev/null; then echo "No Rosetta on this runner: skipped"; exit 0; fi
           export OFFIVELLE_HOME="$RUNNER_TEMP/offivelle-home-x64" OFFIVELLE_VAULT="$RUNNER_TEMP/offivelle-vault-x64"
           export OFFIVELLE_DAEMON_PORT=7560 OFFIVELLE_SMOKE="$RUNNER_TEMP/smoke-x64.png" OFFIVELLE_SMOKE_WAIT=20000
-          perl -e 'alarm 240; exec { $ARGV[0] } @ARGV or die "could not start $ARGV[0]: $!\n"' "release/mac/Offivelle Bots.app/Contents/MacOS/Offivelle Bots" || true
+          perl -e 'alarm 600; exec { $ARGV[0] } @ARGV or die "could not start $ARGV[0]: $!\n"' "release/mac/Offivelle Bots.app/Contents/MacOS/Offivelle Bots" || true
           { test -s "$OFFIVELLE_SMOKE" && grep -q '"connection":"live"' "$OFFIVELLE_SMOKE.json"; } || { echo "::error::The Intel app didn't open its window and connect. Its log:"; cat "$OFFIVELLE_SMOKE.json" 2>/dev/null || true; tail -n 80 ~/Library/Logs/*/daemon.log || true; exit 1; }
       # And it is really Intel inside (app, helpers, database), whether or not it could run here.
       - name: The Intel build is Intel

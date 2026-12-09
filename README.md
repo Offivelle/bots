@@ -22,9 +22,9 @@ the AI is really doing. In Offivelle Bots you run a small company of AI bots, le
   waits for your OK. One switch stops everyone.
 - **Use the AI you already have.** Your own ChatGPT or Claude plan, through those companies'
   official programs (Codex, Claude Code), or free models on your own computer through
-  [Ollama](https://ollama.com). ([Offivelle Cluster](https://offivelle.com/cluster.html), for
-  Macs with an Apple chip, is being built.) The app never sees your password and sells no AI
-  credits.
+  [Ollama](https://ollama.com) or, on Macs with an Apple chip, our own
+  [Offivelle Cluster](https://offivelle.com/cluster.html). The app never sees your password and
+  sells no AI credits.
 - **Keep your work at home.** Your company, files and memory stay on your computer, as plain
   notes in a folder you own. Nothing is sent to Offivelle unless you say yes
   ([exactly what](docs/privacy.md)).

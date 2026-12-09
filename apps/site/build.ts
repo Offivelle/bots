@@ -11,6 +11,9 @@
  *   email      a contact address
  *   windows, linux  "yes" once the downloads host has that system's files (release.yml puts them
  *              there); until then the download page says that version is being tested
+ *   cluster    "yes" once the website offers Offivelle Cluster's installer at <url>/cluster/ (deploy.ts
+ *              puts it there); until then, and in a build with no such files and no "yes", its page
+ *              says it is being built
  *   clusterDocs  Offivelle Cluster's documentation (its repository's docs for now)
  * An empty value hides what needs it: <!--if:downloads-->…<!--else-->…<!--end-->.
  *
@@ -88,7 +91,7 @@ const productCards = products
   .join('\n        ');
 
 type Config = Record<
-  'url' | 'downloads' | 'demo' | 'github' | 'email' | 'windows' | 'linux' | 'clusterDocs',
+  'url' | 'downloads' | 'demo' | 'github' | 'email' | 'windows' | 'linux' | 'cluster' | 'clusterDocs',
   string
 >;
 const file = JSON.parse(readFileSync(join(ROOT, 'site.config.json'), 'utf8')) as Partial<Config> &
@@ -102,6 +105,8 @@ const config: Config & { year: string; install: string; clusterInstall: string }
   // "yes" once that system's first release is on the downloads host; empty shows "being tested".
   windows: process.env.SITE_WINDOWS ?? file.windows ?? '',
   linux: process.env.SITE_LINUX ?? file.linux ?? '',
+  // "yes" once the website offers Offivelle Cluster's installer (deploy.ts keeps it there).
+  cluster: process.env.SITE_CLUSTER ?? file.cluster ?? '',
   // Offivelle Cluster's documentation (its repository's docs for now); empty hides the link.
   clusterDocs: process.env.SITE_CLUSTER_DOCS ?? file.clusterDocs ?? '',
   year: String(new Date().getFullYear()),
@@ -110,7 +115,9 @@ const config: Config & { year: string; install: string; clusterInstall: string }
 };
 config.install = config.downloads && existsSync(INSTALL) ? 'yes' : '';
 const cluster = clusterFiles(CLUSTER_DIR);
-config.clusterInstall = cluster.length ? 'yes' : '';
+// The install line shows when this build holds the installer, or when the website is said to offer
+// it (a preview build holds no such files; `pnpm site:deploy` never publishes without them).
+config.clusterInstall = cluster.length || config.cluster === 'yes' ? 'yes' : '';
 
 const part = (name: string) => readFileSync(join(SRC, `_${name}.html`), 'utf8');
 
@@ -295,5 +302,6 @@ for (const name of readdirSync(office)) code += statSync(join(office, name)).siz
 console.log(
   `· site → ${OUT} (media ${(bytes / 1e6).toFixed(1)} MB, office code ${(code / 1e6).toFixed(1)} MB, ` +
     `office files ${(assets.bytes / 1e6).toFixed(1)} MB)` +
-    `${config.downloads ? '' : ' · downloads: "opening soon"'}${config.demo ? '' : ' · no demo link'}`,
+    `${config.downloads ? '' : ' · downloads: "opening soon"'}${config.demo ? '' : ' · no demo link'}` +
+    `${config.clusterInstall && !cluster.length ? ' · without Cluster’s install files (a preview: pnpm site:deploy adds them)' : ''}`,
 );

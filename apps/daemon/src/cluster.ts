@@ -51,6 +51,16 @@ export interface ClusterInfo {
 /** Models that only turn text into numbers (search), which no bot can think with. */
 const NOT_FOR_TALKING = /embed|rerank|whisper|tts|kokoro|flux|diffusion/i;
 
+/**
+ * How long Cluster gets to answer one of its lists. It asks the owner's other Macs first: its
+ * first release waited about 5 seconds for one that was switched off, and the next one still takes
+ * over a second now and then (both measured on 9 December 2026). Offivelle Bots 0.2.0 gave it 1.5
+ * seconds and then told the owner "Offivelle Cluster is not running" while it was. When nothing
+ * listens on its port the answer is "no" at once, so this wait is only spent on a Cluster that is
+ * there.
+ */
+const ANSWER_MS = 10_000;
+
 let cache: { at: number; key: string; info: ClusterInfo } | null = null;
 
 export async function clusterInfo(fresh = false): Promise<ClusterInfo> {
@@ -66,8 +76,11 @@ export async function clusterInfo(fresh = false): Promise<ClusterInfo> {
       !!onPath('orchard'));
   let info: ClusterInfo = { supported, installed, running: false, models: [] };
   if (supported || process.env.OFFIVELLE_CLUSTER_URL) {
+    // Its Macs are asked for at the same moment as its models: each list can wait for the same Mac
+    // that is switched off, and one after the other would double what the owner waits.
+    const macsSoon = clusterMacs();
     try {
-      const res = await fetch(`${clusterUrl()}/v1/models`, { signal: AbortSignal.timeout(1500) });
+      const res = await fetch(`${clusterUrl()}/v1/models`, { signal: AbortSignal.timeout(ANSWER_MS) });
       const body = (await res.json()) as {
         object?: string;
         data?: Array<{ id?: unknown; owned_by?: unknown }>;
@@ -79,7 +92,7 @@ export async function clusterInfo(fresh = false): Promise<ClusterInfo> {
           .filter((m) => !NOT_FOR_TALKING.test(m.id))
           .map((m) => ({ id: m.id, ...(typeof m.owned_by === 'string' ? { mac: m.owned_by } : {}) }));
         info = { supported, installed: true, running: true, models };
-        const macs = await clusterMacs();
+        const macs = await macsSoon;
         if (macs.length) info.macs = macs;
         const best = pickClusterModel(info);
         if (best) info.best = best;
@@ -95,7 +108,7 @@ export async function clusterInfo(fresh = false): Promise<ClusterInfo> {
 /** The owner's Macs in Cluster, most free memory first (empty when Cluster doesn't say). */
 async function clusterMacs(): Promise<ClusterMac[]> {
   try {
-    const res = await fetch(`${clusterUrl()}/api/cluster`, { signal: AbortSignal.timeout(1500) });
+    const res = await fetch(`${clusterUrl()}/api/cluster`, { signal: AbortSignal.timeout(ANSWER_MS) });
     const body = (await res.json()) as {
       nodes?: Array<{
         url?: string | null;
