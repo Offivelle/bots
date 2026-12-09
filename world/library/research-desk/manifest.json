@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "offivelle.research-desk",
+  "name": "Research desk",
+  "version": "1.0.0",
+  "kind": "template",
+  "summary": "Market, competitor and general research with sources: three researchers and a weekly research digest.",
+  "description": "Opens Research and hires a market researcher, a competitive analyst and a research analyst. They answer with sources, keep findings in company memory, and a script (no AI) sends a weekly digest of what they found.",
+  "publisher": {
+    "name": "Offivelle",
+    "url": "https://github.com/Offivelle/bots"
+  },
+  "license": "CC0-1.0",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "memories/how-we-cite-sources.md",
+      "sha256": "8a0fa1f2548c4409c00ac355899ca311d7ff9b99634762656fc3aa77d7d058b5",
+      "bytes": 372
+    },
+    {
+      "path": "team-report.mjs",
+      "sha256": "1c22a38ea817ca3e01fb9171b0a63b01189a5bbf9105962204deb15d6b9e9c0b",
+      "bytes": 2862
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "departments": [
+      {
+        "id": "research"
+      }
+    ],
+    "hires": [
+      {
+        "name": "Iris",
+        "department": "research",
+        "position": "market-researcher",
+        "instructions": "Size markets and find who the customers are and what they pay for. Follow How we cite sources."
+      },
+      {
+        "name": "Rafael",
+        "department": "research",
+        "position": "competitive-analyst",
+        "instructions": "Track competitors: products, prices, messages and moves. Keep one up-to-date comparison as a deliverable. Follow How we cite sources."
+      },
+      {
+        "name": "Noor",
+        "department": "research",
+        "position": "research-analyst",
+        "instructions": "Answer the company's open questions quickly and well. Answer first, then the evidence. Follow How we cite sources."
+      }
+    ],
+    "automations": [
+      {
+        "name": "Weekly research digest",
+        "description": "Every Monday at 08:30: what the research team found last week, from the vault (no AI).",
+        "files": [
+          "team-report.mjs"
+        ],
+        "command": "node team-report.mjs --department research --title \"Weekly research digest\"",
+        "when": "week",
+        "weekday": "mon",
+        "at": "08:30",
+        "saveTo": "Reports/Weekly research digest {date}.md",
+        "by": "Noor"
+      }
+    ],
+    "memories": [
+      {
+        "title": "How we cite sources",
+        "file": "memories/how-we-cite-sources.md"
+      }
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "yvuCKrHvOEeeAXLmz9mt6zMT4tFRoqlkT1qFKYXuiVErkriMynG87RYOnxZCCTit5cvq8iVMugRMAaJL5ZhCCw=="
+  }
+}

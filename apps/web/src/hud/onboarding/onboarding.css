@@ -1,0 +1,427 @@
+/* First run: choose a brain, connect it, about you, a first job — and the first-job celebration. */
+
+.setup-steps {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  margin: -4px 0 14px;
+  padding: 0;
+}
+.setup-steps li {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--line);
+}
+.setup-steps li.done {
+  background: rgb(var(--accent-rgb) / 0.45);
+}
+.setup-steps li.on {
+  background: var(--accent);
+}
+/* Named steps: the bar stays, the name sits under it; earlier steps can be opened again. */
+.setup-steps.named li {
+  height: auto;
+  background: none;
+  border-radius: 0;
+}
+.setup-steps.named li button {
+  all: unset;
+  display: block;
+  width: 100%;
+  padding-top: 7px;
+  border-top: 4px solid var(--line);
+  font-size: 11px;
+  line-height: 1.2;
+  color: var(--muted);
+  text-align: center;
+  cursor: pointer;
+}
+.setup-steps.named li.done button {
+  border-top-color: rgb(var(--accent-rgb) / 0.45);
+  color: var(--text);
+}
+.setup-steps.named li.on button {
+  border-top-color: var(--accent);
+  color: var(--text);
+  font-weight: 600;
+}
+.setup-steps.named li button:disabled {
+  cursor: default;
+}
+.setup-steps.named li button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 640px) {
+  .setup-steps.named li button {
+    font-size: 0;
+  }
+}
+
+/* "Your CEO": a portrait beside the name, then the looks and the working styles. */
+.your-ceo .ceo-preview {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.your-ceo .ceo-preview img,
+.your-ceo .ceo-preview-empty {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: rgb(var(--accent-rgb) / 0.12);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.your-ceo .ceo-preview label {
+  flex: 1;
+}
+.your-ceo fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.your-ceo legend {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.brain-cards {
+  display: grid;
+  /* Three or four brains (Offivelle Cluster only on a Mac with an Apple chip), side by side. */
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+@media (max-width: 640px) {
+  .brain-cards {
+    grid-template-columns: 1fr;
+  }
+}
+.brain-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  text-align: left;
+  font: inherit;
+  color: var(--text);
+  padding: 18px;
+  border-radius: 22px;
+  border: 1px solid var(--ctl-border);
+  background: linear-gradient(
+    160deg,
+    rgb(var(--ink) / 0.12),
+    rgb(var(--ink) / 0.03) 60%,
+    rgb(var(--ink) / 0.07)
+  );
+  box-shadow:
+    inset 0 1px 0 var(--ctl-hi),
+    0 10px 26px rgb(0 0 0 / 0.22);
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    background 0.15s,
+    transform 0.25s var(--spring);
+}
+:root[data-scheme="light"] .brain-card {
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.85), rgb(255 255 255 / 0.5));
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 8px 20px rgb(0 0 0 / 0.08);
+}
+.brain-card:hover {
+  border-color: rgb(var(--accent-rgb) / 0.6);
+  transform: translateY(-2px);
+}
+.brain-card:active {
+  transform: scale(0.98);
+}
+.brain-card.on {
+  border-color: var(--accent);
+  box-shadow:
+    inset 0 1px 0 var(--ctl-hi),
+    0 0 0 3px rgb(var(--accent-rgb) / 0.3),
+    0 10px 26px rgb(0 0 0 / 0.22);
+}
+.brain-card strong {
+  font-size: calc(15px * var(--fs));
+}
+.brain-card .hint {
+  font-size: calc(12px * var(--fs));
+}
+.brain-mark {
+  margin-bottom: 4px;
+}
+/* Offivelle Cluster's icon is an app icon already (its own rounded square). */
+.cluster-icon {
+  display: inline-block;
+  flex: none;
+  border-radius: 22.5%;
+  vertical-align: middle;
+}
+
+.ready-chip {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: calc(11px * var(--fs));
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  color: var(--good-text);
+  background: rgb(var(--good-rgb) / 0.12);
+  border: 1px solid rgb(var(--good-rgb) / 0.5);
+}
+
+.setup-ok {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--good-text);
+  font-weight: 600;
+  margin: 4px 0;
+}
+.setup-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.setup-progress-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.4s;
+}
+.bar.busy span {
+  width: 30%;
+  animation: bar-busy 1.2s ease-in-out infinite;
+}
+@keyframes bar-busy {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(340%);
+  }
+}
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: calc(11px * var(--fs));
+}
+.consent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+.device-code {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.device-code p {
+  margin: 0;
+}
+.code-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.big-code {
+  font-size: calc(26px * var(--fs));
+  letter-spacing: 0.12em;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: rgb(var(--ink) / 0.06);
+  border: 1px solid var(--line);
+}
+.signin-terminal .terminal-view {
+  height: 220px;
+}
+.form .check {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+}
+
+.job-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+@media (max-width: 640px) {
+  .job-cards {
+    grid-template-columns: 1fr;
+  }
+}
+.job-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+  text-align: left;
+  font: inherit;
+  color: var(--text);
+  padding: 14px 16px;
+  border-radius: var(--r-card);
+  border: 1px solid var(--ctl-border);
+  background: linear-gradient(160deg, rgb(var(--ink) / 0.1), rgb(var(--ink) / 0.03));
+  box-shadow: inset 0 1px 0 var(--ctl-hi);
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    transform 0.25s var(--spring);
+}
+.job-card:hover:not(:disabled) {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.job-card:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.job-card:disabled {
+  opacity: 0.5;
+  cursor: progress;
+}
+
+/* The first job, over the world */
+.first-job {
+  position: fixed;
+  left: 50%;
+  top: 78px;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: min(560px, calc(100vw - 32px));
+  padding: 12px 16px;
+  border-radius: 14px;
+}
+.first-job > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.first-job .hint {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.first-job.failed {
+  border-color: rgb(var(--bad-rgb) / 0.45);
+}
+.pulse {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 0 rgb(var(--accent-rgb) / 0.6);
+  animation: pulse 1.4s infinite;
+}
+@keyframes pulse {
+  70% {
+    box-shadow: 0 0 0 10px rgb(var(--accent-rgb) / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(var(--accent-rgb) / 0);
+  }
+}
+.first-result {
+  max-height: 46vh;
+  overflow: auto;
+  padding: 4px 14px;
+  border-radius: 10px;
+  background: rgb(var(--ink) / 0.03);
+  border: 1px solid var(--line);
+}
+.row-end {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.confetti {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 0;
+  pointer-events: none;
+}
+.confetti i {
+  position: absolute;
+  top: -6px;
+  width: 7px;
+  height: 11px;
+  border-radius: 2px;
+  background: var(--accent);
+  opacity: 0;
+  animation: confetti 1.6s ease-out forwards;
+}
+.confetti i:nth-child(3n) {
+  background: #5b7aa6;
+}
+.confetti i:nth-child(3n + 1) {
+  background: #7f9c7a;
+}
+@keyframes confetti {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(180px) rotate(320deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .confetti,
+  .pulse,
+  .bar.busy span {
+    animation: none;
+  }
+}
+
+/* Step 1: the free local-AI apps found on this computer. */
+.local-apps ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.local-apps li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--ctl-border);
+}
+.local-apps .local-app-name {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+.local-apps li.found .hint {
+  color: var(--good-text);
+}

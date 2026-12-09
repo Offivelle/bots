@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "offivelle.app.gitea",
+  "name": "Gitea (a private GitHub)",
+  "version": "1.27.3",
+  "kind": "app",
+  "summary": "Your own private GitHub: code, issues, pull requests and a wiki — on your Mac.",
+  "description": "Gitea: Git hosting for your team, with issues, pull requests, reviews, a wiki and releases. It runs on this Mac from Gitea's official macOS release, with its repositories and database in its folder and no internet. The first account you make in it is the admin. Uses the git that comes with Apple's command line tools.",
+  "category": "Code",
+  "publisher": {
+    "name": "The Gitea Authors",
+    "url": "https://about.gitea.com"
+  },
+  "license": "MIT",
+  "homepage": "https://about.gitea.com",
+  "source": {
+    "type": "release",
+    "assets": [
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "url": "https://github.com/go-gitea/gitea/releases/download/v1.27.3/gitea-1.27.3-darwin-10.12-arm64",
+        "sha256": "fd83383e05a4185e8f852563a7599f5d8f3e18ede00d412c0f9f044771aef162"
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "url": "https://github.com/go-gitea/gitea/releases/download/v1.27.3/gitea-1.27.3-darwin-10.12-amd64",
+        "sha256": "23964155add4490ed73733fa90ea63154b724ab6fe389b7a979db4ef3d7ed8ce"
+      }
+    ]
+  },
+  "files": [],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runs": "native",
+    "native": {
+      "runtime": "binary",
+      "program": "gitea",
+      "args": [
+        "web",
+        "--config",
+        "${data}/custom/conf/app.ini",
+        "--work-path",
+        "${data}",
+        "--custom-path",
+        "${data}/custom"
+      ],
+      "env": {
+        "GITEA_WORK_DIR": "${data}"
+      },
+      "config": [
+        {
+          "path": "custom/conf/app.ini",
+          "text": "APP_NAME = Gitea\nRUN_MODE = prod\nWORK_PATH = ${data}\n\n[server]\nPROTOCOL = http\nHTTP_ADDR = 127.0.0.1\nHTTP_PORT = ${port}\nROOT_URL = ${url}/\nAPP_DATA_PATH = ${data}/data\nDISABLE_SSH = true\nSTART_SSH_SERVER = false\nOFFLINE_MODE = true\nLFS_START_SERVER = false\n\n[database]\nDB_TYPE = sqlite3\nPATH = ${data}/data/gitea.db\n\n[repository]\nROOT = ${data}/repositories\n\n[security]\nINSTALL_LOCK = true\nSECRET_KEY = ${random.secret_key}\nINTERNAL_TOKEN = ${random.internal_token}\n\n[oauth2]\nENABLED = false\n\n[service]\nDISABLE_REGISTRATION = false\nREQUIRE_SIGNIN_VIEW = true\nDEFAULT_KEEP_EMAIL_PRIVATE = true\n\n[mailer]\nENABLED = false\n\n[session]\nPROVIDER = file\n\n[log]\nMODE = console\nLEVEL = warn\nROOT_PATH = ${data}/log\n\n[cron.update_checker]\nENABLED = false\n"
+        }
+      ]
+    },
+    "health": "/api/healthz",
+    "startSeconds": 120,
+    "idleMinutes": 30
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "XjKwDWS/Od2azAXQ9uC5tlQjh0LTb/UFHEppQMqQqskQuNk/YgKlx/pEhh3BUs0DNLIxhcsYhbNp+ZN4rCloCg=="
+  }
+}

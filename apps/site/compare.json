@@ -1,0 +1,1343 @@
+{
+  "checked": "2026-12-09",
+  "rows": [
+    {
+      "key": "price",
+      "label": "Price",
+      "overview": true
+    },
+    {
+      "key": "where",
+      "label": "Where you can get it",
+      "overview": true
+    },
+    {
+      "key": "runs",
+      "label": "Where it runs",
+      "overview": true
+    },
+    {
+      "key": "brains",
+      "label": "Which AI does the work",
+      "overview": true
+    },
+    {
+      "key": "agents",
+      "label": "One agent or a team",
+      "overview": true
+    },
+    {
+      "key": "watch",
+      "label": "Seeing what it does",
+      "overview": true
+    },
+    {
+      "key": "approvals",
+      "label": "Approvals"
+    },
+    {
+      "key": "data",
+      "label": "Your data and training",
+      "overview": true
+    },
+    {
+      "key": "memory",
+      "label": "Memory you can see and edit",
+      "overview": true
+    },
+    {
+      "key": "away",
+      "label": "Works with your computer off"
+    },
+    {
+      "key": "look",
+      "label": "Its face"
+    },
+    {
+      "key": "open",
+      "label": "Open source",
+      "overview": true
+    }
+  ],
+  "us": {
+    "name": "Offivelle Bots",
+    "cells": {
+      "price": "Free app. Agents use your own ChatGPT plan (through Codex) or Claude plan (through Claude Code), or free models on your computer. Offivelle sells no AI credits.",
+      "where": "Every country. The app speaks 11 languages, and agents answer in yours.",
+      "runs": {
+        "text": "Your own computer: Mac (macOS 13 or later), Ubuntu 24.04 or later, and Windows 10 and 11 (beta). Chat and approvals from your phone through Telegram, or the phone page on your Wi-Fi or Tailscale. Or your own Linux server with Docker.",
+        "ifSite": "windows",
+        "else": "Your own computer: Mac (macOS 13 or later) today; the Windows and Ubuntu versions are being tested. Chat and approvals from your phone through Telegram, or the phone page on your Wi-Fi or Tailscale. Or your own Linux server with Docker."
+      },
+      "brains": "Your choice: ChatGPT (through OpenAI’s Codex), Claude (through Anthropic’s Claude Code) or free local models through Ollama or Offivelle Cluster (Macs with an Apple chip). Pick several and they back each other up.",
+      "agents": "A team: a CEO who plans the work and hires from 46 roles in 13 departments. Several people can share a company, with roles from viewer to admin.",
+      "watch": "Every bot has a Screen: its plan as a checklist that ticks live, each step in plain words, and the thing it is making shown beside them. “Explain simply” says what it just did; every job ends with a receipt and one click undoes it. Any day can be replayed.",
+      "approvals": "Reading runs by itself. Sending, paying, publishing and deleting wait for your OK, on your computer or by Telegram. “Always allow” for what you trust, a daily budget, and one switch stops everyone.",
+      "data": "Stays on your computer. Prompts go only to the AI you chose (nowhere, with a local model). Offivelle doesn’t train on it or show ads; usage counts and crash reports only if you say yes.",
+      "memory": "Yes: plain Markdown notes in a folder you own (an Obsidian vault, kept with git). Read, edit, move or delete them.",
+      "away": "While your computer is on, or around the clock on your own server.",
+      "look": "A 3D office of people whose looks you choose, or a plain Chat view.",
+      "open": {
+        "text": "Yes: Apache-2.0, code on GitHub.",
+        "ifSite": "github",
+        "else": "Yes: the code is published under Apache-2.0 at launch."
+      }
+    }
+  },
+  "products": [
+    {
+      "id": "muse",
+      "name": "Muse",
+      "maker": "Meta",
+      "is": "a personal agent with a mascot that runs errands for you from Meta’s cloud.",
+      "cells": {
+        "price": {
+          "text": "Free with a weekly usage limit (Meta does not say how big). Power is USD 20 a month with 500 million tokens a week; Max is USD 100 a month with 3 billion a week. Billed monthly.",
+          "src": [2]
+        },
+        "where": {
+          "text": "The US, Canada, Japan, Singapore, Australia (from 17 November 2026), the UK (from 23 November) and the EU (from 7 December). In the UK and the EU it is for adults aged 18 and over; to subscribe anywhere you must be 18 or the age of majority. Meta’s help page says Muse is still in limited testing and not in every location.",
+          "src": [2, 3, 4, 8, 9, 10, 11]
+        },
+        "runs": {
+          "text": "Meta’s cloud: Muse gets its own cloud computer with a browser. Apps for iPhone, Android, iPad and Mac, plus the web and WhatsApp. A native Windows app is announced but not out yet.",
+          "src": [1, 3]
+        },
+        "brains": {
+          "text": "Meta’s own model (Muse Spark). Their pages do not offer a choice of model or a way to use another AI plan.",
+          "src": [1]
+        },
+        "agents": {
+          "text": "One personal agent. A small-business version adds connections such as Shopify, QuickBooks and Meta ads, but it is still one agent.",
+          "src": [1, 6]
+        },
+        "watch": {
+          "text": "Meta says Muse keeps a full audit trail of what it has done and plans to do. The Meta pages we read do not describe a live screen view, a replay or an undo button.",
+          "src": [1]
+        },
+        "approvals": {
+          "text": "Asks before sensitive actions such as sending an email or buying something, and you choose what it can reach. A second, separate agent on the same machine must approve what Muse sends to the internet.",
+          "src": [1]
+        },
+        "data": {
+          "text": "Your chats and files live in Meta’s cloud. The setting “Help improve our AI models” is on when you start; you can switch it off in Settings → Data controls, and that also covers past chats. You can reset Muse to delete everything.",
+          "src": [5]
+        },
+        "memory": {
+          "text": "Yes: Memory.md, Soul.md and Identity.md can be opened, edited and deleted in the app. “Download your Muse data” exports your chats, files and other agent information.",
+          "src": [5]
+        },
+        "away": {
+          "text": "Yes: it runs in Meta’s cloud, not on your device.",
+          "src": [1]
+        },
+        "look": {
+          "text": "Jolly, a fuzzy mascot you can customise.",
+          "src": [7]
+        },
+        "open": "No."
+      },
+      "theyWin": [
+        "you want everyday errands handled from your phone, and a free tier to start with;",
+        "you want it working around the clock in the cloud with your computer off;",
+        "you live in the US, Canada, the UK, the EU, Australia, Japan or Singapore and one friendly assistant is all you need."
+      ],
+      "weWin": [
+        "you’re in a country Muse has not reached yet: Offivelle Bots works in every country, in 11 languages;",
+        "you want a team that splits the work, not one assistant;",
+        "you’d rather keep your work and memory on your own computer, with no training on it by us;",
+        "you want to choose the AI: ChatGPT, Claude or a free model on your computer;",
+        "you want a step-by-step checklist that ticks live, a receipt after every job, one-click Undo, and any day replayed."
+      ],
+      "switching": [
+        "In Muse, download your data: Settings → Data controls → Download your Muse data.",
+        "In Offivelle Bots, open Settings → Bring what your other AI knows, and choose the .zip file.",
+        "Tick what comes over: Muse’s personality for your CEO, what it knew about you, and its memory notes. Anything that looks like a key or a password is taken out, and notes about other people start unticked."
+      ],
+      "sources": [
+        {
+          "title": "Meta — Introducing Muse (Sep 8, 2026; page updated Nov 10, 2026)",
+          "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+        },
+        {
+          "title": "Meta Help — About Muse subscriptions (checked 9 Dec 2026)",
+          "url": "https://www.meta.com/help/subscriptions/1021145227643680/"
+        },
+        {
+          "title": "iPhone in Canada — Muse on Windows (Oct 7, 2026)",
+          "url": "https://www.iphoneincanada.ca/2026/10/07/meta-muse-windows-app/"
+        },
+        {
+          "title": "Meta — Muse launches in Japan (Oct 23, 2026)",
+          "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/"
+        },
+        {
+          "title": "Meta Help — How to manage your Muse data (checked 9 Dec 2026)",
+          "url": "https://www.meta.com/help/artificial-intelligence/2225571704857152/"
+        },
+        {
+          "title": "TechCrunch — Muse for small businesses (Sep 29, 2026)",
+          "url": "https://techcrunch.com/2026/09/29/meta-is-expanding-its-ai-agent-muse-to-small-businesses/"
+        },
+        {
+          "title": "Fortune — AI agent mascots (Oct 2, 2026)",
+          "url": "https://fortune.com/2026/10/02/meta-openai-ai-agent-mascots-jolly-dots-trust/"
+        },
+        {
+          "title": "Meta — Muse is now available in Singapore (Oct 27, 2026)",
+          "url": "https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/"
+        },
+        {
+          "title": "Meta — Muse is now available in Australia (Nov 17, 2026)",
+          "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/"
+        },
+        {
+          "title": "Meta — Introducing Muse in the UK (Nov 23, 2026)",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+        },
+        {
+          "title": "Meta — Meet Muse, now in the EU (Dec 7, 2026)",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+        }
+      ]
+    },
+    {
+      "id": "dots",
+      "name": "Dots",
+      "maker": "OpenAI",
+      "is": "always-on work agents, each drawn as a named dot, running on OpenAI’s cloud computer.",
+      "cells": {
+        "price": {
+          "text": "No free tier. Dots come with ChatGPT Plus (rolling out gradually, so some accounts do not have them yet), ChatGPT Pro (Pro 100 at USD 100, Pro 200 at USD 200 or Pro 500 at USD 500 a month) and the Business plans. Not included in Free or Go. On Pro and Business Premium, chatting with your dot does not use your plan limits; work it starts in Codex or ChatGPT Work does.",
+          "src": [1, 5, 6]
+        },
+        "where": {
+          "text": "Ages 18 and over, in the regions ChatGPT supports, which now include the European Economic Area, the UK and Switzerland. Pro: available. Plus: rolling out gradually since 2 December 2026, so some accounts do not have it yet. Business Standard and Business Premium: for eligible workspaces. Enterprise, Edu and Healthcare workspaces: on by default from 18 November 2026 unless the admin opts out.",
+          "src": [1, 10]
+        },
+        "runs": {
+          "text": "OpenAI’s cloud: each dot has its own cloud computer and browser. Create it in the ChatGPT mobile app, desktop app or a desktop browser (not mobile web); you can also reach it in Slack or by a voice call. You can connect your own computer too, but it must stay online with the ChatGPT app open.",
+          "src": [1, 4, 7]
+        },
+        "brains": {
+          "text": "OpenAI’s own models: its docs say a family of models powers dots (GPT-6.1 Terra is being added) and a dot may use different ones for different parts of its work. Their pages do not offer a choice of model.",
+          "src": [1, 5, 7]
+        },
+        "agents": {
+          "text": "One dot per person today; it can start helpers in the background. Press reports from the launch say OpenAI plans teams of dots and specialist dots, with enterprise pilots first.",
+          "src": [1, 7, 8]
+        },
+        "watch": {
+          "text": "Yes. An Activity view shows task progress, files and results, and you can steer while it works. You can open the dot’s cloud computer to look, and press Take over to use its mouse and keyboard. You can pause it; stopping does not undo what it already did. A replay is not described.",
+          "src": [2, 3, 4]
+        },
+        "approvals": {
+          "text": "An automatic review checks risky actions: they go ahead, wait for your approval, or are handed back to you. Custom Rules per kind of action: act without asking, act when you say so, ask first, or hand off. Pause stops the main task.",
+          "src": [2]
+        },
+        "data": {
+          "text": "Lives in OpenAI’s cloud. ChatGPT’s data controls apply: OpenAI’s pricing page says content may be used to train models, with an opt-out on every plan. OpenAI says it does not train directly on the dot’s private notes or proactive research.",
+          "src": [2, 5]
+        },
+        "memory": {
+          "text": "It keeps its own saved notes, separate from ChatGPT memory. Their pages do not say how to read, edit or export them (checked 9 Dec 2026).",
+          "src": [3]
+        },
+        "away": {
+          "text": "Yes: it lives in OpenAI’s cloud, so it keeps working when your computer is off.",
+          "src": [1]
+        },
+        "look": {
+          "text": "A bubbly, optional character you can name; dots can wear accessories such as berets or glasses.",
+          "src": [7, 9]
+        },
+        "open": "No."
+      },
+      "theyWin": [
+        "you already pay for ChatGPT Plus, Pro or a Business plan and want an agent that is always on;",
+        "your team lives in Slack and wants the agent there;",
+        "you want nothing to install or keep running yourself."
+      ],
+      "weWin": [
+        "you want it free, with the AI you choose: Offivelle Bots costs nothing and works with ChatGPT Plus, Claude or a free model on your computer;",
+        "you don’t want to wait for a gradual rollout to reach your account: Offivelle Bots works in every country, today;",
+        "you want a team that plans and splits the work today;",
+        "you want to read and edit everything your agents remember, as plain notes you own;",
+        "you want the work to stay on your own computer."
+      ],
+      "sources": [
+        {
+          "title": "OpenAI — Dots overview (docs, checked 9 Dec 2026)",
+          "url": "https://learn.chatgpt.com/docs/dots"
+        },
+        {
+          "title": "OpenAI — Dots controls",
+          "url": "https://learn.chatgpt.com/docs/dots/controls"
+        },
+        {
+          "title": "OpenAI — Dots tasks and memory",
+          "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory"
+        },
+        {
+          "title": "OpenAI — Dots computers and apps",
+          "url": "https://learn.chatgpt.com/docs/dots/computers-and-apps"
+        },
+        {
+          "title": "OpenAI — ChatGPT pricing",
+          "url": "https://chatgpt.com/pricing"
+        },
+        {
+          "title": "OpenAI Help — About ChatGPT Pro tiers (Nov 2026)",
+          "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+        },
+        {
+          "title": "TechCrunch — OpenAI launches Dots (Sep 29, 2026)",
+          "url": "https://techcrunch.com/2026/09/29/openai-launches-dots-its-bubbly-agentic-avatar/"
+        },
+        {
+          "title": "The Next Web — OpenAI launches dots (Sep 30, 2026)",
+          "url": "https://thenextweb.com/news/openai-dots-always-on-ai-agents-cloud-computers-devday"
+        },
+        {
+          "title": "Fortune — AI agent mascots (Oct 2, 2026)",
+          "url": "https://fortune.com/2026/10/02/meta-openai-ai-agent-mascots-jolly-dots-trust/"
+        },
+        {
+          "title": "The Next Web — OpenAI brings dots to all ChatGPT Plus users, Europe included (Dec 2, 2026)",
+          "url": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet"
+        }
+      ]
+    },
+    {
+      "id": "claude-duet",
+      "name": "Claude Duet",
+      "maker": "Anthropic",
+      "is": "a proactive agent app from Anthropic that messages you first and works for you in the cloud, in a research preview.",
+      "cells": {
+        "price": {
+          "text": "No extra charge: included in Claude Pro, Max and Ultra. It shares your plan’s usage limits, and its background checks count against them.",
+          "src": [1, 3]
+        },
+        "where": {
+          "text": "Research preview, waitlist only, for Claude Pro, Max and Ultra subscribers in the US, India, Indonesia, Brazil and Japan. It is not on Enterprise plans yet. Access opens in waves, and no date for other countries is given.",
+          "src": [1, 3, 4, 5]
+        },
+        "runs": {
+          "text": "Anthropic’s cloud: it has its own virtual machine with a browser, so your phone or laptop need not stay on. Apps for iPhone and Android, and on claude.ai. It cannot see files on your computer.",
+          "src": [1, 4]
+        },
+        "brains": {
+          "text": "Claude only (Claude Opus 5.5), on your Claude plan. No other models.",
+          "src": [1]
+        },
+        "agents": {
+          "text": "One personal agent. It does not describe a team of agents.",
+          "src": [1, 4]
+        },
+        "watch": {
+          "text": "A Tasks tab shows active work and what is waiting on you, and you get a notice when a task ends or gets stuck. You cannot yet watch its browser live.",
+          "src": [1, 2, 4]
+        },
+        "approvals": {
+          "text": "Shows you the action and waits for your OK before it sends, pays, signs or deletes. It will not trade securities or move money between accounts. You can disconnect any app.",
+          "src": [1]
+        },
+        "data": {
+          "text": "Runs in Anthropic’s cloud. Passwords and sign-in tokens are not shown to the model. Whether Duet chats are used for training is not stated on the pages we read.",
+          "src": [1, 4]
+        },
+        "memory": {
+          "text": "It uses the same memory, skills and connected apps as your Claude account, and can search past chats (you can turn that off). Whether you can read, edit or export its memory is not stated.",
+          "src": [1, 3, 4]
+        },
+        "away": {
+          "text": "Yes: it keeps working in the cloud when you step away, and checks your connected accounts every few hours.",
+          "src": [1]
+        },
+        "look": "Not stated on their pages (checked 9 Dec 2026).",
+        "open": "Not stated on their pages (checked 9 Dec 2026)."
+      },
+      "theyWin": [
+        "you already pay for Claude Pro or Max, live in the US, India, Indonesia, Brazil or Japan and want an assistant that messages you first;",
+        "you want it to work in the cloud while your phone and laptop are off;",
+        "you want it to use thousands of connected apps and to pay through Link or Shop Pay."
+      ],
+      "weWin": [
+        "you’re outside those five countries, or you are not on a paid Claude plan: Offivelle Bots works in every country, with no waitlist, in 11 languages;",
+        "you want a team that splits the work, not one assistant;",
+        "you want to see each step on a Screen, watch it live and undo it, and replay any day;",
+        "you’d rather keep your work and memory as plain notes on your own computer;",
+        "you want to choose the AI: ChatGPT, Claude or a free model on your computer."
+      ],
+      "sources": [
+        {
+          "title": "Claude — Introducing Claude Duet",
+          "url": "https://www.claude.com/resources/articles/claude-duet"
+        },
+        {
+          "title": "TechCrunch — Claude Duet app is Anthropic’s bet on agents (Oct 22, 2026)",
+          "url": "https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/"
+        },
+        {
+          "title": "9to5Mac — Anthropic takes on ChatGPT dots and Meta Muse with Claude Duet (Oct 21, 2026)",
+          "url": "https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/"
+        },
+        {
+          "title": "DataCamp — Claude Duet",
+          "url": "https://www.datacamp.com/blog/claude-duet"
+        },
+        {
+          "title": "Claude Help — Get started with Claude Duet (checked 9 Dec 2026)",
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "maker": "SpaceXSI",
+      "is": "agents with their own cloud computer that use your apps, even ones without an API. SpaceXSI is the company that was called xAI.",
+      "cells": {
+        "price": {
+          "text": "Comes with the X Subscription tiers Premium (USD 30 a month), Super (USD 100) and Ultra (USD 200); not with Free or Plus (USD 8). It draws on a weekly usage pool shared with Grok and Cursor; when it runs out you buy top-ups or wait. Team seats cost USD 30, 100 or 200 per user a month.",
+          "src": [1, 2]
+        },
+        "where": "Not stated on their pages (checked 9 Dec 2026).",
+        "runs": {
+          "text": "One cloud computer per account, shared by all your bots. Apps for macOS, Windows, Linux, iOS and Android; also X Chat, tagging @bot on X, and Slack through a Team Bot. Bots run commands on your own computer only if you allow it.",
+          "src": [3]
+        },
+        "brains": {
+          "text": "No choice: Grok Bot picks a model for each task.",
+          "src": [3]
+        },
+        "agents": {
+          "text": "Several bots per person. A primary bot coordinates the others, they can message each other and work in group chats. Team Bots for Teams and Enterprise are in public beta.",
+          "src": [4, 6, 9]
+        },
+        "watch": {
+          "text": "Yes. A side panel previews the bot’s computer (clicks, typing, pages), hovering over a bot shows its current action, and you can take over a step and hand it back. Their pages describe no replay, no undo and no built-in activity log.",
+          "src": [5, 7, 8]
+        },
+        "approvals": {
+          "text": "An automatic review lets most actions run; others show an approval card: allow once, always allow (saves a rule) or deny. Up to 20 custom rules each way. Background approvals expire after about 30 minutes, and background emails wait as drafts. A stop switch is not described.",
+          "src": [5]
+        },
+        "data": {
+          "text": "Needs cloud data storage and does not work in Cursor’s Legacy Privacy Mode. Training follows your Cursor privacy settings; their pages do not state the default.",
+          "src": [5]
+        },
+        "memory": {
+          "text": "Partly: there is no memory screen. You ask the bot in chat what it remembers, correct it or tell it to forget; you can import memory from another assistant. Export is not described.",
+          "src": [6]
+        },
+        "away": {
+          "text": "Yes: the cloud computer keeps working when you close the app or your laptop.",
+          "src": [7]
+        },
+        "look": {
+          "text": "Avatars built from simple shapes with expressive eyes; their movement shows what the bot is doing. You can pick a character, generate one or upload a picture.",
+          "src": [6, 8]
+        },
+        "open": "No."
+      },
+      "theyWin": [
+        "you want agents that keep working with your laptop closed, inside apps that have no API;",
+        "you want apps on every platform, phones included;",
+        "you already pay for an X Subscription or Cursor plan."
+      ],
+      "weWin": [
+        "you want to choose the AI and know which model does the work;",
+        "you want your work and memory on your own computer;",
+        "you want to read and edit what your agents remember as plain notes;",
+        "you want a checklist that ticks live, a receipt after every job, one-click Undo and a replay of any day;",
+        "you want one switch that stops every agent."
+      ],
+      "sources": [
+        {
+          "title": "Grok — Plans and pricing (checked 9 Dec 2026)",
+          "url": "https://grok.com/pricing"
+        },
+        {
+          "title": "SpaceXSI Docs — Plans and usage",
+          "url": "https://docs.grok.com/x-subscription/pricing"
+        },
+        {
+          "title": "SpaceXSI Docs — Grok Bot FAQ",
+          "url": "https://docs.grok.com/grok-bot/faq"
+        },
+        {
+          "title": "SpaceXSI — Introducing Grok Bot (Aug 11, 2026)",
+          "url": "https://grok.com/news/introducing-grok-bot"
+        },
+        {
+          "title": "SpaceXSI Docs — Approvals, security and privacy",
+          "url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy"
+        },
+        {
+          "title": "SpaceXSI Docs — Create and manage Bots",
+          "url": "https://docs.grok.com/grok-bot/bots"
+        },
+        {
+          "title": "SpaceXSI Docs — Computer and apps",
+          "url": "https://docs.grok.com/grok-bot/computer-and-apps"
+        },
+        {
+          "title": "SpaceXSI — Designing Grok Bot (Sep 3, 2026)",
+          "url": "https://grok.com/news/designing-grok-bot"
+        },
+        {
+          "title": "SpaceXSI — Team Bots (Sep 28, 2026)",
+          "url": "https://grok.com/news/team-bots"
+        }
+      ]
+    },
+    {
+      "id": "hark",
+      "name": "Hark Pro",
+      "maker": "Hark",
+      "is": "a personal assistant you chat with in one thread, which books, orders and researches for you from Hark’s cloud.",
+      "cells": {
+        "price": {
+          "text": "Free, with no ads. Paid: $20 a month for 2 times the usage, $100 a month for 10 times. Every feature is on every plan. The free tier’s limits are not stated.",
+          "src": [2]
+        },
+        "where": {
+          "text": "No list of countries on their pages. Their privacy policy says the service is not meant for anyone under 18. In the EEA, the UK and Switzerland, Memory is off unless you switch it on in Privacy Settings.",
+          "src": [3]
+        },
+        "runs": {
+          "text": "Hark’s cloud: its Handoff agent works on its own secure computer with a browser, one per user. Web, iPhone and Android.",
+          "src": [1]
+        },
+        "brains": {
+          "text": "A model Hark trained for computer use, per press. Their privacy policy also mentions unnamed outside AI providers. No choice of model, and no way to use a ChatGPT or Claude plan is described.",
+          "src": [3, 4]
+        },
+        "agents": {
+          "text": "One assistant in a single thread, with Projects for bigger jobs. It can run several browsers at once.",
+          "src": [1, 5]
+        },
+        "watch": {
+          "text": "Its web browsing shows in a small window, which Hark says builds trust. Panels are small dashboards you can describe and build.",
+          "src": [1, 4]
+        },
+        "approvals": {
+          "text": "Says it checks in before things that need your approval. What counts is not detailed.",
+          "src": [1]
+        },
+        "data": {
+          "text": "Runs in Hark’s cloud, with data that may be sent to servers in the US or elsewhere. Your inputs, outputs, memory and connector data are not used for training, except in research programmes you agree to separately; feedback you choose to send may be, with sensitive details removed. Logins and payments are end-to-end encrypted, they say.",
+          "src": [1, 3]
+        },
+        "memory": {
+          "text": "Yes: you can review, edit or delete memories by asking Hark or in Privacy Settings, turn memory off, and download your memories.",
+          "src": [3]
+        },
+        "away": {
+          "text": "Its agent works on its own computer in Hark’s cloud, not yours. Whether tasks carry on with your phone off is not stated.",
+          "src": [1]
+        },
+        "look": {
+          "text": "Plain chat, with a background that follows local weather and time of day. No mascot.",
+          "src": [4]
+        },
+        "open": "Not stated on their pages (checked 9 Dec 2026)."
+      },
+      "theyWin": [
+        "you want a free, polished assistant on your phone and the web, with no setup;",
+        "you want its cloud browser to do errands such as ordering and booking;",
+        "you want paid plans that only raise usage, with every feature on the free plan too."
+      ],
+      "weWin": [
+        "you want a team that splits the work, not one assistant;",
+        "you want to choose the AI: ChatGPT, Claude or a free model on your computer;",
+        "you’d rather keep your work and memory as plain notes in a folder you own;",
+        "you want a checklist that ticks live, a receipt after every job, one-click Undo and a replay of any day;",
+        "you want open source (Apache-2.0)."
+      ],
+      "sources": [
+        {
+          "title": "Hark — Hark Pro home page",
+          "url": "https://hark.com"
+        },
+        {
+          "title": "Hark — Pricing",
+          "url": "https://hark.com/pricing"
+        },
+        {
+          "title": "Hark — Privacy Policy (updated Dec 1, 2026)",
+          "url": "https://hark.com/privacy-policy"
+        },
+        {
+          "title": "TechCrunch — Hark releases an AI personal assistant with a focus on privacy (Oct 6, 2026)",
+          "url": "https://techcrunch.com/2026/10/06/hark-releases-an-ai-personal-assistant-with-a-focus-on-privacy/"
+        },
+        {
+          "title": "The Next Web — Hark debuts an AI agent a year before its first devices",
+          "url": "https://thenextweb.com/news/hark-pro-agent-hardware-europe"
+        }
+      ]
+    },
+    {
+      "id": "openmausbot",
+      "name": "OpenMausBot",
+      "maker": "Supamaus Software",
+      "is": "a free, open-source chat app for a team of AI bots that run on your own Claude or ChatGPT login and each get a computer of their own.",
+      "cells": {
+        "price": {
+          "text": "The desktop app is free; you pay your AI provider. Optional hosted Cloud plans: $15, $49 or $99 a month.",
+          "src": [3]
+        },
+        "where": {
+          "text": "Anywhere you can install it; no waitlist or age limit stated on their pages (checked 9 Dec 2026).",
+          "src": [2, 3]
+        },
+        "runs": {
+          "text": "Your own computer: Mac (Apple silicon and Intel), Windows 64-bit and Ubuntu 24.04 (Ubuntu is still beta). The Windows installer is not code-signed yet. Each bot can also use a hosted cloud computer. Companion apps for Android and iPhone are shared in their Discord.",
+          "src": [2, 3]
+        },
+        "brains": {
+          "text": "Your own logins: it drives the Claude, Codex (ChatGPT) and Grok command-line tools already on your computer. You pick a model per bot.",
+          "src": [2]
+        },
+        "agents": {
+          "text": "A team: many bots, each with its own personality, model, computer and apps. Teams can be shared as a file, and a paid Team plan ($40 a month for 2 people, $12 for each extra person) lets up to 50 people share bots.",
+          "src": [2, 3]
+        },
+        "watch": {
+          "text": "Yes: a live screen preview of the bot’s cloud computer, with a button to take over. Cards in the chat show each command or file change that needs a decision. Not stated: replay or a plain-words step list.",
+          "src": [2, 3]
+        },
+        "approvals": {
+          "text": "Each bot has a level: Ask, Auto-accept edits, Approve for me, or Full access. New bots start on Full access, which lets the engine act on its own and only asks real questions. They say not every action is guaranteed to pause. Not stated: a one-switch stop for everyone.",
+          "src": [3, 4]
+        },
+        "data": {
+          "text": "Chats and keys stay in a folder on your computer. Prompts go to the model provider you choose. Anonymous usage statistics can be turned off in Settings. Training use: not stated on their pages (checked 9 Dec 2026).",
+          "src": [2, 3]
+        },
+        "memory": {
+          "text": "Each bot keeps its own instructions, skills and memory in its own folders, which it can read freely. Whether you can edit or export them is not stated on the pages I read (checked 16 Nov 2026).",
+          "src": [4]
+        },
+        "away": {
+          "text": "While the app runs on your computer or on your own server. Hosted Cloud plans run on their servers.",
+          "src": [2, 3]
+        },
+        "look": {
+          "text": "A chat app in the style of a messaging app: bots sit in a sidebar like contacts, with small mascot cursors.",
+          "src": [2]
+        },
+        "open": {
+          "text": "Yes: Apache-2.0, about 31,000 GitHub stars (9 Dec 2026), repository milind-soni/OpenMausBot.",
+          "src": [1]
+        }
+      },
+      "theyWin": [
+        "you want a free app with a very large community: about 31,000 GitHub stars in four months and new releases almost daily;",
+        "you want each bot to have a hosted cloud desktop of its own, or a paid Cloud plan run for you;",
+        "you want to share and import whole teams of bots as a single file."
+      ],
+      "weWin": [
+        "you want a team led by a CEO who plans and hires, not a list of bots you set up one by one;",
+        "you want every job to show a plain-words checklist, a receipt and one-click Undo, in a 3D office or a chat view;",
+        "you want sending, paying, publishing and deleting to wait for your OK by default, with one switch that stops everyone;",
+        "you want your work and memory as plain notes in a folder you own, and no training on it by Offivelle."
+      ],
+      "sources": [
+        {
+          "title": "GitHub — milind-soni/OpenMausBot (9 Dec 2026)",
+          "url": "https://github.com/milind-soni/OpenMausBot"
+        },
+        {
+          "title": "OpenMausBot README (9 Dec 2026)",
+          "url": "https://github.com/milind-soni/OpenMausBot/blob/main/README.md"
+        },
+        {
+          "title": "MausBot — Home page and pricing (9 Dec 2026)",
+          "url": "https://mausbot.com/"
+        },
+        {
+          "title": "OpenMausBot docs — Approval levels (9 Dec 2026)",
+          "url": "https://github.com/milind-soni/OpenMausBot/blob/main/docs/approval-levels.md"
+        }
+      ]
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "maker": "the OpenClaw Foundation",
+      "is": "the popular open-source personal assistant you run on your own computer and talk to through chat apps.",
+      "cells": {
+        "price": {
+          "text": "Free. The project says it has no paid tier, hosted service or token; you pay your AI provider.",
+          "src": [1]
+        },
+        "where": {
+          "text": "No waitlist or country limit mentioned; you install it yourself with a script or an npm package.",
+          "src": [1]
+        },
+        "runs": {
+          "text": "Your own computer or server. Apps for macOS, iOS, Android, Windows and Linux; talks through WhatsApp, Telegram, iMessage, Slack, Discord, Teams and 20+ more.",
+          "src": [1, 9]
+        },
+        "brains": {
+          "text": "Any hosted or local model. ChatGPT sign-in works, and OpenClaw’s docs say OpenAI allows this. For Claude, its docs say it can reuse a Claude Code login on the same machine, but this has changed more than once; Anthropic’s own current rules are not confirmed.",
+          "src": [1, 2, 3]
+        },
+        "agents": {
+          "text": "A personal assistant, but several isolated agents can run side by side, and a team preset has a coordinator that hands work to a researcher, a writer and a reviewer.",
+          "src": [4]
+        },
+        "watch": {
+          "text": "Partly. The web control panel shows tool calls in an expandable log, a panel of running commands with their output, and each helper agent’s transcript. Their docs describe no replay or undo.",
+          "src": [6]
+        },
+        "approvals": {
+          "text": "Command approvals: deny, allow-list, ask on a miss, or run freely. You approve from the Mac app, the web panel or chat. By default it does not ask and the sandbox is off. No single stop switch is described.",
+          "src": [5, 8]
+        },
+        "data": {
+          "text": "State, memory and keys stay on your hardware; prompts go to the model provider and chat apps you set up. By default the project sends a daily update check (its service records the version, the platform and an approximate location) and may report install and update counts that carry no identifiers; feature statistics are opt-in.",
+          "src": [1]
+        },
+        "memory": {
+          "text": "Yes: plain Markdown files (MEMORY.md, USER.md, daily notes) you can read and edit. A “dreaming” step on by default proposes what to keep, for you to review. No export command is described.",
+          "src": [7]
+        },
+        "away": {
+          "text": "While your computer or server is on.",
+          "src": [1]
+        },
+        "look": {
+          "text": "A lobster mascot; mostly chat apps and a web panel.",
+          "src": [1]
+        },
+        "open": {
+          "text": "Yes: MIT, about 395k GitHub stars (9 Dec 2026).",
+          "src": [1]
+        }
+      },
+      "theyWin": [
+        "you want to talk to it from the most chat apps (WhatsApp, iMessage, Discord and more);",
+        "you want the biggest ecosystem of add-ons and are happy in a terminal;",
+        "you want phone apps, which Offivelle Bots does not have."
+      ],
+      "weWin": [
+        "you want an app with sign-in inside it, not a command-line installer;",
+        "you want a team in an office you can watch, with a receipt after every job and one-click Undo;",
+        "you want sending, paying, publishing and deleting to wait for your OK by default;",
+        "you want one switch that stops every bot."
+      ],
+      "switching": [
+        "Open Offivelle Bots → Settings → Bring what your other AI knows. It finds your OpenClaw workspace on this computer by itself.",
+        "Tick what comes over: SOUL.md and IDENTITY.md become your CEO’s personality and name, USER.md goes into your company brief, MEMORY.md and your daily notes become notes in your memory folder.",
+        "Keys and logins are never opened (openclaw.json, credentials, .env), and skills don’t come over: add tools from Offivelle Bots’ Library, where they are checked first."
+      ],
+      "sources": [
+        {
+          "title": "OpenClaw on GitHub — README (9 Dec 2026)",
+          "url": "https://github.com/openclaw/openclaw"
+        },
+        {
+          "title": "OpenClaw Docs — OpenAI provider",
+          "url": "https://docs.openclaw.ai/providers/openai"
+        },
+        {
+          "title": "OpenClaw Docs — Anthropic provider",
+          "url": "https://docs.openclaw.ai/providers/anthropic"
+        },
+        {
+          "title": "OpenClaw Docs — Multi-agent",
+          "url": "https://docs.openclaw.ai/concepts/multi-agent"
+        },
+        {
+          "title": "OpenClaw Docs — Exec approvals",
+          "url": "https://github.com/openclaw/openclaw/blob/main/docs/tools/exec-approvals.md"
+        },
+        {
+          "title": "OpenClaw Docs — Control UI",
+          "url": "https://docs.openclaw.ai/web/control-ui"
+        },
+        {
+          "title": "OpenClaw Docs — Memory",
+          "url": "https://docs.openclaw.ai/concepts/memory"
+        },
+        {
+          "title": "OpenClaw Docs — Sandboxing",
+          "url": "https://docs.openclaw.ai/gateway/sandboxing"
+        },
+        {
+          "title": "OpenClaw Docs — Platforms",
+          "url": "https://docs.openclaw.ai/platforms"
+        }
+      ]
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes Agent",
+      "maker": "Nous Research",
+      "is": "an open-source agent with a desktop app, hundreds of models and a small, curated memory.",
+      "cells": {
+        "price": {
+          "text": "The software is free. Nous Research sells hosted plans: Free ($0, free models only), Plus ($20 a month), Super ($100) and Ultra ($200), with a hosted agent included in paid plans. A Business plan with shared credits exists; its price is not published.",
+          "src": [2, 3, 4]
+        },
+        "where": "Not stated on their pages (checked 9 Dec 2026).",
+        "runs": {
+          "text": "Your computer, Docker, a server over SSH, or Nous’s cloud on a paid plan. Desktop app for macOS (Apple Silicon) and Windows 11; on Linux you install it from the terminal. Talks through Telegram, Discord, Slack, WhatsApp, Signal and email.",
+          "src": [1, 2, 5]
+        },
+        "brains": {
+          "text": "Hundreds of models through Nous Portal, many other providers, and local ones (Ollama, llama.cpp, LM Studio). ChatGPT sign-in works. Claude: Pro sign-in does not work; Max works only after buying extra usage.",
+          "src": [1, 6]
+        },
+        "agents": {
+          "text": "Mainly one agent that can start helper agents. Since version 1.0 (8 December 2026) several bots, also from other computers, can share a group chat. The Business plan shares one credit balance across team members, each with their own hosted agent.",
+          "src": [1, 4, 10]
+        },
+        "watch": {
+          "text": "Yes. The desktop app streams the agent’s tool use as it works, lets you stop it, shows a live helper agent with Stop and Steer, and shows what changed in the last turn. Sessions are searchable. Undo only restores an unsent message.",
+          "src": [7]
+        },
+        "approvals": {
+          "text": "Dangerous commands need approval; the default “smart” mode lets another AI approve low-risk ones. Manual and off modes exist; “always” choices are saved. Stop with Esc or /stop.",
+          "src": [8, 1, 7]
+        },
+        "data": {
+          "text": "Memory and sessions are saved on the machine that runs it; prompts go to the provider you pick. No statement about training on Nous Portal or Hermes Cloud data on the pages read (checked 16 Nov 2026).",
+          "src": [9, 2]
+        },
+        "memory": {
+          "text": "Yes: MEMORY.md (about 2,200 characters) and USER.md (about 1,375) in a folder on your machine. You can review them, and a setting can hold new entries for your approval. No export feature is described.",
+          "src": [9]
+        },
+        "away": {
+          "text": "Yes on a paid Nous plan, which hosts one agent around the clock. Self-hosted: while your computer or server is on.",
+          "src": [3, 4]
+        },
+        "look": {
+          "text": "No mascot or office: a chat and tool-activity app.",
+          "src": [7]
+        },
+        "open": {
+          "text": "Yes: MIT, about 269k GitHub stars (9 Dec 2026).",
+          "src": [1]
+        }
+      },
+      "theyWin": [
+        "you want the widest choice of models;",
+        "you want an agent hosted around the clock by its maker, even with your computer off;",
+        "you want to chat with it from Signal, Discord or WhatsApp."
+      ],
+      "weWin": [
+        "you want a team led by a CEO who plans and hires, not bots you put in a group chat yourself;",
+        "you want memory without a size cap: a folder of notes that grows with your company;",
+        "you want a plan that ticks live, a receipt after every job and one-click Undo;",
+        "you want nothing to pay Offivelle, using the AI plan you already have."
+      ],
+      "switching": [
+        "Open Offivelle Bots → Settings → Bring what your other AI knows. It finds Hermes on this computer by itself.",
+        "Tick what comes over: SOUL.md becomes your CEO’s personality, USER.md goes into your company brief, and MEMORY.md becomes notes in your memory folder.",
+        "Hermes keeps keys next to its memory (.env, auth.json, vault.key): Offivelle Bots never opens them."
+      ],
+      "sources": [
+        {
+          "title": "Hermes Agent on GitHub — README (9 Dec 2026)",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "title": "Hermes Agent — Home page and plans (9 Dec 2026)",
+          "url": "https://hermesagent.com/"
+        },
+        {
+          "title": "Nous Portal — Subscriptions (9 Dec 2026)",
+          "url": "https://portal.nousresearch.com"
+        },
+        {
+          "title": "Startup Fortune — Nous Research launches business agents (Oct 7, 2026)",
+          "url": "https://startupfortune.com/nous-research-confirms-15-billion-valuation-and-launches-business-ai-agents/"
+        },
+        {
+          "title": "Hermes Docs — Installation",
+          "url": "https://hermesagent.com/docs/getting-started/installation"
+        },
+        {
+          "title": "Hermes Docs — Providers",
+          "url": "https://hermesagent.com/docs/integrations/providers"
+        },
+        {
+          "title": "Hermes Docs — Desktop",
+          "url": "https://hermesagent.com/docs/user-guide/desktop"
+        },
+        {
+          "title": "Hermes Docs — Security",
+          "url": "https://hermesagent.com/docs/user-guide/security"
+        },
+        {
+          "title": "Hermes Docs — Memory",
+          "url": "https://hermesagent.com/docs/user-guide/features/memory"
+        },
+        {
+          "title": "Hermes Agent — Release v1.0.0 (Dec 8, 2026)",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "paperclip",
+      "name": "Paperclip",
+      "maker": "Paperclip Labs",
+      "is": "an open-source control panel that runs a company of coding agents with an org chart and budgets.",
+      "cells": {
+        "price": {
+          "text": "Free and self-hosted, with no Paperclip account needed. A cloud version is on a waitlist; no price is published.",
+          "src": [1, 3, 4]
+        },
+        "where": {
+          "text": "Self-hosting has no waitlist or country limit mentioned. The cloud version is invite-only through a waitlist.",
+          "src": [1, 4]
+        },
+        "runs": {
+          "text": "Your own computer or server: a Node.js server with a browser dashboard (needs Node 24.11 or newer), or Docker. Its own native runner is for Mac and Linux. No desktop app yet; it is on their roadmap.",
+          "src": [1, 2]
+        },
+        "brains": {
+          "text": "Directs Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Hermes, OpenClaw and more. Claude and Codex plan sign-in works on your own machine; you can also use API keys or a model gateway such as OpenRouter.",
+          "src": [1, 2]
+        },
+        "agents": {
+          "text": "A company: an org chart of agents with roles, goals and budgets; several people and several organizations in one install.",
+          "src": [1]
+        },
+        "watch": {
+          "text": "Yes, in a dashboard: each agent keeps run transcripts, tasks hold threads and run history, there is an activity log, and files agents make can be previewed. It is task-list style, not a live picture of work.",
+          "src": [1, 7, 8]
+        },
+        "approvals": {
+          "text": "Board approvals for hires and the CEO’s plan, review stages, budget limits that pause work, and per-action settings of Allowed, Ask first or Off for connected apps. You can pause or terminate any agent at any time.",
+          "src": [5, 6, 8]
+        },
+        "data": {
+          "text": "Stays on your server (embedded or your own Postgres). Prompts go to the agents’ providers. Anonymous usage statistics are on by default and can be switched off.",
+          "src": [1, 3]
+        },
+        "memory": {
+          "text": "Not a finished feature: “Memory / Knowledge” is marked in progress on their roadmap. Skills and documents can be edited and keep version history.",
+          "src": [1]
+        },
+        "away": {
+          "text": "While your server is on; agents wake on schedules and run around the clock, and some can run in outside cloud sandboxes you set up.",
+          "src": [1]
+        },
+        "look": {
+          "text": "No characters: a dashboard that looks like a task manager.",
+          "src": [1, 3]
+        },
+        "open": {
+          "text": "Yes: MIT, about 120k GitHub stars (9 Dec 2026).",
+          "src": [1]
+        }
+      },
+      "theyWin": [
+        "you want to govern many agents across several organizations from a browser;",
+        "you also want to direct Gemini CLI, Cursor, Hermes or OpenClaw agents;",
+        "you are happy to run and look after a server."
+      ],
+      "weWin": [
+        "you want an app on your Mac, Ubuntu computer or Windows PC (beta) with no server to run;",
+        "you want a 3D office you can watch, not only a dashboard;",
+        "you want a first finished job within minutes, from a starter job;",
+        "you want a receipt after every job and one-click Undo."
+      ],
+      "sources": [
+        {
+          "title": "Paperclip on GitHub — README (9 Dec 2026)",
+          "url": "https://github.com/paperclipai/paperclip"
+        },
+        {
+          "title": "Paperclip — Release v2026.1106.0 (Nov 6, 2026)",
+          "url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0"
+        },
+        {
+          "title": "Paperclip — Website",
+          "url": "https://paperclip.ing"
+        },
+        {
+          "title": "Paperclip — Waitlist",
+          "url": "https://paperclip.ing/waitlist/"
+        },
+        {
+          "title": "Paperclip Docs — Approvals",
+          "url": "https://docs.paperclip.ing/guides/day-to-day/approvals/"
+        },
+        {
+          "title": "Paperclip Docs — Connectors",
+          "url": "https://docs.paperclip.ing/connectors/"
+        },
+        {
+          "title": "Paperclip Docs — Artifacts",
+          "url": "https://docs.paperclip.ing/guides/day-to-day/artifacts/"
+        },
+        {
+          "title": "Paperclip Docs — Five-minute path",
+          "url": "https://docs.paperclip.ing/guides/getting-started/five-minute-path/"
+        }
+      ]
+    },
+    {
+      "id": "royak",
+      "name": "Royak",
+      "maker": "Royak Labs",
+      "is": "a cloud service where you hire AI employees, give them goals and watch them work in a 3D office.",
+      "cells": {
+        "price": {
+          "text": "Free for good (3 AI employees, 1,000 credits a month, 3 connected apps). Paid: $29 a month or $288 a year, with up to 250 employees and 10,000 credits a month.",
+          "src": [1, 2]
+        },
+        "where": "No list of countries on their pages; for people aged 18 or over (checked 9 Dec 2026).",
+        "runs": {
+          "text": "Their cloud, in a web app. Company data is stored in the EU.",
+          "src": [1, 3]
+        },
+        "brains": {
+          "text": "A choice: Claude, GPT, Gemini and Grok. On the paid plan you pick a model per employee and can use your own key.",
+          "src": [1]
+        },
+        "agents": {
+          "text": "A team: you set up AI employees in departments, with 3 on the free plan and up to 250 on the paid one.",
+          "src": [1, 2]
+        },
+        "watch": {
+          "text": "Yes: a live 3D office, or follow the work in a chat view.",
+          "src": [1]
+        },
+        "approvals": {
+          "text": "Emails, posts and payments wait for your OK on the exact action; it asks again if something changes. Budgets are hard stops, and you can pause one employee or the whole company.",
+          "src": [1]
+        },
+        "data": {
+          "text": "Stored in the EU. Their policy says your content is not used to train AI models. Deleted companies are removed within 30 days.",
+          "src": [3]
+        },
+        "memory": {
+          "text": "Employees keep knowledge, with 100 MB of storage on Free and 5 GB on Paid; CSV export is included. Whether you can read and edit each employee’s memory is not stated.",
+          "src": [1, 2]
+        },
+        "away": {
+          "text": "Yes: it runs in their cloud.",
+          "src": [1]
+        },
+        "look": {
+          "text": "A 3D office with named AI employees, plus a chat view.",
+          "src": [1]
+        },
+        "open": "No."
+      },
+      "theyWin": [
+        "you want nothing to install and work that runs while your computer is off;",
+        "you want a free plan without owning an AI plan, with models from four makers to pick from;",
+        "you want a hosted service with data kept in the EU."
+      ],
+      "weWin": [
+        "you’d rather not buy credits: use your own ChatGPT or Claude plan, or free models on your computer;",
+        "you want your work and memory as plain notes in a folder you own;",
+        "you want the code open (Apache-2.0) so anyone can check it;",
+        "you want a free app that works in every country, with the CEO hiring from 46 roles."
+      ],
+      "sources": [
+        {
+          "title": "Royak — Home page (9 Dec 2026)",
+          "url": "https://royak.app"
+        },
+        {
+          "title": "Royak — Pricing (9 Dec 2026)",
+          "url": "https://royak.app/pricing"
+        },
+        {
+          "title": "Royak — Privacy policy (9 Dec 2026)",
+          "url": "https://royak.app/privacy"
+        }
+      ]
+    },
+    {
+      "id": "claude-cowork",
+      "name": "Claude Cowork",
+      "maker": "Anthropic",
+      "is": "Claude’s own agent for files and tasks, on your Claude plan.",
+      "cells": {
+        "price": {
+          "text": "Paid Claude plans only: Pro $20 a month ($17 if billed yearly), Max $100, Ultra $200, Team from $20 to $25 per seat. The free plan does not include it. Long tasks use more of your plan’s usage than quick chats.",
+          "src": [1, 2, 4]
+        },
+        "where": {
+          "text": "Countries on Anthropic’s supported list (about 185). Not stated on their pages: an age limit or a waitlist (checked 9 Dec 2026).",
+          "src": [6]
+        },
+        "runs": {
+          "text": "Anthropic’s cloud: new tasks on Pro, Max and Ultra run there since October 6, 2026, with no “only on my computer” option. Your local files, browser and computer control work only while the desktop app is open. Apps for Mac, Windows and Linux (beta), web, iPhone, Android and a Chrome side panel.",
+          "src": [1, 2]
+        },
+        "brains": {
+          "text": "Claude only, on your Claude plan.",
+          "src": [1]
+        },
+        "agents": {
+          "text": "One agent that splits big jobs into subtasks and can run several sub-agents at once.",
+          "src": [2]
+        },
+        "watch": {
+          "text": "A step-by-step progress view with Claude’s reasoning; you can steer mid-task, and check in or redirect from another device. Your phone pings when it finishes or needs you. Not stated on their pages: replay or one-click undo.",
+          "src": [1, 2]
+        },
+        "approvals": {
+          "text": "Three modes: Manual (asks before every action), Auto (read-only is allowed, Claude checks the rest) and Skip (no checks). Deleting files always needs your explicit OK. It works only in folders you connect.",
+          "src": [2]
+        },
+        "data": {
+          "text": "Cloud sessions and files are saved to your Claude account; deleting a task removes it from storage within 30 days. On Free, Pro and Max you choose whether chats help train Claude, in Settings → Privacy; Team and Enterprise are excluded from that change.",
+          "src": [1, 2, 3]
+        },
+        "memory": {
+          "text": "Yes: you can open, edit and remove what Claude remembers (Settings → Your Claude → Manage), and ask it to write the memories out so you can save them. Memory can be turned off for a single task. It is not plain files you own.",
+          "src": [2, 5]
+        },
+        "away": {
+          "text": "Yes: cloud tasks keep going with your laptop closed, and new scheduled tasks run with no device online. Tasks that use your local files stop if the app closes or the computer sleeps.",
+          "src": [1, 2]
+        },
+        "look": "Not stated on their pages (checked 16 Nov 2026): it appears as a Cowork option in the Claude chat box.",
+        "open": "No."
+      },
+      "theyWin": [
+        "you already pay for Claude and want Anthropic’s own agent with nothing else to install;",
+        "you want it on the web and your phone, with tasks that keep running in their cloud and a ping when it needs you;",
+        "you want scheduled tasks to run with your laptop shut."
+      ],
+      "weWin": [
+        "you want a team of agents with roles, in an office you can watch, or in a chat view;",
+        "you want to mix ChatGPT, Claude and free local models;",
+        "you want your work and memory kept on your own computer as plain notes you own;",
+        "you want a receipt after every job and one-click Undo, and any day replayed."
+      ],
+      "sources": [
+        {
+          "title": "Claude Help — Use Claude Cowork on web, desktop and mobile",
+          "url": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile"
+        },
+        {
+          "title": "Claude Help — Get started with Claude Cowork",
+          "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork"
+        },
+        {
+          "title": "Anthropic — Updates to our consumer terms (Aug 28, 2025)",
+          "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+        },
+        {
+          "title": "Claude — Pricing (9 Dec 2026)",
+          "url": "https://claude.com/pricing"
+        },
+        {
+          "title": "Claude Help — Importing and exporting your memory",
+          "url": "https://support.claude.com/en/articles/12123587-importing-and-exporting-your-memory"
+        },
+        {
+          "title": "Anthropic — Supported countries and regions",
+          "url": "https://www.anthropic.com/supported-countries"
+        }
+      ]
+    },
+    {
+      "id": "gemini-spark",
+      "name": "Gemini Spark",
+      "maker": "Google",
+      "is": "Google’s always-on agent inside Gemini. Google renamed it “Task” (“Tasks in Gemini”) and shows it as a Chat and Task switch in the Gemini app.",
+      "cells": {
+        "price": {
+          "text": "Free: Google offers Tasks free of charge to adults in 190 countries and territories. Paid Google AI plans give more use: Plus ($4.99 a month), Pro ($19.99) and Ultra (from $99.99). Google does not publish the limits. Up to 15 tasks at once.",
+          "src": [2, 3, 6]
+        },
+        "where": {
+          "text": "Free of charge in 190 countries and territories, but not in the EEA, the UK, Switzerland or Nigeria. Adults 18 and over, on a personal Google account (not work or school).",
+          "src": [2, 6]
+        },
+        "runs": {
+          "text": "Google’s cloud: a remote browser that keeps going if your device closes (phone only) and a remote computer for code. Apps for iPhone/Android and Mac, and the web; Chrome browsing on desktop.",
+          "src": [2]
+        },
+        "brains": {
+          "text": "Google’s own model: its post of 17 November 2026 says Tasks run on Gemini 4 Hydrogen. No choice of model is described.",
+          "src": [7]
+        },
+        "agents": {
+          "text": "One personal agent per account that runs many tasks and schedules; personal accounts only, no team mode.",
+          "src": [2]
+        },
+        "watch": {
+          "text": "A work panel on each task lists steps done, current and planned, and the files it read or changed. You can take over the browser yourself. Workspace actions can be undone from the link in its confirmation. Not stated: replay.",
+          "src": [2]
+        },
+        "approvals": {
+          "text": "Asks before browsing, and always before sending, buying, submitting forms or signing in with Google, even if you set “Always allow”. Stop from the Gemini box or Chrome panel. A schedule that runs while you’re offline may not be stoppable.",
+          "src": [2]
+        },
+        "data": {
+          "text": "Needs History switched on. A setting inside Gemini History decides whether your chats, tasks and connected-app data are used to train Google’s models; some chats are read by human reviewers either way. Saved browser sign-ins can be deleted in Settings.",
+          "src": [2, 4]
+        },
+        "memory": {
+          "text": "Partly: its “Memory summary” (Settings → Personal Intelligence) can be read, with a change history, and edited by asking Gemini. Not stated: a file export. It needs History and Memory switched on, and works in the mobile app and on the web.",
+          "src": [2, 5]
+        },
+        "away": {
+          "text": "Yes: tasks and schedules can run in Google’s cloud with your device closed (the remote browser on phones).",
+          "src": [2]
+        },
+        "look": {
+          "text": "No character: a Chat and Task switch next to the prompt box, and a progress panel.",
+          "src": [2]
+        },
+        "open": "No."
+      },
+      "theyWin": [
+        "you live in Gmail, Docs, Calendar and Chrome and want an agent woven into them;",
+        "you want it working around the clock in the cloud, with a phone app;",
+        "you want a progress panel and a plain stop button, free to start."
+      ],
+      "weWin": [
+        "you’re in Europe, the UK, Switzerland or Nigeria, where Task is not offered;",
+        "you want a team for your business, not one personal assistant on a personal account;",
+        "you want to choose the AI and keep your work and memory on your own computer, with no training on it by us;",
+        "you don’t want to leave a history switch on just to use the agent."
+      ],
+      "sources": [
+        {
+          "title": "The Next Web — Gemini Spark not in Europe (Sep 9, 2026)",
+          "url": "https://thenextweb.com/news/gemini-spark-not-in-europe"
+        },
+        {
+          "title": "Gemini Help — Tasks in Gemini (formerly Spark)",
+          "url": "https://support.google.com/gemini/answer/17094507?hl=en"
+        },
+        {
+          "title": "Google Gemini — Subscriptions (US prices)",
+          "url": "https://gemini.google/subscriptions/?hl=en"
+        },
+        {
+          "title": "Gemini Help — Gemini Apps Privacy Hub",
+          "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+        },
+        {
+          "title": "Gemini Help — View and manage your Memory summary",
+          "url": "https://support.google.com/gemini/answer/18617127"
+        },
+        {
+          "title": "Google Gemini — Tasks in Gemini (overview, checked 9 Dec 2026)",
+          "url": "https://gemini.google/overview/agent/spark/"
+        },
+        {
+          "title": "Google — How to use Tasks in Gemini for personal assistance (Nov 17, 2026)",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+        }
+      ]
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "maker": "Manus",
+      "is": "a cloud agent with its own computer and a free daily allowance, now an independent company again after Meta’s purchase was undone.",
+      "cells": {
+        "price": {
+          "text": "Free: 300 credits a day, 1 task at a time, 2 scheduled automations. Pro from $20 a month (4,000+ credits) or from $40 (8,000+ credits); 17% off if billed yearly. Team from $20 per seat a month. A Cloud Computer is a separate purchase.",
+          "src": [1, 2, 4]
+        },
+        "where": "Not stated on their pages (checked 9 Dec 2026). Some accounts in unnamed regions had their data deleted in August 2026 because of the Meta unwind.",
+        "runs": {
+          "text": "Manus’s cloud sandbox by default, on the web, iPhone and Android. The Manus Studio desktop app (Mac with Apple silicon, Windows 10/11) can work on your own computer while it is on. A paid Cloud Computer stays on around the clock.",
+          "src": [2, 5, 10]
+        },
+        "brains": {
+          "text": "Manus picks the model for each step; no choice for you. Its Team page says you can also bring your own API key.",
+          "src": [3, 4]
+        },
+        "agents": {
+          "text": "One agent that can start hundreds of sub-agents in a task. Team plans share projects and credits; the separate Cue app lets personal agents join group chats.",
+          "src": [2, 3, 4]
+        },
+        "watch": {
+          "text": "From your phone you can watch your computer’s desktop live while Manus works on it. Team guests can watch task replays. Not stated on their pages: a step list for ordinary tasks, or undo.",
+          "src": [2, 3]
+        },
+        "approvals": {
+          "text": "In the desktop app: “Ask for approval”, “Approve for me” (default; safe actions pass, risky ones are blocked) or “Full access”. Network use and changes outside the workspace need your OK in the first two. You can stop a task at any time.",
+          "src": [5]
+        },
+        "data": {
+          "text": "Tasks are private by default and run in Manus’s cloud. Manus says it never lets model providers train on Team customer data; its pricing help page lists a training opt-out as a Team feature. For personal plans: not stated on pages I could read.",
+          "src": [1, 3, 9]
+        },
+        "memory": "Not stated on their pages (checked 16 Nov 2026).",
+        "away": {
+          "text": "Yes: cloud tasks and the Cloud Computer run without your device. The desktop app’s local work needs your computer on.",
+          "src": [5]
+        },
+        "look": "Not stated on their pages (checked 16 Nov 2026).",
+        "open": "No."
+      },
+      "theyWin": [
+        "you want a real free tier with no AI plan of your own;",
+        "you want it working in the cloud with your computer off, and nothing to install;",
+        "you want built-in tools such as video, slides, games and websites, and event-triggered automations."
+      ],
+      "weWin": [
+        "you’d rather not buy credits: use your own AI plan or free local models;",
+        "you want your work and memory on your own computer as plain notes you own;",
+        "you want to watch your team work, replay any day, and approve each risky step;",
+        "you want to choose which AI does the work."
+      ],
+      "sources": [
+        {
+          "title": "Manus Help — Membership pricing",
+          "url": "https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus"
+        },
+        {
+          "title": "TestingCatalog — Manus 2.0 launches (Sep 29, 2026)",
+          "url": "https://www.testingcatalog.com/manus-2-0-launches-with-studio-cloud-computer-and-cue/"
+        },
+        {
+          "title": "Manus — Teams and Enterprise",
+          "url": "https://manus.im/team"
+        },
+        {
+          "title": "Manus — Introducing Manus for Business (Oct 13)",
+          "url": "https://manus.im/blog/manus-team-plan"
+        },
+        {
+          "title": "Manus Docs — Manus Studio",
+          "url": "https://manus.im/docs/features/desktop"
+        },
+        {
+          "title": "Manus — Manus resumes independent operations (Sep 1, 2026)",
+          "url": "https://manus.im/blog/manus-resumes-independent-operations"
+        },
+        {
+          "title": "VKTR — Manus raises $500M (Oct 8, 2026)",
+          "url": "https://www.vktr.com/ai-platforms/manus-raises-500m-in-first-round-since-china-blocked-meta-deal/"
+        },
+        {
+          "title": "Manus Help — Service change overview",
+          "url": "https://help.manus.im/en/articles/16147831-service-change-overview-what-s-happening-and-am-i-affected"
+        },
+        {
+          "title": "Manus Help — Who can see my tasks?",
+          "url": "https://help.manus.im/en/articles/11711929-who-can-see-my-tasks"
+        },
+        {
+          "title": "Manus — Rebuilding Manus with Manus (Oct 30, 2026)",
+          "url": "https://manus.im/blog/rebuilding-manus-with-manus"
+        }
+      ]
+    }
+  ]
+}

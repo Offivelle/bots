@@ -1,0 +1,231 @@
+/* The device check: this computer, the verdict, and the local models that fit it. */
+
+.device-rows {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.device-row {
+  display: grid;
+  grid-template-columns: 20px 86px minmax(0, auto) 1fr;
+  align-items: baseline;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgb(var(--ink) / 0.05);
+  animation: device-in 0.35s var(--spring) both;
+}
+.device-row:nth-child(2) {
+  animation-delay: 0.06s;
+}
+.device-row:nth-child(3) {
+  animation-delay: 0.12s;
+}
+.device-row:nth-child(4) {
+  animation-delay: 0.18s;
+}
+.device-row:nth-child(5) {
+  animation-delay: 0.24s;
+}
+.device-row svg {
+  align-self: center;
+  color: var(--accent);
+}
+.device-label {
+  color: var(--muted);
+}
+.device-row .hint {
+  justify-self: end;
+  text-align: right;
+}
+@keyframes device-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@media (max-width: 560px) {
+  .device-row {
+    grid-template-columns: 20px 1fr;
+  }
+  .device-row strong,
+  .device-row .hint {
+    grid-column: 2;
+    justify-self: start;
+    text-align: left;
+  }
+}
+
+.device-verdict {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgb(var(--good-rgb) / 0.45);
+  background: rgb(var(--good-rgb) / 0.1);
+}
+.device-verdict.small,
+.device-verdict.cloud {
+  border-color: rgb(var(--accent-rgb) / 0.45);
+  background: rgb(var(--accent-rgb) / 0.08);
+}
+.device-verdict span {
+  color: var(--muted);
+  font-size: calc(13px * var(--fs));
+}
+
+.device-sub {
+  margin: 16px 0 8px;
+  font-size: calc(13px * var(--fs));
+  font-weight: 650;
+}
+.model-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+}
+.model-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid var(--ctl-border);
+  background: rgb(var(--ink) / 0.06);
+}
+.model-card.best {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / 0.22);
+}
+.model-card .ready-chip {
+  position: static;
+}
+.model-head {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  min-height: 20px;
+}
+.model-label {
+  font-size: calc(11px * var(--fs));
+  font-weight: 650;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: var(--accent);
+  background: rgb(var(--accent-rgb) / 0.14);
+}
+.model-label.small {
+  color: var(--muted);
+  background: rgb(var(--ink) / 0.1);
+}
+.model-card dl {
+  margin: 6px 0 0;
+  display: grid;
+  gap: 2px;
+  font-size: calc(12px * var(--fs));
+}
+.model-card dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.model-card dt {
+  color: var(--muted);
+}
+.model-card dd {
+  margin: 0;
+  text-align: right;
+}
+
+.device-all {
+  margin-top: 14px;
+  font-size: calc(13px * var(--fs));
+}
+.device-all summary {
+  cursor: pointer;
+  color: var(--muted);
+}
+.model-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  max-height: 220px;
+  overflow-y: auto;
+  display: grid;
+  gap: 2px;
+}
+.model-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+.model-list li:nth-child(odd) {
+  background: rgb(var(--ink) / 0.04);
+}
+.fit {
+  font-weight: 600;
+}
+.fit.fits {
+  color: var(--good-text);
+}
+.fit.tight,
+.fit.slow {
+  color: var(--accent);
+}
+.fit.too-big {
+  color: var(--muted);
+}
+
+.device footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+/* "What is sent?": the exact anonymous ping, before the owner decides. */
+.usage-preview {
+  margin: 6px 0 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgb(var(--ink) / 0.06);
+  font-size: calc(11px * var(--fs));
+  white-space: pre-wrap;
+  user-select: text;
+}
+
+/* "Add your own" (characters in the look picker, objects in the 3D-objects panel). */
+.own-upload,
+.form fieldset.own-upload {
+  gap: 12px;
+  margin: 10px 0;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+}
+.own-upload .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.own-upload .row .grow {
+  flex: 1 1 220px;
+}
+.own-models {
+  margin: 12px 0;
+}
+.own-models summary {
+  cursor: pointer;
+  color: var(--muted);
+}

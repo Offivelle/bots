@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.context7",
+  "name": "Context7 docs",
+  "version": "4.1.1",
+  "kind": "mcp",
+  "summary": "Up-to-date documentation for code libraries, so agents don't write against old APIs.",
+  "description": "Upstash's Context7: agents look up current docs and examples for thousands of libraries. Lookups go to Context7's hosted service; a free key gives higher limits.",
+  "category": "Code",
+  "publisher": {
+    "name": "Upstash",
+    "url": "https://github.com/upstash/context7"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/upstash/context7",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "bcc128c392c2da20c0a4e85eb7351af3b8515238a99c28fbd9b11fa9ed53e80c",
+      "bytes": 49265
+    },
+    {
+      "path": "package.json",
+      "sha256": "5ff350ff16c359d5570ba9beb69f1171f9e3de18472c55a5eec6f43b3ca2ac20",
+      "bytes": 120
+    }
+  ],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "api_key",
+      "label": "Context7 API key (optional)",
+      "type": "secret",
+      "help": "Optional, for higher limits: https://context7.com/dashboard"
+    }
+  ],
+  "spec": {
+    "runtime": "node",
+    "command": "context7-mcp",
+    "package": {
+      "name": "@upstash/context7-mcp",
+      "version": "4.1.1"
+    },
+    "env": {
+      "CONTEXT7_API_KEY": "${secret.api_key}"
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "drL5CH41gW86Wpba+ANsoUmsEZuFMm+9MLVpMhuqTDovrlh7/Ipzn0XcfAJbkdXL6+RAFj/oaCEVEO2ODLOlAQ=="
+  }
+}

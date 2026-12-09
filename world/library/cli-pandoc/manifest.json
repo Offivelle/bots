@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "offivelle.cli.pandoc",
+  "name": "Pandoc document converter",
+  "version": "3.13.0",
+  "kind": "cli",
+  "summary": "Turns a document into another kind: Word, web page, Markdown, e-book, slides.",
+  "description": "Pandoc converts documents between formats: Markdown, Word (.docx), OpenDocument, web pages (HTML), e-books (EPUB), slides and many more. Your bots use it to hand you a Word file of a report they wrote, or to read a Word file you gave them. Making a PDF needs extra software that is not included.",
+  "category": "Documents",
+  "publisher": {
+    "name": "John MacFarlane and the Pandoc contributors",
+    "url": "https://pandoc.org"
+  },
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://pandoc.org",
+  "source": {
+    "type": "release",
+    "assets": [
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "url": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-arm64-macOS.zip",
+        "sha256": "f436d18bebbfb3ddd326597686dacab9fac5dc23bd060495020f35a28a43a7c3"
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "url": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-x86_64-macOS.zip",
+        "sha256": "1823278715aa405aaf21b59cde5dc789346aa8d4fc307467f9a9ee84162bedc5"
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "url": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-linux-amd64.tar.gz",
+        "sha256": "38aa33b325a2bc96a4c39409631212db55702f564250bcdbead180b3bf646389"
+      },
+      {
+        "platform": "linux",
+        "arch": "arm64",
+        "url": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-linux-arm64.tar.gz",
+        "sha256": "21e1d4ba09bd0b334590d204580fd4f6629b21be4ab6a32b26cc98982e9e0c68"
+      }
+    ]
+  },
+  "files": [],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": true,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runtime": "binary",
+    "command": "pandoc",
+    "path": "bin/pandoc",
+    "usage": "Convert a file: [\"report.md\", \"-o\", \"report.docx\"]. The kind is taken from the file endings (.md, .docx, .html, .odt, .epub, .pptx, .txt…). A web page that stands alone: [\"notes.md\", \"-s\", \"-o\", \"notes.html\"]. Read a Word file as Markdown: [\"letter.docx\", \"-t\", \"markdown\"]. PDF output is not available.",
+    "timeoutSeconds": 120
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "K1QoAgy7/xthVplr8Mo5a6eFcLJZmUHFmcFh0KilRQobykWbBoL5oKqovKel/9m1BovixwwC2pLfqj+ACxjwDQ=="
+  }
+}

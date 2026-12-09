@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "offivelle.skill-page-check",
+  "name": "Page check",
+  "version": "1.0.0",
+  "kind": "skill",
+  "summary": "Check a web page you made before telling the owner it is ready.",
+  "description": "Check a web page you made before telling the owner it is ready. Use after writing or changing any HTML page, landing page or small website, and before saying \"done\".",
+  "category": "Web",
+  "publisher": {
+    "name": "Offivelle",
+    "url": "https://github.com/Offivelle/bots"
+  },
+  "license": "Apache-2.0",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a0ce1d0770909c83558cd8283cd0f0001f702cc6075666953d211f4f1d05dcb1",
+      "bytes": 1955
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "path": "."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "opHqX/Po1AmrCNlNEIiDKnQs5ry9xQI3yqM/br/I3pozDMn2FfiD5T1SHdmTY+RFCyDh4q+TBqaKIM39vTcQCA=="
+  }
+}

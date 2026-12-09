@@ -1,0 +1,818 @@
+{
+  "version": 1,
+  "generated": "2026-10-06",
+  "models": [
+    {
+      "id": "tev1:0.8b",
+      "name": "tev1 0.8B",
+      "maker": "",
+      "license": "Apache-2.0",
+      "params": 0.8,
+      "activeParams": 0.8,
+      "sizeGb": 0.81,
+      "kvMibPer1k": 11.72,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 1.2,
+      "reviewed": false
+    },
+    {
+      "id": "qwen3.5:0.8b",
+      "name": "Qwen 3.5 0.8B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 0.8,
+      "activeParams": 0.8,
+      "sizeGb": 1.32,
+      "kvMibPer1k": 11.72,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 1,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3-vl:2b",
+      "name": "Qwen3 VL 2B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 2.1,
+      "activeParams": 2.1,
+      "sizeGb": 1.9,
+      "kvMibPer1k": 109.38,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 1.5,
+      "reviewed": true
+    },
+    {
+      "id": "granite4.1:3b",
+      "name": "Granite 4.1 3B",
+      "maker": "IBM",
+      "license": "Apache-2.0",
+      "params": 3.4,
+      "activeParams": 3.4,
+      "sizeGb": 2.1,
+      "kvMibPer1k": 78.13,
+      "kvFixedMib": 0,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools"
+      ],
+      "kind": "dense",
+      "quality": 1.6,
+      "reviewed": true
+    },
+    {
+      "id": "nemotron-3-nano:4b",
+      "name": "Nemotron 3 Nano 4B",
+      "maker": "NVIDIA",
+      "license": "NVIDIA Open Model",
+      "params": 4,
+      "activeParams": 4,
+      "sizeGb": 2.84,
+      "kvMibPer1k": 15.63,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 2.2,
+      "reviewed": true
+    },
+    {
+      "id": "ministral-3:3b",
+      "name": "Ministral 3 3B",
+      "maker": "Mistral",
+      "license": "Apache-2.0",
+      "params": 3.8,
+      "activeParams": 3.8,
+      "sizeGb": 3,
+      "kvMibPer1k": 101.56,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 1.6,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3.5:2b",
+      "name": "Qwen 3.5 2B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 1.9,
+      "activeParams": 1.9,
+      "sizeGb": 3.1,
+      "kvMibPer1k": 11.72,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 1.6,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3-vl:4b",
+      "name": "Qwen3 VL 4B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 4.4,
+      "activeParams": 4.4,
+      "sizeGb": 3.3,
+      "kvMibPer1k": 140.63,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 2.2,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3.5:4b",
+      "name": "Qwen 3.5 4B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 4.2,
+      "activeParams": 4.2,
+      "sizeGb": 4,
+      "kvMibPer1k": 31.25,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 2.4,
+      "reviewed": true
+    },
+    {
+      "id": "tev1:4b",
+      "name": "tev1 4B",
+      "maker": "",
+      "license": "Apache-2.0",
+      "params": 4.2,
+      "activeParams": 4.2,
+      "sizeGb": 4.5,
+      "kvMibPer1k": 31.25,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 2.6,
+      "reviewed": false
+    },
+    {
+      "id": "lfm2.5:8b",
+      "name": "LFM 2.5 8B",
+      "maker": "Liquid AI",
+      "license": "LFM Open",
+      "params": 8.5,
+      "activeParams": 1.7,
+      "sizeGb": 5.2,
+      "kvMibPer1k": 11.72,
+      "kvFixedMib": 0,
+      "contextMax": 128000,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 2.6,
+      "reviewed": true,
+      "note": "Very fast: only about 1B of its 8B parameters work on each word."
+    },
+    {
+      "id": "granite4.1:8b",
+      "name": "Granite 4.1 8B",
+      "maker": "IBM",
+      "license": "Apache-2.0",
+      "params": 8.8,
+      "activeParams": 8.8,
+      "sizeGb": 5.35,
+      "kvMibPer1k": 156.25,
+      "kvFixedMib": 0,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools"
+      ],
+      "kind": "dense",
+      "quality": 2.6,
+      "reviewed": true
+    },
+    {
+      "id": "ornith:9b",
+      "name": "ornith 9B",
+      "maker": "",
+      "license": "MIT",
+      "params": 9,
+      "activeParams": 9,
+      "sizeGb": 5.63,
+      "kvMibPer1k": 31.25,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 3.5,
+      "reviewed": false
+    },
+    {
+      "id": "ministral-3:8b",
+      "name": "Ministral 3 8B",
+      "maker": "Mistral",
+      "license": "Apache-2.0",
+      "params": 8.9,
+      "activeParams": 8.9,
+      "sizeGb": 6.02,
+      "kvMibPer1k": 132.81,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 2.6,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3-vl:8b",
+      "name": "Qwen3 VL 8B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 8.8,
+      "activeParams": 8.8,
+      "sizeGb": 6.14,
+      "kvMibPer1k": 140.63,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 3,
+      "reviewed": true
+    },
+    {
+      "id": "gemma4:e2b",
+      "name": "Gemma 4 E2B",
+      "maker": "Google",
+      "license": "Apache-2.0",
+      "params": 4.6,
+      "activeParams": 4.6,
+      "sizeGb": 7.5,
+      "kvMibPer1k": 13.67,
+      "kvFixedMib": 14,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision",
+        "audio"
+      ],
+      "kind": "dense",
+      "quality": 1.6,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3.5:9b",
+      "name": "Qwen 3.5 9B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 9,
+      "activeParams": 9,
+      "sizeGb": 7.6,
+      "kvMibPer1k": 31.25,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 3.2,
+      "reviewed": true
+    },
+    {
+      "id": "gemma4:12b",
+      "name": "Gemma 4 12B",
+      "maker": "Google",
+      "license": "Apache-2.0",
+      "params": 11.9,
+      "activeParams": 11.9,
+      "sizeGb": 8.02,
+      "kvMibPer1k": 15.63,
+      "kvFixedMib": 320,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision",
+        "audio"
+      ],
+      "kind": "dense",
+      "quality": 3.2,
+      "reviewed": true
+    },
+    {
+      "id": "ministral-3:14b",
+      "name": "Ministral 3 14B",
+      "maker": "Mistral",
+      "license": "Apache-2.0",
+      "params": 13.9,
+      "activeParams": 13.9,
+      "sizeGb": 9.1,
+      "kvMibPer1k": 156.25,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 3.1,
+      "reviewed": true
+    },
+    {
+      "id": "gemma4:e4b",
+      "name": "Gemma 4 E4B",
+      "maker": "Google",
+      "license": "Apache-2.0",
+      "params": 7.5,
+      "activeParams": 7.5,
+      "sizeGb": 9.5,
+      "kvMibPer1k": 27.34,
+      "kvFixedMib": 35,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision",
+        "audio"
+      ],
+      "kind": "dense",
+      "quality": 2.2,
+      "reviewed": true
+    },
+    {
+      "id": "nimble:9b",
+      "name": "nimble 9B",
+      "maker": "",
+      "license": "Apache-2.0",
+      "params": 9,
+      "activeParams": 9,
+      "sizeGb": 9.53,
+      "kvMibPer1k": 31.25,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 3.5,
+      "reviewed": false
+    },
+    {
+      "id": "gpt-oss:20b",
+      "name": "gpt-oss 20B",
+      "maker": "OpenAI",
+      "license": "Apache-2.0",
+      "params": 20.9,
+      "activeParams": 4.2,
+      "sizeGb": 14,
+      "kvMibPer1k": 23.44,
+      "kvFixedMib": 3,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "moe",
+      "quality": 4,
+      "reviewed": true
+    },
+    {
+      "id": "devstral-small-2:24b",
+      "name": "Devstral Small 2 24B",
+      "maker": "Mistral",
+      "license": "Apache-2.0",
+      "params": 24,
+      "activeParams": 24,
+      "sizeGb": 15.18,
+      "kvMibPer1k": 156.25,
+      "kvFixedMib": 0,
+      "contextMax": 393216,
+      "capabilities": [
+        "tools",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 3.6,
+      "reviewed": true,
+      "note": "Best at code."
+    },
+    {
+      "id": "granite4.1:30b",
+      "name": "Granite 4.1 30B",
+      "maker": "IBM",
+      "license": "Apache-2.0",
+      "params": 28.9,
+      "activeParams": 28.9,
+      "sizeGb": 17.49,
+      "kvMibPer1k": 250,
+      "kvFixedMib": 0,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools"
+      ],
+      "kind": "dense",
+      "quality": 3.5,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3.8:27b",
+      "name": "Qwen 3.8 27B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 27.3,
+      "activeParams": 27.3,
+      "sizeGb": 18,
+      "kvMibPer1k": 62.5,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 4.6,
+      "reviewed": true
+    },
+    {
+      "id": "muse-glimmer:30b",
+      "name": "Muse Glimmer 30B",
+      "maker": "Meta",
+      "license": "Apache-2.0",
+      "params": 27.9,
+      "activeParams": 27.9,
+      "sizeGb": 18.16,
+      "kvMibPer1k": 12.7,
+      "kvFixedMib": 78,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 4.5,
+      "reviewed": true,
+      "note": "Tuned for tool use and long agent tasks."
+    },
+    {
+      "id": "qwen3.6:27b",
+      "name": "Qwen 3.6 27B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 27.3,
+      "activeParams": 27.3,
+      "sizeGb": 19,
+      "kvMibPer1k": 62.5,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 4.4,
+      "reviewed": true
+    },
+    {
+      "id": "gemma4:26b",
+      "name": "Gemma 4 26B",
+      "maker": "Google",
+      "license": "Apache-2.0",
+      "params": 25.2,
+      "activeParams": 3.8,
+      "sizeGb": 19,
+      "kvMibPer1k": 19.53,
+      "kvFixedMib": 200,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision",
+        "audio"
+      ],
+      "kind": "moe",
+      "quality": 4,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3.5:27b",
+      "name": "Qwen 3.5 27B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 26.9,
+      "activeParams": 26.9,
+      "sizeGb": 20,
+      "kvMibPer1k": 62.5,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 4.1,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3-vl:30b",
+      "name": "Qwen3 VL 30B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 31.1,
+      "activeParams": 3.9,
+      "sizeGb": 20,
+      "kvMibPer1k": 93.75,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "moe",
+      "quality": 3.8,
+      "reviewed": true
+    },
+    {
+      "id": "gemma4:31b",
+      "name": "Gemma 4 31B",
+      "maker": "Google",
+      "license": "Apache-2.0",
+      "params": 30.7,
+      "activeParams": 30.7,
+      "sizeGb": 20.39,
+      "kvMibPer1k": 78.13,
+      "kvFixedMib": 800,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision",
+        "audio"
+      ],
+      "kind": "dense",
+      "quality": 4.3,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3-vl:32b",
+      "name": "Qwen3 VL 32B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 33.4,
+      "activeParams": 33.4,
+      "sizeGb": 21,
+      "kvMibPer1k": 250,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 4,
+      "reviewed": true
+    },
+    {
+      "id": "ornith:35b",
+      "name": "ornith 35B",
+      "maker": "",
+      "license": "MIT",
+      "params": 34.7,
+      "activeParams": 3.5,
+      "sizeGb": 21.17,
+      "kvMibPer1k": 19.53,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 3.7,
+      "reviewed": false
+    },
+    {
+      "id": "qwen3.5:35b",
+      "name": "Qwen 3.5 35B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 34.7,
+      "activeParams": 3.5,
+      "sizeGb": 22.07,
+      "kvMibPer1k": 19.53,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 4,
+      "reviewed": true
+    },
+    {
+      "id": "qwen3.6:35b-a3b",
+      "name": "Qwen 3.6 35B-A3B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 35.5,
+      "activeParams": 3.5,
+      "sizeGb": 24,
+      "kvMibPer1k": 19.53,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 4,
+      "reviewed": true
+    },
+    {
+      "id": "nemotron-3-nano:30b",
+      "name": "Nemotron 3 Nano 30B",
+      "maker": "NVIDIA",
+      "license": "NVIDIA Open Model",
+      "params": 31.6,
+      "activeParams": 3.6,
+      "sizeGb": 24.27,
+      "kvMibPer1k": 5.86,
+      "kvFixedMib": 0,
+      "contextMax": 1048576,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 3.6,
+      "reviewed": true
+    },
+    {
+      "id": "nemotron-3.5-lightning:30b-a3b",
+      "name": "Nemotron 3.5 Lightning 30B-A3B",
+      "maker": "NVIDIA",
+      "license": "NVIDIA Open Model",
+      "params": 32.9,
+      "activeParams": 3.7,
+      "sizeGb": 25.43,
+      "kvMibPer1k": 6.84,
+      "kvFixedMib": 0,
+      "contextMax": 1048576,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "hybrid",
+      "quality": 4,
+      "reviewed": true
+    },
+    {
+      "id": "nemotron3:33b",
+      "name": "nemotron3 33B",
+      "maker": "",
+      "license": "see ollama.com",
+      "params": 33,
+      "activeParams": 5,
+      "sizeGb": 28,
+      "kvMibPer1k": 5.86,
+      "kvFixedMib": 0,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 3.9,
+      "reviewed": false
+    },
+    {
+      "id": "gpt-oss:120b",
+      "name": "gpt-oss 120B",
+      "maker": "OpenAI",
+      "license": "Apache-2.0",
+      "params": 116.8,
+      "activeParams": 5.7,
+      "sizeGb": 65.37,
+      "kvMibPer1k": 35.16,
+      "kvFixedMib": 5,
+      "contextMax": 131072,
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "kind": "moe",
+      "quality": 5,
+      "reviewed": true
+    },
+    {
+      "id": "mistral-medium-3.5:128b",
+      "name": "mistral-medium-3.5 128B",
+      "maker": "",
+      "license": "see ollama.com",
+      "params": 127.7,
+      "activeParams": 127.7,
+      "sizeGb": 80.24,
+      "kvMibPer1k": 343.75,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "dense",
+      "quality": 4,
+      "reviewed": false
+    },
+    {
+      "id": "qwen3.5:122b",
+      "name": "Qwen 3.5 122B",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "params": 125.1,
+      "activeParams": 12.7,
+      "sizeGb": 81.37,
+      "kvMibPer1k": 23.44,
+      "kvFixedMib": 0,
+      "contextMax": 262144,
+      "capabilities": [
+        "tools",
+        "thinking",
+        "vision"
+      ],
+      "kind": "hybrid",
+      "quality": 4.8,
+      "reviewed": true
+    }
+  ],
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "Nb/VKgfELzZVhcD9OeqaoW4TRi2AA7kXo+tFFfYb+7fiQEtDk06Dfx9SuljoLlHekhMx6o7h4L2zNWrMVpORDQ=="
+  }
+}

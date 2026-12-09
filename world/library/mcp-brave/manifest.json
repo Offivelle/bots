@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.brave",
+  "name": "Brave Search",
+  "version": "2.1.4",
+  "kind": "mcp",
+  "summary": "Search the web, news and images with Brave's independent index (your own API key).",
+  "description": "Brave's official MCP server. Needs a Brave Search API key (free tier available); the key stays in your key store and agents never see it.",
+  "category": "Web",
+  "publisher": {
+    "name": "Brave Software",
+    "url": "https://github.com/brave/brave-search-mcp-server"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/brave/brave-search-mcp-server",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "338bdc4dce9196841bb5438cad83731fb22958e20452063615886eda6773d5dc",
+      "bytes": 43701
+    },
+    {
+      "path": "package.json",
+      "sha256": "9c3d911c1a63b6b3bcc9e74d675b999491d376a7d915c1e1939211de03dc660f",
+      "bytes": 126
+    }
+  ],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "api_key",
+      "label": "Brave Search API key",
+      "type": "secret",
+      "required": true,
+      "help": "Create one at https://brave.com/search/api/"
+    }
+  ],
+  "spec": {
+    "runtime": "node",
+    "command": "brave-search-mcp-server",
+    "package": {
+      "name": "@brave/brave-search-mcp-server",
+      "version": "2.1.4"
+    },
+    "args": [
+      "--transport",
+      "stdio"
+    ],
+    "env": {
+      "BRAVE_API_KEY": "${secret.api_key}"
+    },
+    "tools": {
+      "brave_web_search": {
+        "readOnly": true
+      },
+      "brave_local_search": {
+        "readOnly": true
+      },
+      "brave_video_search": {
+        "readOnly": true
+      },
+      "brave_image_search": {
+        "readOnly": true
+      },
+      "brave_news_search": {
+        "readOnly": true
+      },
+      "brave_summarizer": {
+        "readOnly": true
+      },
+      "brave_llm_context": {
+        "readOnly": true
+      },
+      "brave_place_search": {
+        "readOnly": true
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "PmXBOE+tgfAQAet9GshvHq3tMXYyI5OpUB/WW2yY7zDCyF9XrNU2rrVM5pDkkk5xE83h2HJkExih86er/UuCAA=="
+  }
+}

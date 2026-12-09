@@ -1,0 +1,26 @@
+name: Apple notarization status
+
+# Your newest notarization submissions at Apple (In Progress, Accepted, Invalid) and Apple's log
+# for the newest one that failed. Runs on Linux in under a minute, so checking on a slow
+# notarization never costs Mac minutes.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.11.1
+      - name: Submissions at Apple
+        env:
+          APPLE_API_KEY_BASE64: ${{ secrets.APPLE_API_KEY_BASE64 }}
+          APPLE_API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+        run: node scripts/notary-status.ts

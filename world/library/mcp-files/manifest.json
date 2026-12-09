@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.files",
+  "name": "Files",
+  "version": "2026.8.31",
+  "kind": "mcp",
+  "summary": "Read, write, search and organise files — only in the folder you pick.",
+  "description": "The official MCP file server. Agents can list, read, search, write, edit and move files, but only inside the folder you choose: it can't see anything else on your Mac. Changing a file asks you first unless you say otherwise.",
+  "category": "Files",
+  "publisher": {
+    "name": "Model Context Protocol (Anthropic and contributors)",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+  },
+  "license": "Apache-2.0 AND MIT",
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "c6ccb225c76960a10eeadaa34bde5fe79949e1f7abcc93afe8cd7344ea9bf472",
+      "bytes": 46427
+    },
+    {
+      "path": "package.json",
+      "sha256": "76d8187f3ded2c1889ae00be5198e89143f493e09a22e6d6dfdea69e9bb0d78e",
+      "bytes": 139
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "folder",
+      "label": "Folder it may use",
+      "type": "folder",
+      "required": true,
+      "help": "Agents can read and change files only in here."
+    }
+  ],
+  "spec": {
+    "runtime": "node",
+    "command": "mcp-server-filesystem",
+    "package": {
+      "name": "@modelcontextprotocol/server-filesystem",
+      "version": "2026.8.31"
+    },
+    "args": [
+      "${option.folder}"
+    ],
+    "folders": {
+      "folder": "write"
+    },
+    "tools": {
+      "read_file": {
+        "readOnly": true
+      },
+      "read_text_file": {
+        "readOnly": true
+      },
+      "read_media_file": {
+        "readOnly": true
+      },
+      "read_multiple_files": {
+        "readOnly": true
+      },
+      "list_directory": {
+        "readOnly": true
+      },
+      "list_directory_with_sizes": {
+        "readOnly": true
+      },
+      "directory_tree": {
+        "readOnly": true
+      },
+      "search_files": {
+        "readOnly": true
+      },
+      "get_file_info": {
+        "readOnly": true
+      },
+      "list_allowed_directories": {
+        "readOnly": true
+      },
+      "write_file": {
+        "access": "ask"
+      },
+      "edit_file": {
+        "access": "ask"
+      },
+      "create_directory": {
+        "access": "ask"
+      },
+      "move_file": {
+        "access": "ask"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "lreY4mHZnammayxUxyaD2GozGqes6t8Dh5REXb5nuGWvm1sIqH8W2vYvboI92zzqtu6pWcZmYSiuip5tjQ5PCw=="
+  }
+}

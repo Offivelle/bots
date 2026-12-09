@@ -1,0 +1,31 @@
+{
+  "about": "Budgets for scripts/perf-gate.ts: the overview of a company with five people, in a 2560×1440 window at two device pixels per point. Set on 2026-11-16 at about 15% above what was measured (low: 150 calls, 297,980 triangles; medium and high: 212 calls, 589,192 triangles; 86 textures; 133 shapes; 3.69 megapixels). Raise one only on purpose, with the reason in the commit. Pictures per second (only with `fps`, in a real Chrome window): measured 60 at every level on the M4 Pro this was set on, effects on; the budget is 55.",
+  "levels": {
+    "low": {
+      "calls": 175,
+      "triangles": 345000,
+      "textures": 100,
+      "geometries": 155,
+      "megapixels": 3.75
+    },
+    "medium": {
+      "calls": 245,
+      "triangles": 680000,
+      "textures": 100,
+      "geometries": 155,
+      "megapixels": 3.75
+    },
+    "high": {
+      "calls": 245,
+      "triangles": 680000,
+      "textures": 100,
+      "geometries": 155,
+      "megapixels": 3.75
+    }
+  },
+  "fps": {
+    "low": 55,
+    "medium": 55,
+    "high": 55
+  }
+}

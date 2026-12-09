@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.dbhub",
+  "name": "SQL databases (DBHub)",
+  "version": "1.4.0",
+  "kind": "mcp",
+  "summary": "Query SQLite, Postgres, MySQL, SQL Server, MariaDB or Oracle databases.",
+  "description": "DBHub by Bytebase. Give it a connection address (kept in your key store, never shown to agents). Looking at the schema runs on its own; running SQL asks you first, because SQL can change data.",
+  "category": "Data",
+  "publisher": {
+    "name": "Bytebase",
+    "url": "https://github.com/bytebase/dbhub"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/bytebase/dbhub",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "35e01bce3f93cfaed5623227537eee588fd7328bcbb58b4c835daee75d494738",
+      "bytes": 101560
+    },
+    {
+      "path": "package.json",
+      "sha256": "d758502e3337d8a1e6716db2ec55ecc2f368fd19f22e355dfd3d08c88e82b8e0",
+      "bytes": 111
+    }
+  ],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "dsn",
+      "label": "Database address",
+      "type": "secret",
+      "required": true,
+      "help": "e.g. postgres://user:password@host:5432/db, or sqlite:///path/to/file.db for a file in the folder below"
+    },
+    {
+      "key": "folder",
+      "label": "Folder with database files",
+      "type": "folder",
+      "help": "Only for SQLite: the folder its .db files are in."
+    }
+  ],
+  "spec": {
+    "runtime": "node",
+    "command": "dbhub",
+    "package": {
+      "name": "@bytebase/dbhub",
+      "version": "1.4.0"
+    },
+    "args": [
+      "--transport",
+      "stdio"
+    ],
+    "env": {
+      "DSN": "${secret.dsn}"
+    },
+    "folders": {
+      "folder": "write"
+    },
+    "localhost": true,
+    "tools": {
+      "execute_sql": {
+        "access": "ask"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "kKvyrKKuPcqShk54zNXKehE8dCjkavR49BQqNjrshJy9E6RtrkPx2sA8VQgMw2+TuV7pG+iWzGj2R4WLF0K8Dw=="
+  }
+}

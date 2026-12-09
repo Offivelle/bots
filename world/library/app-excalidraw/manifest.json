@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "id": "offivelle.app.excalidraw",
+  "name": "Excalidraw whiteboard",
+  "version": "2.0.0",
+  "kind": "app",
+  "summary": "A hand-drawn whiteboard for sketches and diagrams — your agents can draw on it with you.",
+  "description": "Excalidraw, the open-source whiteboard, as a live canvas in its own window. Agents use its tools to add boxes, arrows and text, turn Mermaid into diagrams, read the board back and export it. Runs on this Mac on the Node built into Offivelle, with no internet; the board is saved in its folder when it stops. Packaged by mcp_excalidraw (MIT) around the official Excalidraw editor (MIT).",
+  "category": "Whiteboard",
+  "publisher": {
+    "name": "mcp_excalidraw (yctimlin) and the Excalidraw project",
+    "url": "https://github.com/yctimlin/mcp_excalidraw"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/yctimlin/mcp_excalidraw",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "7539f4dd650980f4380670ec30a5d03eabdae5f9b3ee38d06350b766d3e8354d",
+      "bytes": 191125
+    },
+    {
+      "path": "package.json",
+      "sha256": "4af611e082c3cc3e594ae96f19078b53983811bee94f909ea66fe97de9cd61e0",
+      "bytes": 122
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runs": "native",
+    "native": {
+      "runtime": "node",
+      "package": "mcp-excalidraw-server",
+      "entry": "dist/server.js",
+      "env": {
+        "PORT": "${port}",
+        "HOST": "127.0.0.1",
+        "NODE_ENV": "production"
+      }
+    },
+    "health": "/health",
+    "idleMinutes": 30,
+    "keep": {
+      "get": "/api/elements",
+      "put": "/api/elements/sync"
+    },
+    "mcp": {
+      "via": "stdio",
+      "server": {
+        "runtime": "node",
+        "command": "mcp-excalidraw-server",
+        "package": {
+          "name": "mcp-excalidraw-server",
+          "version": "2.0.0"
+        },
+        "env": {
+          "EXPRESS_SERVER_URL": "${app.url}",
+          "EXCALIDRAW_NO_AUTOSTART": "1",
+          "EXCALIDRAW_EXPORT_DIR": "${data}"
+        },
+        "tools": {
+          "query_elements": {
+            "readOnly": true
+          },
+          "get_element": {
+            "readOnly": true
+          },
+          "describe_scene": {
+            "readOnly": true
+          },
+          "get_resource": {
+            "readOnly": true
+          },
+          "read_diagram_guide": {
+            "readOnly": true
+          },
+          "get_canvas_screenshot": {
+            "readOnly": true
+          },
+          "create_element": {
+            "access": "auto"
+          },
+          "update_element": {
+            "access": "auto"
+          },
+          "batch_create_elements": {
+            "access": "auto"
+          },
+          "create_from_mermaid": {
+            "access": "auto"
+          },
+          "group_elements": {
+            "access": "auto"
+          },
+          "ungroup_elements": {
+            "access": "auto"
+          },
+          "align_elements": {
+            "access": "auto"
+          },
+          "distribute_elements": {
+            "access": "auto"
+          },
+          "lock_elements": {
+            "access": "auto"
+          },
+          "unlock_elements": {
+            "access": "auto"
+          },
+          "duplicate_elements": {
+            "access": "auto"
+          },
+          "snapshot_scene": {
+            "access": "auto"
+          },
+          "set_viewport": {
+            "access": "auto"
+          },
+          "export_scene": {
+            "access": "auto"
+          },
+          "export_to_image": {
+            "access": "auto"
+          },
+          "delete_element": {
+            "access": "ask"
+          },
+          "restore_snapshot": {
+            "access": "ask"
+          },
+          "import_scene": {
+            "access": "ask"
+          },
+          "clear_canvas": {
+            "access": "off"
+          },
+          "export_to_excalidraw_url": {
+            "access": "off"
+          }
+        }
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "XCXCmVAI2tySwZyyIe4Q9vFZgmkHoE8FVBLMJ9OFswyzFk+q5qdtSli61ukeyqG+mwVnBob5LaECSaLhzvH7Ag=="
+  }
+}

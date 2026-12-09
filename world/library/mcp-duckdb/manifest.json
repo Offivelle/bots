@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.duckdb",
+  "name": "DuckDB",
+  "version": "1.0.8",
+  "kind": "mcp",
+  "summary": "Ask questions of CSV, Parquet and Excel files with SQL, fast, on this Mac.",
+  "description": "The DuckDB (MotherDuck) MCP server with a local database in its own folder. It reads data files from the folder you pick; nothing leaves this computer unless you allow the internet.",
+  "category": "Data",
+  "publisher": {
+    "name": "MotherDuck",
+    "url": "https://github.com/motherduckdb/mcp-server-motherduck"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/motherduckdb/mcp-server-motherduck",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "e56c7017057645eaf694547c4706120d9fda056811a03a92485210f1e64cefd6",
+      "bytes": 76153
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "folder",
+      "label": "Data folder",
+      "type": "folder",
+      "help": "It can read data files from here."
+    }
+  ],
+  "spec": {
+    "runtime": "python",
+    "command": "mcp-server-motherduck",
+    "package": {
+      "name": "mcp-server-motherduck",
+      "version": "1.0.8"
+    },
+    "args": [
+      "--db-path",
+      "${data}/local.duckdb",
+      "--read-write",
+      "--home-dir",
+      "${data}"
+    ],
+    "folders": {
+      "folder": "read"
+    },
+    "tools": {
+      "execute_query": {
+        "readOnly": false,
+        "access": "auto"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "RAwpixezX6y8Xnugg+Gbjd78LuppirC+I8xOx8A/yyWvN3XO7SulkOF56wgA9oSFHlEsTYwkTmjZ3QczSFlrCg=="
+  }
+}

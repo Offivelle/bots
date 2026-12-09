@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "id": "offivelle.software-studio",
+  "name": "Software studio",
+  "version": "1.0.0",
+  "kind": "template",
+  "summary": "A small product team: a product manager, an engineer, a code reviewer and a tester — with engineering standards.",
+  "description": "Opens Product and Engineering and hires four people who plan, build, review and test software. Engineers get Full abilities (commands are checked; risky ones wait for you). Point them at a project in their settings (Works in) to work on your code, each on their own branch.",
+  "publisher": {
+    "name": "Offivelle",
+    "url": "https://github.com/Offivelle/bots"
+  },
+  "license": "CC0-1.0",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "memories/engineering-standards.md",
+      "sha256": "d81b42c986ed6dc29eda7c8a7248a8aaf16715e8c1f956c9d51dfccb97f3f974",
+      "bytes": 387
+    },
+    {
+      "path": "team-report.mjs",
+      "sha256": "1c22a38ea817ca3e01fb9171b0a63b01189a5bbf9105962204deb15d6b9e9c0b",
+      "bytes": 2862
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": true,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "departments": [
+      {
+        "id": "product"
+      },
+      {
+        "id": "engineering"
+      }
+    ],
+    "hires": [
+      {
+        "name": "Paula",
+        "department": "product",
+        "position": "product-manager",
+        "instructions": "Turn the owner's goals into small, clear tasks with what 'done' looks like. Assign them to the engineer and the tester, and keep a short weekly plan."
+      },
+      {
+        "name": "Ada",
+        "department": "engineering",
+        "position": "software-engineer",
+        "abilities": "full",
+        "instructions": "Follow Engineering standards. Build in small steps on your own branch, with tests; report what changed and how you tested it."
+      },
+      {
+        "name": "Linus",
+        "department": "engineering",
+        "position": "code-reviewer",
+        "abilities": "workspace",
+        "instructions": "Review every change for correctness, security and clarity. Be specific: file, line, why, and the fix."
+      },
+      {
+        "name": "Grace",
+        "department": "engineering",
+        "position": "qa-engineer",
+        "abilities": "full",
+        "instructions": "Test every finished change like a user would, then try to break it. Report steps to reproduce, expected and actual."
+      }
+    ],
+    "automations": [
+      {
+        "name": "Weekly engineering report",
+        "description": "Every Friday at 17:00: what engineering delivered this week, from the vault (no AI).",
+        "files": [
+          "team-report.mjs"
+        ],
+        "command": "node team-report.mjs --department engineering --title \"Weekly engineering report\"",
+        "when": "week",
+        "weekday": "fri",
+        "at": "17:00",
+        "saveTo": "Reports/Weekly engineering report {date}.md",
+        "by": "Paula"
+      }
+    ],
+    "memories": [
+      {
+        "title": "Engineering standards",
+        "file": "memories/engineering-standards.md"
+      }
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "DlGp3FTRB7YFXvnodWSX9rahI2FEqHdHWkdvyU3vfD+s3xPHiQqMdlJWsuwrpaus1QYGsUOOsxik+lR0GORPCg=="
+  }
+}

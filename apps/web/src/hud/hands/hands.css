@@ -1,0 +1,202 @@
+/* Hands: what the team can do, and Reflex's tuning. Tokens only, so every theme works. */
+
+.hands .lead {
+  margin-top: 0;
+}
+.hands-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 6px;
+}
+.hand-family h4 {
+  margin: 16px 0 8px;
+  font-size: calc(13px * var(--fs));
+  font-weight: 650;
+  color: var(--muted);
+}
+.hand-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+.hand {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid var(--ctl-border);
+  background: rgb(var(--ink) / 0.05);
+}
+.hand.ready {
+  border-color: rgb(var(--good-rgb) / 0.4);
+}
+.hand.soon,
+.hand.too-big {
+  opacity: 0.72;
+}
+.hand.open {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / 0.22);
+}
+.hand-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hand-icon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  color: var(--accent);
+  background: rgb(var(--accent-rgb) / 0.14);
+}
+.hand-verb {
+  font-size: calc(13px * var(--fs));
+  color: var(--text-2, var(--text));
+}
+.hand .hint {
+  font-size: calc(12px * var(--fs));
+}
+.hand-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+.hand-state {
+  font-size: calc(11px * var(--fs));
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+.hand-state.ready {
+  color: var(--good-text);
+  background: rgb(var(--good-rgb) / 0.12);
+  border-color: rgb(var(--good-rgb) / 0.4);
+}
+.hand-state.setup {
+  color: var(--info-text);
+  background: rgb(var(--info-rgb) / 0.12);
+  border-color: rgb(var(--info-rgb) / 0.4);
+}
+.hand-state.too-big,
+.hand-state.soon {
+  color: var(--muted);
+  background: rgb(var(--ink) / 0.08);
+}
+
+/* Risk: green looks, blue changes things, amber talks to people, red spends money. */
+.hand-risk {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: calc(12px * var(--fs));
+  color: var(--muted);
+}
+.hand-risk .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.hand-risk.read .dot {
+  background: var(--good);
+}
+.hand-risk.write .dot {
+  background: var(--info);
+}
+.hand-risk.contact .dot {
+  background: var(--warn);
+}
+.hand-risk.spend .dot {
+  background: var(--bad);
+}
+
+.hand-detail {
+  margin-top: 12px;
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: rgb(var(--ink) / 0.04);
+}
+.hand-detail h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  color: var(--text);
+}
+
+.reflex {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.reflex .hint {
+  margin: 0;
+}
+.reflex-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.reflex-row.stack {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+.reflex-row select {
+  max-width: 60%;
+}
+.calibration {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: calc(12px * var(--fs));
+}
+.calibration li {
+  display: grid;
+  grid-template-columns: 72px 1fr 44px;
+  align-items: center;
+  gap: 8px;
+}
+.calibration .bar span {
+  background: var(--good);
+}
+.reflex-try {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.reflex-try textarea {
+  width: 100%;
+  font: inherit;
+  resize: vertical;
+}
+.reflex-try .btn {
+  justify-self: start;
+}
+.reflex-answer {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.reflex-answer.ok {
+  background: rgb(var(--good-rgb) / 0.1);
+}
+.reflex-answer.warn {
+  background: rgb(var(--warn-rgb) / 0.12);
+}

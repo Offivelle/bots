@@ -1,0 +1,42 @@
+{
+  "avatar": "Business_Male_06_Founder",
+  "gender": "male",
+  "clips": [
+    {
+      "name": "idle",
+      "source": "m_idle_neutral_01",
+      "frames": 350
+    },
+    {
+      "name": "walk",
+      "source": "m_walk_neutral_01",
+      "frames": 36
+    },
+    {
+      "name": "sit_desk",
+      "source": "m_sit_table_idle_neutral_01",
+      "frames": 1371
+    },
+    {
+      "name": "sit_chair",
+      "source": "m_sit_chair_idle_neutral_01",
+      "frames": 1083
+    },
+    {
+      "name": "phone",
+      "source": "m_cell_phone_textmessage",
+      "frames": 1034
+    },
+    {
+      "name": "drink",
+      "source": "m_drink_idle",
+      "frames": 942
+    }
+  ],
+  "walkSpeed": 1.0117,
+  "fps": 30,
+  "height": 1.805,
+  "base": "Business_Male_06",
+  "variant": "Founder",
+  "style": "founder"
+}

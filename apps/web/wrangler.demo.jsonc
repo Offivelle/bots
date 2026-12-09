@@ -1,0 +1,13 @@
+// The browser demo on Cloudflare: plain static files (apps/web/dist-demo) served by a Worker.
+//   pnpm demo:deploy     builds the demo, then publishes it to demo.offivelle.com
+// Needs `npx wrangler login` once, with the Cloudflare account that holds offivelle.com.
+{
+  "name": "offivelle-demo",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist-demo"
+  },
+  "routes": [{ "pattern": "demo.offivelle.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

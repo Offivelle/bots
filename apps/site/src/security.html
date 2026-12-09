@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<!--head-->
+    <title>Security — Offivelle Bots</title>
+    <meta name="description" content="How Offivelle Bots keeps your computer and your accounts safe, and how to report a security problem." />
+    <meta property="og:title" content="Security — Offivelle Bots" />
+    <meta property="og:url" content="{{url}}/security.html" />
+  </head>
+  <body>
+<!--nav-->
+    <main class="page wrap prose">
+      <h1>Security</h1>
+      <p class="section-lead" style="margin-left: 0">
+        What stands between an AI agent and your computer, and how to tell us about a hole.
+      </p>
+
+      <h2>What the app does</h2>
+      <ul>
+        <li>
+          <b>Agents work in their own folder.</b> Reading and editing there runs by itself. Anything that reaches
+          outside it, or outside your computer, waits for your OK, and you see exactly what it is.
+        </li>
+        <li>
+          <b>Logins and keys are off limits.</b> An agent can never read your SSH keys, your browser's saved
+          passwords, the AI tools' own sign-ins, or Offivelle Bots' own keys. Commands that need administrator
+          rights are never run.
+        </li>
+        <li>
+          <b>Keys never reach an agent.</b> Your saved website logins are encrypted on your computer, and the key
+          to them is kept in your system's own safe (the Mac's Keychain, Windows' protected storage, the Linux
+          keyring). The keys of apps you connect stay with the app. An agent that tries to send one somewhere is
+          stopped.
+        </li>
+        <li>
+          <b>Bots can use a computer of their own.</b> A bot that browses the web does it inside its own closed
+          computer (it needs Docker, or Apple's container tool on a Mac), with none of your files, logins or apps
+          in it. A saved login is typed into the page by Offivelle Bots, only on that website, and the bot never
+          sees it.
+        </li>
+        <li>
+          <b>What comes from outside is treated as outside.</b> Emails, web pages and messages are marked as other
+          people's words. After an agent has read some, nothing that sends or changes things runs without you.
+        </li>
+        <li>
+          <b>Tools, programs and apps from the Library run in a box.</b> Each is pinned to an exact version and
+          checked against its fingerprint. In the box it cannot see your files or logins, and has no internet
+          unless you allow it. On a computer without such a box they do not run at all; Windows has no such box
+          yet, so there they stay off.
+        </li>
+        <li>
+          <b>One switch stops everything.</b> The kill switch in the top bar stops every agent at once.
+        </li>
+        <li>
+          <b>Your own sign-in stays yours.</b> Offivelle Bots starts the official ChatGPT and Claude programs with
+          your own sign-in. It never reads, stores or passes on their passwords or tokens.
+        </li>
+      </ul>
+
+      <h2>What it cannot do</h2>
+      <p>
+        No software makes an AI agent safe by itself. An agent can still write something wrong, or be misled by a
+        clever web page into asking you for an OK you should not give. Read what you approve. Give an agent only
+        the abilities its job needs.
+      </p>
+
+      <h2>Reporting a security problem</h2>
+      <p>
+        Please tell us in private first, so people can be protected before the details are public:
+        <!--if:email--><a href="mailto:security@offivelle.com">security@offivelle.com</a>.<!--else-->through the
+        repository's private security report.<!--end-->
+        Say what you found and how to see it happen. You will get an answer, and credit if you want it.
+      </p>
+    </main>
+<!--footer-->
+    <script src="site.js"></script>
+  </body>
+</html>

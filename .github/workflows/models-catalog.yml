@@ -1,0 +1,45 @@
+name: Local AI model list
+
+# Every day: rebuild the list of local models the device check recommends (sizes, memory and
+# capabilities read from Ollama's registry), sign it, and put it on your site. Installed apps
+# fetch it once a day and keep the copy they shipped with if anything is wrong with it.
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    env:
+      HAS_R2: ${{ secrets.R2_ACCESS_KEY_ID != '' }}
+      HAS_KEY: ${{ secrets.OFFIVELLE_PUBLISHER_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.11.1
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Build and sign the list
+        env:
+          OFFIVELLE_PUBLISHER_KEY: ${{ secrets.OFFIVELLE_PUBLISHER_KEY }}
+        run: pnpm models:catalog
+      # Only a signed list goes online: apps refuse an unsigned one.
+      - name: Publish to your site
+        if: env.HAS_R2 == 'true' && env.HAS_KEY == 'true'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+        run: |
+          . .github/scripts/r2-put.sh   # put <file> <name>: uploads, trying three times
+          put world/models/catalog.json models/catalog.json --cache-control no-cache
+      # No copy is kept on GitHub: when the account's storage was full, that step stopped the list
+      # for four days (December 2026). The list on your site is the copy.

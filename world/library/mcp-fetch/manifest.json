@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.fetch",
+  "name": "Read web pages",
+  "version": "2026.8.18",
+  "kind": "mcp",
+  "summary": "Read any web page as clean text, so agents can use what it says.",
+  "description": "The official MCP fetch server: give it a web address and it returns the page as Markdown. What it reads is treated as outside content, so anything an agent wants to change afterwards asks you first.",
+  "category": "Web",
+  "publisher": {
+    "name": "Model Context Protocol (Anthropic and contributors)",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch"
+  },
+  "license": "Apache-2.0 AND MIT",
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "4cbf8499052798626a9f358cf6df2c576da38d4d1f3d7bc3eca2e50b3151b02f",
+      "bytes": 83120
+    }
+  ],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runtime": "python",
+    "command": "mcp-server-fetch",
+    "package": {
+      "name": "mcp-server-fetch",
+      "version": "2026.8.18"
+    },
+    "tools": {
+      "fetch": {
+        "readOnly": true
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "StJYsha+thb5wvujB+Ax4evsmZnSZs0U723NnKJT7mcT+15wNwkAlryJu7wgHWTnzRklo/JGYQBa40M0BJQPDQ=="
+  }
+}

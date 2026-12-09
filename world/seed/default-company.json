@@ -1,0 +1,47 @@
+{
+  "company": {
+    "name": "Offivelle Bots HQ"
+  },
+  "departments": [
+    {
+      "id": "executive",
+      "name": "Executive Office",
+      "kind": "team",
+      "accent": "#a77d4b",
+      "roomId": "ceo",
+      "charter": "Sets direction, turns the owner's goals into plans and coordinates every team."
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "kind": "team",
+      "accent": "#5b7aa6",
+      "roomId": "engineering",
+      "charter": "Build and maintain software, websites and automations."
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing & Content",
+      "kind": "team",
+      "accent": "#c0704f",
+      "roomId": "marketing",
+      "charter": "Write posts, articles, newsletters, ads and design briefs."
+    },
+    {
+      "id": "sales",
+      "name": "Sales & Support",
+      "kind": "team",
+      "accent": "#7f9c7a",
+      "roomId": "sales",
+      "charter": "Handle the inbox, answer customers and follow up on leads."
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "kind": "team",
+      "accent": "#4f7a52",
+      "roomId": "research",
+      "charter": "Research markets, competitors and questions; deliver sourced briefs."
+    }
+  ]
+}

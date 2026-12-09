@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4 # version from package.json "packageManager"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.11.1
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # Tools from the Library and local programs run in a box; on Linux that box is bubblewrap
+      # (as on your own server). Ubuntu's runners also block the user namespaces it needs.
+      - name: The box for local programs (bubblewrap)
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          bwrap --ro-bind / / true && echo "bubblewrap works"
+      - run: pnpm typecheck
+      - run: pnpm lint
+      # Tests keep their files outside /tmp: inside the Linux box /tmp is a private, empty folder,
+      # so a write there would look like an escape when it never touched the real disk.
+      - run: pnpm test
+        env:
+          TMPDIR: ${{ runner.temp }}
+      - run: pnpm assets:check
+      # Every text on screen is in the list and in every language.
+      - run: pnpm i18n --check
+      # The app's screen still builds.
+      - run: pnpm --filter @offivelle/web build
+      # Nothing private is in what would go to the public repository.
+      - run: pnpm public:export --check
+      # The browser demo and the website still build.
+      - run: pnpm demo:build
+      - run: pnpm site:build
+
+  # The whole app clicked through in Chrome, with stand-ins for the AI programs (about 7 minutes).
+  # Only once the repository is public (there these minutes are free; a private repository has a
+  # monthly allowance that the release itself needs).
+  click-through:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4 # version from package.json "packageManager"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.11.1
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: The box for local programs, and a screen for the browser
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q bubblewrap xvfb
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+      - run: pnpm --filter @offivelle/web build
+      - run: xvfb-run -a pnpm exec playwright test
+        env:
+          TMPDIR: ${{ runner.temp }}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: click-through-results
+          path: e2e/.results
+          retention-days: 5

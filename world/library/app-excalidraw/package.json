@@ -1,0 +1,7 @@
+{
+  "name": "offivelle-app-excalidraw",
+  "private": true,
+  "dependencies": {
+    "mcp-excalidraw-server": "2.0.0"
+  }
+}

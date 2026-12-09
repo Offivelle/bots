@@ -1,0 +1,1372 @@
+/*
+ * Liquid Glass — the material every panel, sheet and control is made of (after Apple's
+ * macOS 26/27 design). Layers, top to bottom:
+ *   1. a highlight where the pointer is (--lx/--ly, set by ui/highlights.ts on the hovered glass)
+ *   2. specular light on the top-left edge, a softer bounce bottom-right
+ *   3. a sheen (stronger on Clear glass)
+ *   4. the tint, whose opacity is the Appearance → Transparency slider (--glass-a)
+ * plus a backdrop blur and saturation boost, a bright rim and a soft shadow. Edges can also bend
+ * the world behind them (refraction, Chromium only) — see ui/refraction.ts.
+ * Loaded after styles.css: it replaces the old flat glass.
+ */
+
+.glass {
+  --glass-fill: linear-gradient(
+    160deg,
+    rgb(var(--glass-1) / var(--glass-a)),
+    rgb(var(--glass-2) / calc(var(--glass-a) - 0.08)) 55%,
+    rgb(var(--glass-3) / calc(var(--glass-a) - 0.03))
+  );
+  background:
+    radial-gradient(
+      260px circle at var(--lx, -400px) var(--ly, -400px),
+      rgb(255 255 255 / var(--lh, 0)),
+      rgb(255 255 255 / 0) 70%
+    ),
+    radial-gradient(130% 65% at 12% -12%, rgb(255 255 255 / var(--spec)), rgb(255 255 255 / 0) 52%),
+    radial-gradient(
+      80% 55% at 105% 125%,
+      rgb(255 255 255 / calc(var(--spec) * 0.4)),
+      rgb(255 255 255 / 0) 60%
+    ),
+    linear-gradient(160deg, rgb(255 255 255 / var(--glass-sheen)), rgb(255 255 255 / 0) 60%),
+    var(--glass-fill);
+  /* Only the standard spelling, on purpose: written next to a hand-made -webkit- copy, the
+     build kept the copy alone, and Chrome and the desktop app (which ignore it) drew every
+     panel with no blur at all. The build adds the prefix itself for browsers that need it. */
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  border: 1px solid var(--rim);
+  border-radius: var(--r-panel);
+  box-shadow:
+    inset 0 1px 0 var(--rim-hi),
+    inset 0 -1px 0 var(--rim-lo),
+    inset 0 0 22px rgb(255 255 255 / 0.04),
+    var(--shadow);
+}
+/* Clear glass over a bright world: a whisper of shadow keeps text readable. */
+:root[data-glass="clear"][data-scheme="dark"] .glass {
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+}
+/* Sheets and cards that hold a lot of reading: a little denser than the floating bars. */
+.modal,
+.card,
+.owner-terminal {
+  --glass-fill: linear-gradient(
+    160deg,
+    rgb(var(--glass-1) / min(0.96, calc(var(--glass-a) + 0.16))),
+    rgb(var(--glass-2) / min(0.96, calc(var(--glass-a) + 0.1))) 55%,
+    rgb(var(--glass-3) / min(0.96, calc(var(--glass-a) + 0.14)))
+  );
+}
+.owner-terminal {
+  --glass-a: 0.9;
+}
+
+/* ── Shapes ─────────────────────────────────────────────────────────── */
+@media (min-width: 761px) {
+  .topbar {
+    border-radius: 28px;
+    height: 56px;
+    padding: 0 10px 0 16px;
+    gap: 12px;
+  }
+  .card {
+    padding: 18px;
+  }
+}
+@media (max-width: 760px) {
+  .topbar {
+    border-radius: 24px;
+  }
+}
+.rail,
+.minimap,
+.feed,
+.getting-started {
+  border-radius: var(--r-panel);
+}
+.card {
+  border-radius: 28px;
+}
+.modal {
+  border-radius: var(--r-sheet);
+  padding: 22px;
+}
+.replay-bar {
+  border-radius: 999px;
+  padding: 8px 10px 8px 14px;
+}
+
+/* Sheets arrive like macOS: a quick fade, a little spring. */
+.modal-backdrop {
+  background: var(--scrim);
+  animation: lg-fade 0.2s var(--ease);
+}
+.modal {
+  animation: lg-pop 0.34s var(--spring);
+}
+.card {
+  animation: lg-slide 0.32s var(--spring);
+}
+@keyframes lg-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes lg-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+}
+@keyframes lg-slide {
+  from {
+    opacity: 0;
+    transform: translateX(16px) scale(0.98);
+  }
+}
+
+/* ── Buttons: glass capsules that squish when pressed ───────────────── */
+.btn {
+  font-size: calc(13px * var(--fs));
+  font-weight: 500;
+  min-height: 32px;
+  padding: 0 14px;
+  border-radius: 999px;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--ctl-top), var(--ctl-bottom));
+  border: 1px solid var(--ctl-border);
+  box-shadow:
+    inset 0 1px 0 var(--ctl-hi),
+    0 1px 2px rgb(0 0 0 / 0.12);
+  justify-content: center;
+  gap: 7px;
+  white-space: nowrap;
+  transition:
+    transform 0.22s var(--spring),
+    background-color 0.15s,
+    border-color 0.15s,
+    box-shadow 0.15s,
+    filter 0.15s;
+}
+.btn:hover:not(:disabled) {
+  background:
+    linear-gradient(var(--ctl-hover), var(--ctl-hover)),
+    linear-gradient(180deg, var(--ctl-top), var(--ctl-bottom));
+}
+.btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+.btn.small {
+  min-height: 26px;
+  padding: 0 11px;
+  font-size: calc(12px * var(--fs));
+}
+.btn.ghost {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+.btn.ghost:hover:not(:disabled) {
+  background: var(--ctl-hover);
+  border-color: var(--ctl-border);
+}
+/* Round icon-only buttons (top bar, sheet headers). */
+.btn.icon {
+  width: 34px;
+  min-height: 34px;
+  padding: 0;
+}
+.btn.icon.small {
+  width: 28px;
+  min-height: 28px;
+}
+.btn.primary {
+  color: var(--on-accent);
+  font-weight: 600;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 82%, white), var(--accent));
+  border: 1px solid rgb(255 255 255 / 0.42);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.6),
+    inset 0 -2px 6px rgb(0 0 0 / 0.14),
+    0 6px 16px rgb(var(--accent-rgb) / 0.28);
+}
+.btn.primary:hover:not(:disabled) {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 74%, white), var(--accent));
+  filter: none;
+}
+.btn.danger {
+  color: var(--bad-text);
+  border-color: rgb(var(--bad-rgb) / 0.45);
+}
+.btn.danger.on {
+  color: #fff;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--bad) 85%, white), var(--bad));
+}
+.btn.on {
+  color: var(--accent-text);
+  border-color: rgb(var(--accent-rgb) / 0.6);
+}
+.btn.talk {
+  color: var(--text);
+  border-color: var(--ctl-border);
+}
+.btn.talk svg {
+  color: var(--accent-text);
+}
+.btn.owner {
+  border-color: rgb(var(--accent-rgb) / 0.45);
+}
+.btn svg,
+.chip svg {
+  flex: none;
+}
+
+/* ── Chips: small clear-glass capsules ─────────────────────────────── */
+.chip {
+  height: 30px;
+  padding: 0 12px;
+  gap: 7px;
+  font-size: calc(12px * var(--fs));
+  color: var(--text-2);
+  background: linear-gradient(180deg, rgb(var(--ink) / 0.1), rgb(var(--ink) / 0.04));
+  border: 1px solid var(--ctl-border);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16);
+}
+:root[data-scheme="light"] .chip {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.7), rgb(255 255 255 / 0.4));
+  box-shadow: inset 0 1px 0 #fff;
+}
+button.chip {
+  font-size: calc(12px * var(--fs));
+  transition: transform 0.22s var(--spring);
+}
+button.chip:hover {
+  border-color: rgb(var(--accent-rgb) / 0.6);
+}
+button.chip:active {
+  transform: scale(0.95);
+}
+.chip .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+.chip.working .dot {
+  background: var(--info);
+  box-shadow: 0 0 8px var(--info);
+}
+.chip.approvals.hot {
+  color: var(--warn-text);
+  border-color: rgb(var(--warn-rgb) / 0.6);
+  background: rgb(var(--warn-rgb) / 0.16);
+  animation: lg-hot 1.6s ease-in-out infinite;
+}
+@keyframes lg-hot {
+  50% {
+    background: rgb(var(--warn-rgb) / 0.3);
+  }
+}
+.chip.conn.live .pulse {
+  box-shadow: 0 0 10px var(--good);
+  animation: none;
+}
+
+/* ── Fields ─────────────────────────────────────────────────────────── */
+.form input,
+.form textarea,
+.form select,
+.chat-input textarea,
+.approval-actions input,
+.apps-search,
+.agent-settings select,
+.agent-settings input,
+.system1-settings select,
+.tool-row select,
+.action-args textarea,
+.trigger-edit select,
+.trigger-edit input,
+.auto-actions select,
+.repeat-form select,
+.repeat-form input,
+.replay-bar .speed,
+.ceo-chat textarea {
+  background: var(--field);
+  border: 1px solid var(--line);
+  border-radius: var(--r-field);
+  color: var(--text);
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+:root[data-scheme="light"] .form input,
+:root[data-scheme="light"] .form textarea,
+:root[data-scheme="light"] .form select,
+:root[data-scheme="light"] .chat-input textarea {
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.06);
+}
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: none;
+  border-color: rgb(var(--accent-rgb) / 0.8) !important;
+  box-shadow: 0 0 0 3.5px rgb(var(--accent-rgb) / 0.32) !important;
+}
+button:focus-visible {
+  outline: 2.5px solid rgb(var(--accent-rgb) / 0.7);
+  outline-offset: 2px;
+}
+::placeholder {
+  color: var(--muted);
+}
+::selection {
+  background: rgb(var(--accent-rgb) / 0.35);
+}
+
+/* ── Switch (System Settings style) ─────────────────────────────────── */
+.switch {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex: none;
+  width: 38px;
+  height: 22px;
+  margin: 0;
+  border-radius: 999px;
+  background: rgb(var(--ink) / 0.16);
+  box-shadow: inset 0 0 0 1px rgb(var(--ink) / 0.06);
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease);
+}
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #fff, #f2f2f4);
+  box-shadow:
+    0 2px 5px rgb(0 0 0 / 0.25),
+    0 0 0 0.5px rgb(0 0 0 / 0.08);
+  transition: transform 0.28s var(--spring);
+}
+.switch:checked {
+  background: var(--accent);
+}
+.switch:checked::after {
+  transform: translateX(16px);
+}
+.switch:active::after {
+  width: 22px;
+}
+.switch:checked:active::after {
+  transform: translateX(12px);
+}
+.switch:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ── Segmented control ─────────────────────────────────────────────── */
+.seg {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border-radius: 999px;
+  background: rgb(var(--ink) / 0.08);
+  box-shadow: inset 0 0 0 1px rgb(var(--ink) / 0.05);
+}
+.seg button {
+  font: inherit;
+  font-size: calc(12px * var(--fs));
+  font-weight: 500;
+  color: var(--text-2);
+  min-height: 26px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    transform 0.2s var(--spring);
+}
+.seg button:hover {
+  color: var(--text);
+}
+.seg button[aria-pressed="true"] {
+  color: var(--text);
+  background: linear-gradient(180deg, var(--ctl-top), var(--ctl-bottom));
+  box-shadow:
+    inset 0 1px 0 var(--ctl-hi),
+    0 1px 3px rgb(0 0 0 / 0.18);
+}
+:root[data-scheme="dark"] .seg button[aria-pressed="true"] {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.26), rgb(255 255 255 / 0.14));
+}
+.seg button:active {
+  transform: scale(0.95);
+}
+
+/* ── Slider ─────────────────────────────────────────────────────────── */
+input[type="range"].slider {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 22px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  --pct: 50%;
+}
+input[type="range"].slider::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent) var(--pct), rgb(var(--ink) / 0.16) var(--pct));
+}
+input[type="range"].slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  margin-top: -8.5px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #fff, #f0f0f2);
+  box-shadow:
+    0 2px 6px rgb(0 0 0 / 0.3),
+    0 0 0 0.5px rgb(0 0 0 / 0.1);
+  transition: transform 0.2s var(--spring);
+}
+input[type="range"].slider:active::-webkit-slider-thumb {
+  transform: scale(1.12);
+}
+input[type="range"].slider::-moz-range-track {
+  height: 5px;
+  border-radius: 999px;
+  background: rgb(var(--ink) / 0.16);
+}
+input[type="range"].slider::-moz-range-progress {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent);
+}
+input[type="range"].slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.3);
+}
+
+/* ── Scrollbars: thin, rounded, like macOS overlay scrollbars ───────── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--ink) / 0.25) transparent;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: rgb(var(--ink) / 0.25) padding-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ── Icons ─────────────────────────────────────────────────────────── */
+.lucide {
+  flex: none;
+  vertical-align: -0.18em;
+}
+.i-good {
+  color: var(--good);
+}
+.i-warn {
+  color: var(--warn);
+}
+.i-bad {
+  color: var(--bad);
+}
+.i-info {
+  color: var(--info);
+}
+.i-accent {
+  color: var(--accent-text);
+}
+.i-muted {
+  color: var(--muted);
+}
+
+/* ── Inner surfaces: rows and cards sitting on glass ───────────────── */
+.approval,
+.task,
+.app-card,
+.conn-row,
+.auto-row,
+.made-prop,
+.position,
+.style,
+.choices-big .position,
+.vault-note,
+.decision-list .decision,
+.settings-panel,
+.brief {
+  border-radius: var(--r-card);
+}
+.app-card,
+.position,
+.style,
+.choices-big .position {
+  transition:
+    transform 0.22s var(--spring),
+    background-color 0.15s,
+    border-color 0.15s;
+}
+.app-card:active,
+.position:active,
+.style:active {
+  transform: scale(0.98);
+}
+
+/* ── Reduce transparency: solid surfaces, no blur ───────────────────── */
+:root[data-transparency="reduce"] .glass,
+:root[data-transparency="reduce"] .room-label,
+:root[data-transparency="reduce"] .zone-label,
+:root[data-transparency="reduce"] .agent-label .name,
+:root[data-transparency="reduce"] .agent-label .doing {
+  backdrop-filter: none;
+}
+:root[data-transparency="reduce"] .room-label,
+:root[data-transparency="reduce"] .zone-label,
+:root[data-transparency="reduce"] .agent-label .name,
+:root[data-transparency="reduce"] .agent-label .doing {
+  background: rgb(var(--glass-2));
+}
+
+/* ── Components, as in the Liquid Glass design ──────────────────────── */
+.brand strong {
+  letter-spacing: -0.01em;
+  font-size: calc(14px * var(--fs));
+}
+.time {
+  font-size: calc(12px * var(--fs));
+}
+
+/* Room rail: the active room is a raised glass pill. */
+.rail {
+  padding: 10px;
+}
+.rail .room {
+  border-radius: 12px;
+  padding: 7px 10px;
+  transition:
+    background-color 0.15s,
+    transform 0.2s var(--spring);
+}
+.rail .room:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.rail .room.active {
+  background: linear-gradient(180deg, rgb(var(--ink) / 0.16), rgb(var(--ink) / 0.06));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.3);
+}
+:root[data-scheme="light"] .rail .room.active {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.95), rgb(255 255 255 / 0.65));
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 1px 3px rgb(0 0 0 / 0.08);
+}
+.rail .dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.rail .rooms .dot {
+  box-shadow: 0 0 8px currentColor;
+}
+.rail .dot.plus {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+}
+.rail kbd {
+  opacity: 0.7;
+}
+
+/* Agent card */
+.card .avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.6),
+    0 6px 16px rgb(0 0 0 / 0.3);
+}
+.card h2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: -0.01em;
+}
+.card .crown,
+.card h2 .crown {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  color: var(--on-accent);
+  background: var(--accent);
+}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.status-dot-live {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px currentColor;
+}
+.badge {
+  border-color: var(--ctl-border);
+  background: rgb(var(--ink) / 0.05);
+}
+.current-task {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 14px;
+  padding: 9px 12px;
+  background: rgb(var(--info-rgb) / 0.12);
+  border-color: rgb(var(--info-rgb) / 0.35);
+}
+.card .doing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 14px;
+}
+
+/* Chat: your messages in the accent, theirs on clear glass. */
+.bubble {
+  border-radius: 18px;
+  padding: 10px 13px;
+}
+.bubble.owner {
+  color: var(--on-accent);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 88%, white), var(--accent));
+  border: 0;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.55);
+  border-bottom-right-radius: 6px;
+}
+.bubble.agent {
+  background: linear-gradient(180deg, rgb(var(--ink) / 0.1), rgb(var(--ink) / 0.05));
+  border: 1px solid var(--ctl-border);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14);
+  border-bottom-left-radius: 6px;
+}
+:root[data-scheme="light"] .bubble.agent {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.92), rgb(255 255 255 / 0.66));
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 1px 2px rgb(0 0 0 / 0.06);
+}
+.bubble.colleague {
+  border-radius: 14px;
+}
+.bubble.typing {
+  font-size: calc(12px * var(--fs));
+}
+.chat-input {
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 24px;
+  background: var(--field);
+  border: 1px solid var(--ctl-border);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.1);
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.chat-input:focus-within {
+  border-color: rgb(var(--accent-rgb) / 0.7);
+  box-shadow: 0 0 0 3.5px rgb(var(--accent-rgb) / 0.28);
+}
+.chat-input textarea,
+.chat-input textarea:focus-visible {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 7px 4px;
+  max-height: 160px;
+}
+.btn.icon.send {
+  flex: none;
+  width: 34px;
+  min-height: 34px;
+  align-self: flex-end;
+}
+.btn.icon.attach {
+  align-self: flex-end;
+}
+
+/* Activity: a symbol per line, tinted by meaning. */
+.feed .icon,
+.mini-feed .icon {
+  display: inline-grid;
+  place-items: center;
+  align-self: center;
+  color: var(--muted);
+}
+.feed .icon.i-good,
+.mini-feed .icon.i-good {
+  color: var(--good);
+}
+.feed .icon.i-warn,
+.mini-feed .icon.i-warn {
+  color: var(--warn);
+}
+.feed .icon.i-bad,
+.mini-feed .icon.i-bad {
+  color: var(--bad);
+}
+.feed header {
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+.feed .who {
+  color: var(--accent-text);
+}
+
+/* Getting started: round ticks. */
+.getting-started .tick {
+  width: 15px;
+  height: 15px;
+  display: inline-grid;
+  place-items: center;
+  vertical-align: -3px;
+  border-radius: 50%;
+  border: 1.5px solid var(--muted);
+}
+.getting-started .tick.done {
+  border-color: var(--good);
+  background: var(--good);
+  color: #fff;
+}
+.getting-started li.done button {
+  text-decoration: none;
+}
+.look-check {
+  display: inline-grid;
+  place-items: center;
+}
+
+/* Owner terminal tabs */
+.owner-terminal header strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.run-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1.5px solid var(--muted);
+  vertical-align: 1px;
+}
+.run-dot.on {
+  border-color: var(--good);
+  background: var(--good);
+}
+
+/* Links that carry an icon */
+button.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent-text);
+}
+.modal header .btn.icon.small {
+  flex: none;
+}
+.tag.running,
+.tag.approved,
+.tag.done {
+  background: rgb(var(--good-rgb) / 0.1);
+}
+.tag.failed,
+.tag.denied {
+  background: rgb(var(--bad-rgb) / 0.1);
+}
+.app-icon,
+.conn-icon {
+  width: auto;
+  display: grid;
+  flex: none;
+}
+.conn-settings h3,
+.connect-form h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Getting started sits at the bottom of the left column, clear of the rooms and the map. */
+.getting-started {
+  top: auto;
+  bottom: 12px;
+}
+
+/* ── The Mac app: traffic lights live inside the glass top bar ─────── */
+body.mac-app .topbar {
+  padding-left: 98px;
+  -webkit-app-region: drag;
+}
+body.mac-app .topbar button,
+body.mac-app .topbar a,
+body.mac-app .topbar input,
+body.mac-app .topbar select,
+body.mac-app .topbar .chip {
+  -webkit-app-region: no-drag;
+}
+/* The strip above the bar drags the window too. */
+body.mac-app::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 12px;
+  z-index: 100;
+  -webkit-app-region: drag;
+}
+
+/* ── Top bar on narrower windows: the clock goes first, then button words (icons stay) ─ */
+@media (min-width: 761px) {
+  .brand {
+    min-width: 0;
+    flex: none;
+  }
+  .right {
+    gap: 4px;
+  }
+  .right > .btn:not(.icon) {
+    margin: 0 2px;
+  }
+}
+@media (max-width: 1680px) {
+  .time {
+    display: none;
+  }
+}
+@media (max-width: 1500px) and (min-width: 761px) {
+  .btn.owner .btn-label,
+  .btn.view-switch .btn-label {
+    display: none;
+  }
+  .btn.owner,
+  .btn.view-switch {
+    width: 34px;
+    padding: 0;
+  }
+}
+@media (max-width: 1320px) and (min-width: 761px) {
+  .btn.talk .btn-label,
+  .btn.primary .btn-label {
+    display: none;
+  }
+  .btn.talk,
+  .topbar .btn.primary {
+    width: 34px;
+    min-height: 34px;
+    padding: 0;
+  }
+  .brand small {
+    display: none;
+  }
+}
+
+/* On a narrow window the counters that do not fit drop out whole (onto a second line that is not
+   shown) instead of being cut in half, and the one that asks for the owner comes first. */
+@media (max-width: 1320px) and (min-width: 761px) {
+  .chips {
+    flex-wrap: wrap;
+    align-content: flex-start;
+    height: 32px;
+    row-gap: 24px;
+    align-self: center;
+  }
+  .chips .chip.approvals {
+    order: -2;
+  }
+  .chips .chip.working {
+    order: -1;
+  }
+  .chips .chip.conn.live {
+    order: 5;
+  }
+}
+
+/* ── Brand logos (ui/Brand.tsx) ────────────────────────────────────── */
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  vertical-align: -0.2em;
+}
+.brand-mark img,
+.brand-tile img {
+  display: block;
+  object-fit: contain;
+}
+/* App-icon tiles: white like an app icon in light mode, dark glass in dark mode. */
+.brand-tile {
+  --tile: 34px;
+  width: var(--tile);
+  height: var(--tile);
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: calc(var(--tile) * 0.26);
+  background: linear-gradient(180deg, #fff, #f3f4f6);
+  box-shadow:
+    inset 0 0 0 0.5px rgb(0 0 0 / 0.1),
+    inset 0 1px 0 #fff,
+    0 1px 3px rgb(0 0 0 / 0.12);
+}
+:root[data-scheme="dark"] .brand-tile {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.04)), #1c1e24;
+  box-shadow:
+    inset 0 0 0 0.5px rgb(255 255 255 / 0.16),
+    inset 0 1px 0 rgb(255 255 255 / 0.18),
+    0 2px 6px rgb(0 0 0 / 0.3);
+}
+.brand-tile.symbol {
+  color: #fff;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    0 1px 3px rgb(0 0 0 / 0.2);
+}
+.brand-tile.symbol.blue {
+  background: linear-gradient(180deg, #5ab0ff, #0a74ff);
+}
+.brand-tile.symbol.red {
+  background: linear-gradient(180deg, #ff7a6e, #e5372c);
+}
+.brand-tile.symbol.green {
+  background: linear-gradient(180deg, #5fe08a, #23b14d);
+}
+.brand-tile.symbol.gray {
+  background: linear-gradient(180deg, #a1a1a8, #6e6e75);
+}
+.brand-tile.symbol.accent {
+  color: var(--on-accent);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 80%, white), var(--accent));
+}
+
+/* Brain picker in an agent's settings: three logo buttons. */
+.agent-settings > .brain-pick {
+  grid-column: 1 / -1;
+}
+.brain-pick {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.brain-pick legend {
+  padding: 0;
+  margin-bottom: 4px;
+  font-size: calc(11px * var(--fs));
+  color: var(--muted);
+}
+.brain-pick button {
+  font: inherit;
+  font-size: calc(12.5px * var(--fs));
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 7px 9px;
+  text-align: left;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgb(var(--ink) / 0.04);
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    transform 0.2s var(--spring);
+}
+.brain-pick button span {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.brain-pick button small {
+  font-size: calc(10.5px * var(--fs));
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.brain-pick button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: rgb(var(--accent-rgb) / 0.12);
+}
+.brain-pick button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.brain-pick button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.choice,
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ── Message box (chat): text on top; add, model, dictate and Speak below ──────────── */
+.composer {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+  border-radius: 26px;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.09), rgb(255 255 255 / 0.05)), rgb(20 21 25 / 0.55);
+  border: 1px solid rgb(255 255 255 / 0.12);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.1),
+    0 8px 24px rgb(0 0 0 / 0.25);
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+:root[data-scheme="light"] .composer {
+  background: #fff;
+  border-color: rgb(0 0 0 / 0.08);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.06),
+    0 8px 24px rgb(0 0 0 / 0.08);
+}
+.composer:focus-within {
+  border-color: rgb(var(--accent-rgb) / 0.55);
+}
+.composer textarea,
+.composer textarea:focus-visible {
+  font: inherit;
+  font-size: calc(15px * var(--fs));
+  line-height: 1.45;
+  color: var(--text);
+  width: 100%;
+  min-height: 46px;
+  max-height: 180px;
+  padding: 13px 18px 4px;
+  resize: none;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: none;
+}
+.composer .pending {
+  margin: 10px 12px 0;
+}
+.composer-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 8px 8px;
+}
+.composer-bar .grow {
+  flex: 1;
+}
+.cbtn {
+  font: inherit;
+  font-size: calc(14px * var(--fs));
+  font-weight: 500;
+  color: var(--text);
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.1);
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color 0.15s,
+    transform 0.22s var(--spring),
+    box-shadow 0.15s;
+}
+:root[data-scheme="light"] .cbtn {
+  background: rgb(0 0 0 / 0.05);
+}
+.cbtn:hover:not(:disabled) {
+  background: rgb(255 255 255 / 0.16);
+}
+:root[data-scheme="light"] .cbtn:hover:not(:disabled) {
+  background: rgb(0 0 0 / 0.09);
+}
+.cbtn:active:not(:disabled) {
+  transform: scale(0.94);
+}
+.cbtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.cbtn.round {
+  width: 40px;
+  flex: none;
+}
+.cbtn.pill {
+  padding: 0 15px 0 12px;
+  min-width: 0;
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cbtn.pill.on {
+  box-shadow: inset 0 0 0 1.5px rgb(var(--accent-rgb) / 0.7);
+}
+/* Speak and Send: the bright button, like the system's own. */
+.cbtn.speak,
+.cbtn.send,
+.cbtn.end {
+  color: #0b0b0c;
+  font-weight: 600;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.25);
+}
+.cbtn.speak {
+  padding: 0 18px 0 15px;
+}
+.cbtn.send {
+  width: 40px;
+  flex: none;
+}
+.cbtn.end {
+  padding: 0 16px 0 12px;
+  flex: none;
+}
+.cbtn.speak:hover:not(:disabled),
+.cbtn.send:hover:not(:disabled),
+.cbtn.end:hover:not(:disabled) {
+  background: #ececee;
+}
+:root[data-scheme="light"] .cbtn.speak,
+:root[data-scheme="light"] .cbtn.send,
+:root[data-scheme="light"] .cbtn.end {
+  color: #fff;
+  background: #0b0b0c;
+}
+:root[data-scheme="light"] .cbtn.speak:hover:not(:disabled),
+:root[data-scheme="light"] .cbtn.send:hover:not(:disabled),
+:root[data-scheme="light"] .cbtn.end:hover:not(:disabled) {
+  background: #2a2a2e;
+}
+.cbtn.mic.on {
+  color: var(--on-accent);
+  background: var(--accent);
+  animation: lg-listen 1.4s ease-in-out infinite;
+}
+@keyframes lg-listen {
+  50% {
+    box-shadow: 0 0 0 6px rgb(var(--accent-rgb) / 0.25);
+  }
+}
+
+/* Voice conversation: a living orb, what was heard, and End. */
+.composer.voice {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  min-height: 64px;
+  padding: 8px 8px 8px 16px;
+}
+.voice-orb {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 30px;
+}
+.voice-orb i {
+  width: 4px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--accent);
+  animation: lg-bars 1s ease-in-out infinite;
+}
+.voice-orb i:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.voice-orb i:nth-child(3) {
+  animation-delay: 0.24s;
+}
+.voice-orb i:nth-child(4) {
+  animation-delay: 0.36s;
+}
+.voice-orb i:nth-child(5) {
+  animation-delay: 0.48s;
+}
+.composer.voice.thinking .voice-orb i {
+  animation-duration: 1.8s;
+  opacity: 0.6;
+}
+.composer.voice.speaking .voice-orb i {
+  background: var(--text);
+  animation-duration: 0.7s;
+}
+@keyframes lg-bars {
+  0%,
+  100% {
+    height: 8px;
+  }
+  50% {
+    height: 26px;
+  }
+}
+.voice-text {
+  flex: 1;
+  min-width: 0;
+  font-size: calc(14px * var(--fs));
+  color: var(--text-2);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* ── Several companies: the switcher under the company name (Mac app) ── */
+.brand {
+  position: relative;
+}
+.world-switcher {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  z-index: 60;
+  width: min(340px, calc(100vw - 24px));
+  max-height: min(70vh, 560px);
+  overflow: auto;
+  padding: 12px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.world-switcher h4 {
+  margin: 4px 6px 2px;
+  font-size: calc(12px * var(--fs));
+  color: var(--muted);
+  text-transform: none;
+}
+.world-switcher ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.world-switcher li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.world-switcher .project {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.world-switcher .project:hover,
+.world-switcher li.on .project {
+  background: rgb(var(--ink) / 0.08);
+}
+.world-switcher li.on .project .name {
+  font-weight: 600;
+}
+.world-switcher .project small {
+  color: var(--muted);
+}
+.world-switcher .dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--good-text, #3fb96b);
+}
+.world-switcher .dot.starting {
+  background: var(--accent);
+}
+.world-switcher .dot.paused,
+.world-switcher .dot.stopped {
+  background: var(--muted);
+}
+.world-switcher .dot.crashed,
+.world-switcher .dot.damaged,
+.world-switcher .dot.elsewhere {
+  background: #e5484d;
+}
+.world-switcher .add {
+  align-self: flex-start;
+}
+.world-switcher .world-add {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.world-switcher .world-add input {
+  flex: 1;
+  min-width: 0;
+}
+.world-switcher hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--ctl-border);
+  margin: 2px 0;
+}
+
+/* A dialog's "?" (its docs page) beside the close button. */
+.modal header .modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+.modal header .help-link {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--muted);
+}
+.modal header .help-link:hover {
+  color: var(--text);
+}

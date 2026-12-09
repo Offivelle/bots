@@ -1,0 +1,7 @@
+{
+  "name": "offivelle-mcp-drawio",
+  "private": true,
+  "dependencies": {
+    "@drawio/mcp": "1.6.3"
+  }
+}

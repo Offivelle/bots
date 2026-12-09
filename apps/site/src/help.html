@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<!--head-->
+    <title>Help — Offivelle Bots</title>
+    <meta name="description" content="Getting started with Offivelle Bots, and what to do when something does not work." />
+    <meta property="og:title" content="Help — Offivelle Bots" />
+    <meta property="og:url" content="{{url}}/help.html" />
+  </head>
+  <body>
+<!--nav-->
+    <main class="page wrap prose">
+      <h1>Help</h1>
+      <p class="section-lead" style="margin-left: 0">Getting started, and what to do when something does not work.</p>
+
+      <h2>Getting started</h2>
+      <ol>
+        <li><a href="download.html">Download Offivelle Bots</a> and open it.</li>
+        <li>
+          Pick the AI your team thinks with: ChatGPT, Claude, or a free model on your own computer (with Ollama, or
+          <a href="cluster.html">Offivelle Cluster</a> on a Mac with an Apple chip).
+        </li>
+        <li>Sign in to it inside the app. Offivelle Bots never sees your password.</li>
+        <li>Say what your business does, and give your CEO a first job.</li>
+        <li>Press the “Watch (the bot's name) work” button to see what a bot is doing, step by step, in plain words.</li>
+        <li>Offivelle Bots is free and needs no account with us.</li>
+      </ol>
+
+      <h2>My AI does not answer</h2>
+      <ul>
+        <li>
+          Open Settings → Brains, pick your AI and press <b>Test it</b>. It asks one tiny question and tells you
+          what is wrong in plain words: not signed in, the plan's limit is used up, or the plan does not include
+          the chosen model.
+        </li>
+        <li>If the plan's limit is used up, nothing is broken. It works again when the limit starts over.</li>
+        <li>If the test says the AI's own program was updated and no longer fits: update Offivelle Bots.</li>
+      </ul>
+
+      <h2 id="slow-office">The 3D office is slow, or the app opened in the Chat view</h2>
+      <p>
+        The office is drawn by your computer's graphics card. A virtual machine, a remote desktop or a missing
+        graphics driver has none the app can use, and the office would then move a few pictures a second at
+        best. So on such a computer the app opens in the Chat view, which shows the same team and stays quick.
+        You can still open the office with the switch in the top bar and “Show the office anyway”.
+      </p>
+      <p>
+        On a computer with a graphics card the office picks its own graphics level. You can set it yourself in
+        Settings → World.
+      </p>
+
+      <h2 id="safety-box">The Library says this computer has no safety box</h2>
+      <p>
+        Tools and programs from the Library that run directly on your computer are only started inside a
+        closed box, so they cannot read your logins or change files you did not choose. Where the box is
+        missing, the Library says so at the top and those items stay off. Skills, teams and everything else
+        work as usual.
+      </p>
+      <ul>
+        <li><b>Windows:</b> there is no safety box for Windows yet. Nothing to set up; it comes in a later version.</li>
+        <li>
+          <b>Ubuntu and other Linux, “not installed”:</b> the box is a small program called bubblewrap. Open
+          Terminal, paste this line and restart Offivelle Bots:
+          <div class="command">
+            <pre data-command>sudo apt install bubblewrap</pre>
+            <button type="button" class="btn small" data-copy>Copy</button>
+          </div>
+        </li>
+        <li>
+          <b>Ubuntu 24.04 and later, “settings stop it from starting”:</b> Ubuntu 24.04 and later do not let the box
+          program (bubblewrap) start unless a rule allows it. Installed from the .deb, Offivelle Bots
+          brings its own rule and the box works by itself. If you run the AppImage or the source code, these
+          lines add a rule for bubblewrap alone (they ask for your password). Paste them into Terminal, then
+          restart Offivelle Bots:
+          <div class="command">
+            <pre data-command>printf '%s\n' 'abi &lt;abi/4.0&gt;,' 'include &lt;tunables/global&gt;' 'profile offivelle-bwrap /usr/bin/bwrap flags=(unconfined) {' '  userns,' '}' | sudo tee /etc/apparmor.d/offivelle-bwrap
+sudo apparmor_parser --replace /etc/apparmor.d/offivelle-bwrap</pre>
+            <button type="button" class="btn small" data-copy>Copy</button>
+          </div>
+          To take the rule away again: <code>sudo apparmor_parser --remove /etc/apparmor.d/offivelle-bwrap</code>,
+          then <code>sudo rm /etc/apparmor.d/offivelle-bwrap</code>.
+        </li>
+      </ul>
+
+      <h2 id="windows-publisher">Windows says “unknown publisher”</h2>
+      <p>
+        The installer is not signed with a paid certificate yet. If you downloaded it from offivelle.com, choose
+        <b>More info</b>, then <b>Run anyway</b>.<!--if:github--> The code is open, and
+        <a href="{{github}}/releases">each release lists the file's fingerprint</a> so you can check it.<!--end-->
+      </p>
+
+      <h2 id="appimage">The AppImage does not open on Ubuntu</h2>
+      <p>
+        Use the .deb instead: it is the recommended download for Ubuntu. To run the AppImage anyway, first open
+        Terminal and run <code>sudo apt install libfuse2t64</code>.
+      </p>
+
+      <h2>A bot seems stuck</h2>
+      <p>
+        Open its Screen. If nothing has happened for a while, a card offers choices: wait, ask it what is going on,
+        or stop it. Stopping never loses its files, and the changes a job made to files can be undone from its receipt.
+      </p>
+
+      <h2>A bot asks me for an OK too often</h2>
+      <p>
+        On a request, “Always allow” lets that one kind of action run by itself for that bot. You can take it back
+        in the bot's settings. Reading never asks; sending, paying, publishing and deleting do.
+      </p>
+
+      <h2 id="passwords">Letting a bot sign in to a website without seeing your password</h2>
+      <p>
+        In Settings → Passwords, save a website login once and choose which bots may use it. When such a bot needs
+        to sign in, it asks, and you say yes (or “Always allow” for that bot). Offivelle Bots then types the username
+        and password into the page itself, in the bot's own computer, and only on that login's own website: a
+        lookalike address or another site gets nothing. The bot only learns that it worked; anything a page shows
+        back of the login is hidden from it.
+      </p>
+      <p>
+        The passwords are encrypted on your computer. The key is kept by your system's own safe (the Mac's Keychain,
+        Windows' protected storage, the Linux keyring), not next to them. A bot needs a computer of its own for this: you switch it on in the bot's settings, and it needs Docker
+        installed (on a Mac, Docker or Apple's container tool).
+      </p>
+
+      <h2 id="composio">Connecting apps through Composio: whose account is it?</h2>
+      <p>
+        Yours. Every person who uses Offivelle Bots makes their own free account at
+        <a href="https://dashboard.composio.dev">dashboard.composio.dev</a> (no card needed), copies their key from
+        Settings → Sessions &amp; API Key (it starts with ck_), and pastes it into Apps &amp; connectors → Composio. Offivelle has no Composio account
+        of its own and does not run one for you: the key stays on your computer, your bots never see it, and the
+        sign-ins to your apps sit in your own Composio account, where you can remove them at any time.
+      </p>
+      <p>
+        Composio is optional. Email, Telegram, Shopify and the Library's tools work without it; Composio adds
+        one-click sign-in for hundreds of other apps (Gmail, Slack, Google Sheets…). Its free plan has a monthly
+        limit on actions; Composio's own pricing page has the current numbers.
+      </p>
+
+      <h2>Where is my data?</h2>
+      <p>
+        On your computer, in the folder <code>.offivelle</code> in your home folder (it was called <code>.my-world</code> before version
+        0.2.0 and moves by itself), and your company's memory in a folder of plain notes called “Offivelle Vault”,
+        which you can open with any editor. Settings → Your data makes a backup, goes back to one,
+        and exports a team as one file.
+      </p>
+
+      <h2>Removing Offivelle Bots</h2>
+      <p>
+        Quit the app and remove it like any other app. Your data folder stays until you delete it yourself, so
+        nothing is lost by accident.
+      </p>
+
+      <h2>Still not working?</h2>
+      <p>
+        In the app, Help → Report a problem sends what you write and, only if you leave the box ticked, technical
+        details with keys, emails and paths taken out. You see exactly what is sent first, and nothing is sent until
+        you press Send. It goes to Offivelle's own report service.
+        <!--if:github-->You can also <a href="{{github}}/issues">open an issue</a>.<!--end-->
+        <!--if:email-->Or write to <a href="mailto:{{email}}">{{email}}</a>.<!--end-->
+      </p>
+    </main>
+<!--footer-->
+    <script src="site.js"></script>
+  </body>
+</html>

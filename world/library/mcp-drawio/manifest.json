@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.drawio",
+  "name": "draw.io diagrams",
+  "version": "1.6.3",
+  "kind": "mcp",
+  "summary": "Flowcharts, architecture and org charts as editable draw.io diagrams.",
+  "description": "The official draw.io MCP server (by JGraph). Agents make a diagram from XML, CSV or Mermaid and get a link that opens it, editable, in draw.io; they can also read and update .drawio files in the folder you pick. Searching shapes needs the internet.",
+  "category": "Diagrams",
+  "publisher": {
+    "name": "JGraph",
+    "url": "https://github.com/jgraph/drawio-mcp"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/jgraph/drawio-mcp",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "a0ecbf69d9d119d38cb5b881080f30723e39eb005959eef4989a357c7bfed7ac",
+      "bytes": 43394
+    },
+    {
+      "path": "package.json",
+      "sha256": "fa7660388c31b751bac39d1bbdab2d9fa14036e3e6518c38423dfab1f50fa31e",
+      "bytes": 108
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "folder",
+      "label": "Diagrams folder",
+      "type": "folder",
+      "help": "Where it reads and updates .drawio files."
+    }
+  ],
+  "spec": {
+    "runtime": "node",
+    "command": "drawio-mcp",
+    "package": {
+      "name": "@drawio/mcp",
+      "version": "1.6.3"
+    },
+    "folders": {
+      "folder": "write"
+    },
+    "tools": {
+      "open_drawio_xml": {
+        "readOnly": true
+      },
+      "open_drawio_csv": {
+        "readOnly": true
+      },
+      "open_drawio_mermaid": {
+        "readOnly": true
+      },
+      "list_pages": {
+        "readOnly": true
+      },
+      "get_page": {
+        "readOnly": true
+      },
+      "search_shapes": {
+        "readOnly": true
+      },
+      "set_page": {
+        "access": "ask"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "1WrGCHJ1D/w0FOWvCzwUwa5DkXZycg1Ye5yuFBojz4nNugOyxx0nhJdCk9ZxKXfLvjV2qpJDzqspbP1cQovDDg=="
+  }
+}

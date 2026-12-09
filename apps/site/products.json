@@ -1,0 +1,31 @@
+{
+  "about": "The Offivelle family, in the order the start page shows it. One entry per product: the start page, the navigation and the footer are built from this list (apps/site/build.ts). `ready: false` shows the product as being built, with no download.",
+  "products": [
+    {
+      "id": "bots",
+      "name": "Offivelle Bots",
+      "page": "bots.html",
+      "line": "A team of AI agents that does real work for you, and you can watch every step.",
+      "points": [
+        "Runs on your own computer",
+        "Uses your own ChatGPT or Claude plan, or free models",
+        "Nothing risky happens without your OK"
+      ],
+      "ready": true,
+      "button": "See Offivelle Bots"
+    },
+    {
+      "id": "cluster",
+      "name": "Offivelle Cluster",
+      "page": "cluster.html",
+      "line": "Run AI privately on the Macs you already own: one Mac, or several linked by a cable working as one.",
+      "points": [
+        "Chat, writing, coding and pictures, with no account",
+        "Models from Hugging Face that fit your Mac",
+        "Mac with an Apple chip only"
+      ],
+      "ready": false,
+      "button": "See Offivelle Cluster"
+    }
+  ]
+}

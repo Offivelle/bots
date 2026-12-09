@@ -1,0 +1,42 @@
+# Offivelle's usage counter. Deploy once with your Cloudflare account:
+#   npx wrangler d1 create offivelle-usage           # put the id it prints below
+#   npx wrangler d1 execute offivelle-usage --remote --file schema.sql
+#   npx wrangler secret put STATS_TOKEN            # a long random string, for reading the numbers
+#   npx wrangler deploy
+# Then set the GitHub variable OFFIVELLE_USAGE_URL to this Worker's address (e.g. https://usage.<your domain>).
+#
+# Problem reports ("Report a problem or send an idea" in the app) and crash reports arrive at
+# /v1/report on the same Worker: the desktop app works that address out from OFFIVELLE_USAGE_URL.
+# To get each one by email as well: turn on Email Routing for the domain, verify your inbox as a
+# destination address, then uncomment the two blocks at the end of this file. Without them,
+# reports are still stored and readable at /v1/reports (Bearer STATS_TOKEN).
+name = "offivelle-usage"
+main = "src/worker.ts"
+compatibility_date = "2026-10-01"
+# The address the released app talks to. It is on the makers' own domain so it never has to
+# change. Running your own copy? Put a name on your domain here, or remove these lines to use
+# the workers.dev address.
+routes = [{ pattern = "usage.offivelle.com", custom_domain = true }]
+# Only its own address: no workers.dev or preview addresses.
+workers_dev = false
+preview_urls = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "offivelle-usage"
+# The makers' own database. Running your own copy? Put the id `wrangler d1 create` prints here.
+database_id = "82e05ae8-2577-48bc-931b-8497a399b2b8"
+
+[triggers]
+crons = ["23 4 * * *"]
+
+[observability]
+enabled = false
+
+# Reports are forwarded by email (Cloudflare Email Routing must be on for the domain). Where they go
+# is a secret, not written here: `wrangler secret put REPORT_TO` (a verified destination address).
+[[send_email]]
+name = "MAIL"
+
+[vars]
+REPORT_FROM = "reports@offivelle.com"

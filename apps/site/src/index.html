@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<!--head-->
+    <title>Offivelle — AI that works on your own computer</title>
+    <meta
+      name="description"
+      content="Offivelle makes apps that put AI to work on your own computer: open source, on your own AI plan, and you can watch what it does."
+    />
+    <meta property="og:title" content="Offivelle — AI that works on your own computer" />
+    <meta
+      property="og:description"
+      content="Apps that put AI to work on your own computer. Open source. Your own AI plan. You see what it does."
+    />
+    <meta property="og:url" content="{{url}}/" />
+  </head>
+  <body>
+<!--nav-->
+    <main class="page wrap">
+      <h1>AI that works on your own computer.</h1>
+      <p class="section-lead" style="margin-left: 0">
+        Offivelle makes apps for people who want AI to do real work, without handing their business to someone
+        else's cloud, and without needing to read code to know what happened.
+      </p>
+
+      <div class="products">
+        {{productCards}}
+      </div>
+
+      <div class="prose">
+        <h2>What every Offivelle app keeps to</h2>
+        <ul>
+          <li><b>It runs on your computer.</b> Your files, messages and keys stay there.</li>
+          <li>
+            <b>You see what the AI does.</b> In plain words, step by step. In Offivelle Bots, anything that sends,
+            pays, publishes or deletes waits for your OK.
+          </li>
+          <li><b>No second AI bill.</b> The apps use the AI plan you already have, or free models.</li>
+          <li><b>It works in any country.</b> No waiting list, no region lock.</li>
+          <li>
+            <b>Open code.</b>
+            <!--if:github-->Offivelle Bots is Apache-2.0: anyone can read it and check it.
+            <a href="{{github}}">Read the source.</a><!--else-->Offivelle Bots is published under Apache-2.0 at
+            launch.<!--end-->
+            Offivelle Cluster, still being built, will be AGPL-3.0 with a commercial licence for companies.
+          </li>
+        </ul>
+      </div>
+    </main>
+<!--footer-->
+    <script src="site.js"></script>
+  </body>
+</html>

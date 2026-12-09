@@ -1,0 +1,79 @@
+node_modules/
+dist/
+dist-demo/
+dist-site/
+.vite/
+*.log
+.DS_Store
+
+# Claude Code: local settings (the Builder ingest token), helper worktrees, anything personal
+.claude/
+CLAUDE.local.md
+.mcp.json
+
+# fetched / generated art sources (pinned by hash in assets.lock.json)
+assets-src/cache/
+assets-src/characters/
+*.blend1
+
+# test output
+test-results/
+playwright-report/
+
+# raw Blender exports (only the optimized copies in apps/web/public ship)
+assets-src/build/
+__pycache__/
+*.pyc
+
+# desktop app: bundled code and built installers
+apps/desktop/stage/
+apps/desktop/release/
+# the voice helper's build and its fetched library (scripts/voice-deps.ts)
+apps/desktop/native/voice/.build/
+apps/desktop/native/voice/.deps/
+
+# the owner's reference photos (third-party images: study material only, never shipped)
+refrence/
+launch/out/
+# Cloudflare's CLI keeps local state here
+.wrangler/
+# website screenshots made while building it
+site-shots/
+
+# Never commit: keys, certificates, logins, local data (the repo is public)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.cer
+*.mobileprovision
+*.keychain
+*.keychain-db
+AuthKey_*.p8
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+.vscode/
+.idea/
+reference/
+
+# Tools' own files, never part of the project: the code map (graphify), its instructions for the
+# coding assistant at the top of the project, and session notes. The public copy is made from what
+# is committed, so none of these may ever be added.
+graphify-out/
+/CLAUDE.md
+.remember/
+
+# End-to-end test output (traces, screenshots).
+e2e/.results/
+playwright-report/
+
+# Deep research notes and reports (private, like research/)
+research_notes/
+reports/

@@ -1,0 +1,7 @@
+{
+  "name": "offivelle-mcp-dbhub",
+  "private": true,
+  "dependencies": {
+    "@bytebase/dbhub": "1.4.0"
+  }
+}

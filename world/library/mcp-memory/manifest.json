@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.memory",
+  "name": "Shared memory",
+  "version": "2026.8.31",
+  "kind": "mcp",
+  "summary": "A shared notebook of people, projects and facts that every allowed agent can add to and look up.",
+  "description": "The official MCP memory server: a small knowledge graph (who's who, what belongs to which project, facts worth keeping) kept in one file in its own folder. Adding runs on its own; deleting asks you.",
+  "category": "Memory",
+  "publisher": {
+    "name": "Model Context Protocol (Anthropic and contributors)",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory"
+  },
+  "license": "Apache-2.0 AND MIT",
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "78cb1ad23d42633981f8e9a6df9f3524e8a787b54a3681d3866762507fd0192c",
+      "bytes": 42880
+    },
+    {
+      "path": "package.json",
+      "sha256": "c80261129ef13c8ecc9200eeb0aaccad595a2625b4b44c0974e26344d0eb4ada",
+      "bytes": 136
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runtime": "node",
+    "command": "mcp-server-memory",
+    "package": {
+      "name": "@modelcontextprotocol/server-memory",
+      "version": "2026.8.31"
+    },
+    "env": {
+      "MEMORY_FILE_PATH": "${data}/memory.jsonl"
+    },
+    "tools": {
+      "read_graph": {
+        "readOnly": true
+      },
+      "search_nodes": {
+        "readOnly": true
+      },
+      "open_nodes": {
+        "readOnly": true
+      },
+      "create_entities": {
+        "access": "auto"
+      },
+      "create_relations": {
+        "access": "auto"
+      },
+      "add_observations": {
+        "access": "auto"
+      },
+      "delete_entities": {
+        "access": "ask"
+      },
+      "delete_observations": {
+        "access": "ask"
+      },
+      "delete_relations": {
+        "access": "ask"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "zPopgZAGVwm9hQVEaBbjJdLaF1dbWgID0C/fxxfSLUgnbaHbrNzzXrCruQRJjIasUzh/Dmm+IkLhgxNfz1DdDA=="
+  }
+}

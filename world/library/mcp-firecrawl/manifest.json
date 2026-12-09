@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.firecrawl",
+  "name": "Firecrawl",
+  "version": "3.27.1",
+  "kind": "mcp",
+  "summary": "Crawl whole websites and pull out clean text or structured data (your own API key).",
+  "description": "Firecrawl's official MCP server. Needs a Firecrawl API key (or your own Firecrawl server); pages are fetched by Firecrawl's service.",
+  "category": "Web",
+  "publisher": {
+    "name": "Firecrawl (Mendable)",
+    "url": "https://github.com/firecrawl/firecrawl-mcp-server"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "package-lock.json",
+      "sha256": "7baf07f949f06d58f10f2bcfd182e5902e15a641c80d189b61509ceea3af43fa",
+      "bytes": 85661
+    },
+    {
+      "path": "package.json",
+      "sha256": "23ed45fddab75ac83f3ad30b8c5c212edf6fa9fd1db692326f037ce38d648dc9",
+      "bytes": 114
+    }
+  ],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "api_key",
+      "label": "Firecrawl API key",
+      "type": "secret",
+      "required": true,
+      "help": "Create one at https://www.firecrawl.dev/app/api-keys"
+    }
+  ],
+  "spec": {
+    "runtime": "node",
+    "command": "firecrawl-mcp",
+    "package": {
+      "name": "firecrawl-mcp",
+      "version": "3.27.1"
+    },
+    "env": {
+      "FIRECRAWL_API_KEY": "${secret.api_key}"
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "ys++JBQT4Zb0FLwe+4JiX3Cr4dy4o7mX/+cwwCGNN+VOkmsBlzxG5vvt/eCaiE12UAf/zoXCndSaYwxtq4h0BA=="
+  }
+}

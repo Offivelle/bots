@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "offivelle.app.n8n",
+  "name": "n8n automations",
+  "version": "2.41.4",
+  "kind": "app",
+  "summary": "Build automations that connect your apps, with 400+ ready-made steps — fair-code.",
+  "description": "n8n: drag steps together to automate work across your apps (email, sheets, CRMs, AI). It runs on this Mac in its own small Linux machine (Apple's container tool), with its data in its folder. Agents run the workflows you choose through n8n's own MCP tools, with an access token you make in n8n. Fair-code: free for your own company; selling it as a service isn't allowed.",
+  "category": "Automation",
+  "caution": "New in Offivelle: it runs with Apple's container tool, which wasn't on the Mac it was checked on — if it doesn't start, tell us.",
+  "publisher": {
+    "name": "n8n GmbH",
+    "url": "https://github.com/n8n-io/n8n"
+  },
+  "license": "LicenseRef-Sustainable-Use-1.0",
+  "homepage": "https://github.com/n8n-io/n8n",
+  "source": {
+    "type": "oci",
+    "image": "docker.io/n8nio/n8n",
+    "digest": "sha256:3cd1d3a03f5e059a0757d8c95823ff09ef61d3b6bf7fcb4ac3ac5fd5303b6c6d"
+  },
+  "files": [],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "mcp_token",
+      "label": "n8n MCP access token",
+      "type": "secret",
+      "help": "In n8n: Settings → Instance-level MCP → Connection details → copy the access token."
+    }
+  ],
+  "spec": {
+    "runs": "container",
+    "container": {
+      "port": 5678,
+      "env": {
+        "N8N_EDITOR_BASE_URL": "${url}/",
+        "WEBHOOK_URL": "${url}/",
+        "N8N_SECURE_COOKIE": "false",
+        "N8N_DIAGNOSTICS_ENABLED": "false",
+        "N8N_VERSION_NOTIFICATIONS_ENABLED": "false",
+        "N8N_PERSONALIZATION_ENABLED": "false",
+        "N8N_HIRING_BANNER_ENABLED": "false",
+        "N8N_MCP_MANAGED_BY_ENV": "true",
+        "N8N_MCP_ACCESS_ENABLED": "true"
+      },
+      "volumes": [
+        {
+          "name": "n8n",
+          "target": "/home/node/.n8n"
+        }
+      ],
+      "memory": "2G",
+      "cpus": 2
+    },
+    "health": "/healthz",
+    "startSeconds": 300,
+    "idleMinutes": 60,
+    "keyHelp": "in n8n, open Settings → Instance-level MCP, copy the access token, and mark the workflows agents may run as available in MCP",
+    "mcp": {
+      "via": "http",
+      "path": "/mcp-server/http",
+      "headers": {
+        "Authorization": "Bearer ${secret.mcp_token}"
+      },
+      "tools": {
+        "search_workflows": {
+          "readOnly": true
+        },
+        "get_workflow_details": {
+          "readOnly": true
+        }
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "w94USc9x7ubLbUxenat0EwOmjRxttsqE0FVfouqANOwu7Y3IvDRj+7PGhHGN/soSfO+C+ofche5qx2yzxrAwDg=="
+  }
+}

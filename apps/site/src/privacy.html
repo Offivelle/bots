@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<!--head-->
+    <title>Privacy — Offivelle Bots</title>
+    <meta name="description" content="What Offivelle Bots sends, and what it never sends." />
+    <meta property="og:title" content="Privacy — Offivelle Bots" />
+    <meta property="og:url" content="{{url}}/privacy.html" />
+  </head>
+  <body>
+<!--nav-->
+    <!-- The text comes from docs/privacy.md, the same words the app's own repository carries: one source. -->
+    <main class="page wrap prose">
+      <h1>Privacy</h1>
+      <p class="section-lead" style="margin-left: 0">What Offivelle Bots sends, and what it never sends.</p>
+
+      {{privacyBody}}
+
+      <h2>This website</h2>
+      <p>
+        This site and the browser demo use no cookies, no analytics and no trackers. The demo plays a made-up
+        company's day; nothing you do in it is sent anywhere.
+      </p>
+      <!--if:email-->
+      <h2>Questions</h2>
+      <p>Write to <a href="mailto:{{email}}">{{email}}</a>.</p>
+      <!--end-->
+    </main>
+<!--footer-->
+  </body>
+</html>

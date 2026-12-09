@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.markitdown",
+  "name": "Documents to text (MarkItDown)",
+  "version": "0.0.1-a7",
+  "kind": "mcp",
+  "summary": "Turn PDF, Word, Excel, PowerPoint and more into text agents can read.",
+  "description": "Microsoft's MarkItDown as an MCP server. It reads documents only from the folder you pick (and, if you allow the internet, web addresses). Still an early (alpha) release.",
+  "category": "Documents",
+  "publisher": {
+    "name": "Microsoft",
+    "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "34cf109c2088e9c89b91796531abc6f999f0a540f4ce1946c68b26a613576e78",
+      "bytes": 105129
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "folder",
+      "label": "Documents folder",
+      "type": "folder",
+      "required": true,
+      "help": "It can read documents only from here."
+    }
+  ],
+  "spec": {
+    "runtime": "python",
+    "command": "markitdown-mcp",
+    "package": {
+      "name": "markitdown-mcp",
+      "version": "0.0.1a7"
+    },
+    "folders": {
+      "folder": "read"
+    },
+    "tools": {
+      "convert_to_markdown": {
+        "readOnly": true
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "a/u7r8pBEO6f6iUf6aMwpBtlLtlZC76d5+pqtcayAMjeVUSLGOi9Hh7L63q6/gCHEMHviFLtLHCBd7n53uyYDQ=="
+  }
+}

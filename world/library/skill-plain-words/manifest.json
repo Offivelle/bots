@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "offivelle.skill-plain-words",
+  "name": "Plain words",
+  "version": "1.0.0",
+  "kind": "skill",
+  "summary": "Write or rewrite text so a person without special knowledge understands it the first time.",
+  "description": "Write or rewrite text so a person without special knowledge understands it the first time. Use when writing to the owner, to customers, or for a web page, and whenever someone says a text is hard to follow.",
+  "category": "Writing",
+  "publisher": {
+    "name": "Offivelle",
+    "url": "https://github.com/Offivelle/bots"
+  },
+  "license": "Apache-2.0",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "bc36a8482d289e0d5bc0a872f21e7fc0f5692813452834af279d0819b2689944",
+      "bytes": 1545
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "path": "."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "IednJ2ippvy2E1bnAnOJ+oz3J5W402Km+i/gSpKK0tqmTXPgmfeIvXtzs1hW36Rt/jhaMjQMbb2qB896g5ZEBw=="
+  }
+}

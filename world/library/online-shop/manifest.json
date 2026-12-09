@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "offivelle.online-shop",
+  "name": "Online shop",
+  "version": "1.0.0",
+  "kind": "template",
+  "summary": "Support and growth for an online store: customer support, customer success, email and ads — with policies and a weekly report.",
+  "description": "Opens Sales & Support and Marketing & Content and hires four people for a small online shop. Support answers from your written policies (drafts wait for your OK); email and ads plan campaigns. Connect your email and shop apps in Apps to let them work there.",
+  "publisher": {
+    "name": "Offivelle",
+    "url": "https://github.com/Offivelle/bots"
+  },
+  "license": "CC0-1.0",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "memories/refund-and-shipping-policy.md",
+      "sha256": "a65dc0eda7248bcec5411fdb4b4f79f31e1011536584b1390e2608334a64abfe",
+      "bytes": 285
+    },
+    {
+      "path": "memories/support-tone.md",
+      "sha256": "1ac423a23bf7860fb1441449d5c0c3a21f81d67f8773bcbf0838669c12e9274a",
+      "bytes": 368
+    },
+    {
+      "path": "team-report.mjs",
+      "sha256": "1c22a38ea817ca3e01fb9171b0a63b01189a5bbf9105962204deb15d6b9e9c0b",
+      "bytes": 2862
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "departments": [
+      {
+        "id": "sales"
+      },
+      {
+        "id": "marketing"
+      }
+    ],
+    "hires": [
+      {
+        "name": "Mira",
+        "department": "sales",
+        "position": "support-agent",
+        "instructions": "Answer customer questions from the Support tone and Refund and shipping policy memories only. Draft replies; never send without the owner's OK. Log repeated questions so we can fix their cause."
+      },
+      {
+        "name": "Theo",
+        "department": "sales",
+        "position": "customer-success",
+        "instructions": "Look after repeat customers: follow-ups after delivery, reviews, and win-back ideas. Weekly: a short list of customers to contact and why."
+      },
+      {
+        "name": "Ivy",
+        "department": "marketing",
+        "position": "email-marketer",
+        "instructions": "Plan and write the newsletter and automated emails (welcome, abandoned cart, win-back) as drafts. Track what works; sending waits for the owner."
+      },
+      {
+        "name": "Max",
+        "department": "marketing",
+        "position": "ads-specialist",
+        "instructions": "Propose small, testable ad campaigns with budgets, audiences and copy. Never spend money: the owner launches campaigns."
+      }
+    ],
+    "automations": [
+      {
+        "name": "Weekly shop report",
+        "description": "Every Monday at 08:00: what support and sales delivered last week, from the vault (no AI).",
+        "files": [
+          "team-report.mjs"
+        ],
+        "command": "node team-report.mjs --department sales --title \"Weekly shop report\"",
+        "when": "week",
+        "weekday": "mon",
+        "at": "08:00",
+        "saveTo": "Reports/Weekly shop report {date}.md",
+        "by": "Mira"
+      }
+    ],
+    "memories": [
+      {
+        "title": "Support tone",
+        "file": "memories/support-tone.md"
+      },
+      {
+        "title": "Refund and shipping policy",
+        "file": "memories/refund-and-shipping-policy.md"
+      }
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "l4YIvg2yxH2ZstJzu5ttqqpi6vPphDBlZsdOSYx0b+LsOSl9rUug8WLffRy20Vo4R4CadkUbtoZQCpZ4HBcOAg=="
+  }
+}

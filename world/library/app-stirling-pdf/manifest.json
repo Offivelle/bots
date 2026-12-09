@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "offivelle.app.stirling-pdf",
+  "name": "Stirling-PDF",
+  "version": "2.14.3",
+  "kind": "app",
+  "summary": "A PDF studio: merge, split, sign, compress, convert and read text from scans — on your Mac.",
+  "description": "Stirling-PDF: more than 50 PDF tools in one place — merge, split, rotate, compress, convert to and from Office files, add signatures and watermarks, and OCR scans. It runs on this Mac in its own small Linux machine (Apple's container tool), with no internet; your files never leave the computer. The core is MIT; a few features in the image are under Stirling's own license.",
+  "category": "Documents",
+  "caution": "New in Offivelle: it runs with Apple's container tool, which wasn't on the Mac it was checked on — if it doesn't start, tell us.",
+  "publisher": {
+    "name": "Stirling PDF Inc.",
+    "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+  },
+  "license": "MIT AND LicenseRef-Stirling-PDF-Proprietary",
+  "homepage": "https://github.com/Stirling-Tools/Stirling-PDF",
+  "source": {
+    "type": "oci",
+    "image": "docker.io/stirlingtools/stirling-pdf",
+    "digest": "sha256:3b3670fce70b396ec56ba380a3cc7858e0abf83fe13f31c88f7737847763a396"
+  },
+  "files": [],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runs": "container",
+    "container": {
+      "port": 8080,
+      "env": {
+        "SECURITY_ENABLELOGIN": "false",
+        "SYSTEM_ENABLEANALYTICS": "false",
+        "LANGS": "en_GB"
+      },
+      "volumes": [
+        {
+          "name": "configs",
+          "target": "/configs"
+        },
+        {
+          "name": "files",
+          "target": "/customFiles"
+        },
+        {
+          "name": "logs",
+          "target": "/logs"
+        }
+      ],
+      "memory": "2G",
+      "cpus": 2
+    },
+    "health": "/api/v1/info/status",
+    "startSeconds": 300,
+    "idleMinutes": 30
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "TWOV89ylnMLAoo5l7VUtqY30SPX+h6q2jRzJx9nW4YS8YfgQgNr0xcpCIcPrwg9cIwqr/Z/IMzf5bWRcjkaTAQ=="
+  }
+}

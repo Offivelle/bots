@@ -1,0 +1,28 @@
+{
+  "name": "@offivelle/desktop",
+  "productName": "Offivelle Bots",
+  "version": "0.2.0",
+  "description": "Your AI company, on your computer — watch your team work.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "author": "Offivelle",
+  "main": "stage/main.cjs",
+  "scripts": {
+    "bundle": "tsx scripts/bundle.ts",
+    "start": "tsx scripts/bundle.ts && electron stage",
+    "dist": "pnpm --filter @offivelle/web build && tsx scripts/bundle.ts && electron-builder --mac",
+    "dist:win": "pnpm --filter @offivelle/web build && tsx scripts/bundle.ts && electron-builder --win",
+    "dist:linux": "pnpm --filter @offivelle/web build && tsx scripts/bundle.ts && electron-builder --linux",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "@electron/rebuild": "4.2.0",
+    "@offivelle/runtime": "workspace:*",
+    "@types/node": "26.6.4",
+    "electron": "44.5.1",
+    "electron-builder": "26.15.3",
+    "electron-updater": "6.8.9",
+    "esbuild": "0.28.2"
+  }
+}

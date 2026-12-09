@@ -1,0 +1,37 @@
+[
+  {
+    "id": "competitors",
+    "title": "Research my top 3 competitors",
+    "detail": "Find our top 3 competitors on the web. For each one: who they are, what they sell and for how much, what their customers like and dislike, and one idea for how we can win against them. End with the single most useful next step for us.",
+    "web": true,
+    "minutes": 2
+  },
+  {
+    "id": "homepage",
+    "title": "Write my homepage text",
+    "detail": "Write the text for our website's homepage: a headline, a one-line subheadline, three short sections on what customers get, a few ideas for proof (reviews, numbers, logos), and a clear call to action. Match how we sound.",
+    "web": false,
+    "minutes": 1
+  },
+  {
+    "id": "week",
+    "title": "Plan my week",
+    "detail": "Make a focused plan for my next 7 days toward our 30-day goal: the 3 outcomes that matter most, then a day-by-day list (at most 3 tasks a day), and 3 things to say no to this week.",
+    "web": false,
+    "minutes": 1
+  },
+  {
+    "id": "social",
+    "title": "Draft 5 social media posts",
+    "detail": "Draft 5 short social media posts for us — a mix of a useful tip, a short story, a behind-the-scenes look and an offer. For each: the platform it fits best and a simple image idea.",
+    "web": false,
+    "minutes": 1
+  },
+  {
+    "id": "customers",
+    "title": "Find 10 places to get new customers",
+    "detail": "Find 10 specific places where we could get our next customers — communities, directories, events, partners or newsletters — with a link where possible and one sentence on how to approach each.",
+    "web": true,
+    "minutes": 2
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.duckduckgo",
+  "name": "DuckDuckGo search",
+  "version": "0.7.0",
+  "kind": "mcp",
+  "summary": "Search the web and read results, with no account or key.",
+  "description": "Web search through DuckDuckGo, plus reading a result page. It is rate-limited by DuckDuckGo, so it suits occasional searches.",
+  "category": "Web",
+  "publisher": {
+    "name": "Nick Clyde",
+    "url": "https://github.com/nickclyde/duckduckgo-mcp-server"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nickclyde/duckduckgo-mcp-server",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "09c523c4ee5c3202ce7979822c086f15f7242d5644f1c87c4e8693f865162376",
+      "bytes": 45110
+    }
+  ],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runtime": "python",
+    "command": "duckduckgo-mcp-server",
+    "package": {
+      "name": "duckduckgo-mcp-server",
+      "version": "0.7.0"
+    },
+    "tools": {
+      "search": {
+        "readOnly": true
+      },
+      "fetch_content": {
+        "readOnly": true
+      },
+      "expand_link": {
+        "readOnly": true
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "+5BhAMkraU6qcUSf8uSGYmPnRmmo6bDgQ5G5env1E4n+9KfdV+iJpIi/cxeXaKOuymm3nQa3hZqQlc5rMP0gCA=="
+  }
+}

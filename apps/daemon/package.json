@@ -1,0 +1,40 @@
+{
+  "name": "@offivelle/daemon",
+  "version": "0.2.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@fastify/websocket": "11.3.3",
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@gradio/client": "^2.7.1",
+    "@modelcontextprotocol/client": "2.3.1",
+    "@offivelle/protocol": "workspace:*",
+    "@offivelle/runtime": "workspace:*",
+    "@offivelle/world-core": "workspace:*",
+    "better-sqlite3": "13.0.3",
+    "fastify": "5.12.5",
+    "imapflow": "2.2.5",
+    "js-yaml": "4.3.2",
+    "meshoptimizer": "1.2.0",
+    "nodemailer": "10.0.15",
+    "postal-mime": "4.0.4",
+    "tsdav": "2.3.5",
+    "ulid": "3.0.2",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/js-yaml": "4.0.9",
+    "@types/node": "26.6.4",
+    "@types/ws": "8.18.2"
+  }
+}

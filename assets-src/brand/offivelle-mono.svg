@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Offivelle</title>
+  <!-- One colour (black): the menu-bar template and the phone notification badge. The person is a hole in the door. -->
+  <path fill-rule="evenodd" fill="#000000" d="M9 27V12.5a7 7 0 0 1 14 0V27Z M14.1 17.2a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0Z M13.6 27V22.4a2.4 2.4 0 0 1 4.8 0V27Z"/>
+  <rect x="5" y="27" width="22" height="1.6" rx=".8" fill="#000000"/>
+</svg>

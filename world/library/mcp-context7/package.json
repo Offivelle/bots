@@ -1,0 +1,7 @@
+{
+  "name": "offivelle-mcp-context7",
+  "private": true,
+  "dependencies": {
+    "@upstash/context7-mcp": "4.1.1"
+  }
+}

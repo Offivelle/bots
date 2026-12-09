@@ -1,0 +1,2088 @@
+[
+  {
+    "path": "hdri/canary_wharf_1k.hdr",
+    "sha256": "4fe003f4e548a66d80dc40623976d5d1f85453ffa94c28179375676eba6e7326",
+    "bytes": 1658405,
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/canary_wharf_1k.hdr",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/book_encyclopedia_set_01.bin",
+    "sha256": "bbc726698b6e40ab5537b73e082f7bb4db97b9e6f978f52cdaf763dddc85d9ba",
+    "bytes": 2547932,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/book_encyclopedia_set_01/book_encyclopedia_set_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/book_encyclopedia_set_01.gltf",
+    "sha256": "89eb80fffd619ebbe5043d632bd8cf25b2d68a3614aee2f356e850c69ae498ba",
+    "bytes": 55011,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_arm_1k.jpg",
+    "sha256": "ab19b627092da77770de2212a04785940feb2df0957cab8993742a6b8b3f7bff",
+    "bytes": 189997,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_diff_1k.jpg",
+    "sha256": "a456aae6ef0ab24769527cccac5313a802ad253584c49fc10a377ce75969d382",
+    "bytes": 126794,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg",
+    "sha256": "17ad410f2d1aab487e47c729a5b988ea4e4d196679c8696331b7960e77a91c17",
+    "bytes": 19941,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_diff_1k.jpg",
+    "sha256": "b552d6829b75db7a75012bb761068c63507b69e8e944597ea53f6d1a70efa36c",
+    "bytes": 115297,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg",
+    "sha256": "705f4380c654c44d086ceb120595078e562438c6e4ba01458d2d23fd61483d9d",
+    "bytes": 193390,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg",
+    "sha256": "62d875e9427f5d71f1bb4d9dc9569e34465bfd3067b8b13f5644b73e23a09fa3",
+    "bytes": 12684,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_roughness_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_01/ceramic_vase_01.bin",
+    "sha256": "56ffadcafff3f56538d04b0b43c06c9704baeec2ac3ec286ef01c313c82906f0",
+    "bytes": 272656,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/ceramic_vase_01/ceramic_vase_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_01/ceramic_vase_01.gltf",
+    "sha256": "4e2c69eb5bbccf86e9fbf92af438464669d804c1f0eae041ee28651a5b57d91e",
+    "bytes": 2706,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceramic_vase_01/ceramic_vase_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_01/textures/ceramic_vase_01_arm_1k.jpg",
+    "sha256": "121469880a7900513717685e9035dfc1b04613f85c778ab4e9dba98c1675d660",
+    "bytes": 74240,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_01/ceramic_vase_01_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_01/textures/ceramic_vase_01_diff_1k.jpg",
+    "sha256": "5f7d22178b74a59fe92aa0ccc958b897e2fb80df514eb28b97000097c0e71beb",
+    "bytes": 32351,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_01/ceramic_vase_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_01/textures/ceramic_vase_01_nor_gl_1k.jpg",
+    "sha256": "c35b59d15e0f08db44b0bc8a5870bc65ae781819e5abf0447996d0faf05b7722",
+    "bytes": 36504,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_01/ceramic_vase_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_03/ceramic_vase_03.bin",
+    "sha256": "19ced3c9a4231e0e0f0d2693661e40db15590ad99b3c84feecaa19067311fa6b",
+    "bytes": 299232,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/ceramic_vase_03/ceramic_vase_03.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_03/ceramic_vase_03.gltf",
+    "sha256": "72ea418ae3a761a651ea6bc4ce6daced649a2bd6c1c570227ba73af9e25d07f4",
+    "bytes": 2690,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceramic_vase_03/ceramic_vase_03_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_03/textures/ceramic_vase_03_diff_1k.jpg",
+    "sha256": "a939cd965fa2a3b5240e2c2a3cecdd404ae66542abb967d1ebcbdfa9657a0212",
+    "bytes": 127057,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_03/ceramic_vase_03_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_03/textures/ceramic_vase_03_nor_gl_1k.jpg",
+    "sha256": "bf5afd92bcf977af46f2f279d8fc025ce1dd5f69f4205dc6ac2a97df1759d426",
+    "bytes": 181966,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_03/ceramic_vase_03_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/ceramic_vase_03/textures/ceramic_vase_03_rough_1k.jpg",
+    "sha256": "5db8b7b46da1c0354aec3ace7c3c0234c35211614d4cc82b5d1dd6257d11ada3",
+    "bytes": 154214,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceramic_vase_03/ceramic_vase_03_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/chess_set.bin",
+    "sha256": "c73476fd032a2cb4a9c256f70573eed260708132fdc42fec161c6216711560b3",
+    "bytes": 1732220,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/chess_set/chess_set.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/chess_set.gltf",
+    "sha256": "3e21ecd0c2ffb703dfdb3f3ea7a379c1dbd4ec513ba2cb8e6cb1e5f276d7eb91",
+    "bytes": 53740,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/chess_set/chess_set_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_board_arm_1k.jpg",
+    "sha256": "67387308ce3a6424a1666e742c6556853344c01fbfcda8453b6e2e2f62bc6d30",
+    "bytes": 756404,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_board_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_board_diff_1k.jpg",
+    "sha256": "cca44d214f48ebe2205362a3996265d1fed727e094835bec2c873e91c653eaa5",
+    "bytes": 602985,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_board_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_board_nor_gl_1k.jpg",
+    "sha256": "bc5657ec58e0e04a2e8fa6d50ec0f6e3009b1c22b8391ccdde1a4d5d9db30d4d",
+    "bytes": 227381,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_board_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_pieces_black_arm_1k.jpg",
+    "sha256": "e0413b36e970c645bd9b6192bfe788b318d9bd9f4f3746cf137552bfee118982",
+    "bytes": 833327,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_pieces_black_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_pieces_black_diff_1k.jpg",
+    "sha256": "74471018f96f197c963cc89e7dae19960b03bc2e4bf448e4b0beb51bfee5b85d",
+    "bytes": 480796,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_pieces_black_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_pieces_black_nor_gl_1k.jpg",
+    "sha256": "b92343bba552e82f271f86def504e806e73c6f5dfc4469a90fa5b4f66013bfcd",
+    "bytes": 421230,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_pieces_black_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_pieces_white_arm_1k.jpg",
+    "sha256": "9604c461ee6d5d4f5937891b0468ff7efd354299074b139d04029b03c326e434",
+    "bytes": 841156,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_pieces_white_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_pieces_white_diff_1k.jpg",
+    "sha256": "d9e06002509d73c3f343e1643f0c89ef84e24602f1f6858b5628e8f3e55ae77d",
+    "bytes": 590948,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_pieces_white_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/chess_set/textures/chess_set_pieces_white_nor_gl_1k.jpg",
+    "sha256": "51c31dc44d1d0f01c10b759be7903bea9d5b04781b63dc45738dd70a6e31dd6c",
+    "bytes": 443642,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/chess_set/chess_set_pieces_white_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/fancy_picture_frame_01.bin",
+    "sha256": "5d5a01ce8b89f1fbea87bac0ca9ab24771f0d2827ab0308f19878007e45f442f",
+    "bytes": 25948,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fancy_picture_frame_01/fancy_picture_frame_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/fancy_picture_frame_01.gltf",
+    "sha256": "c54803abf9e43c28a6b3fe76b38a60e827647a4f9a10747e6d4efba842289578",
+    "bytes": 5059,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fancy_picture_frame_01/fancy_picture_frame_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_diff_1k.jpg",
+    "sha256": "86619612e96004b3c8dd61a6e745edda46b8d1793d5a1fb8306abed11448ffd9",
+    "bytes": 100534,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_canvas_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_nor_gl_1k.jpg",
+    "sha256": "a77c51fc74606c177b79a1f2e5ebafde1e1d4f6ca851f3f39469afadae0e66ab",
+    "bytes": 52182,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_canvas_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/textures/fancy_picture_frame_01_canvas_rough_1k.jpg",
+    "sha256": "58efa8c350534ef0161e37a6eeed480cab611c992deae9df5d64797cef5a269e",
+    "bytes": 71299,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_canvas_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/textures/fancy_picture_frame_01_diff_1k.jpg",
+    "sha256": "e511bd3a45b6979d505a652bc21bbb7b0d1cffb9908c67d9b5cd0d77b732a1b1",
+    "bytes": 150435,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/textures/fancy_picture_frame_01_nor_gl_1k.jpg",
+    "sha256": "b200c284bbdc9c16f6705b1f4c7bca2486898d83333f2e490d298c4422ee4b4a",
+    "bytes": 216212,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/fancy_picture_frame_01/textures/fancy_picture_frame_01_rough_1k.jpg",
+    "sha256": "a393111f86fa9ffb8fa09f26c7f72a2a519f4120e9a68ee462280444a8a6055f",
+    "bytes": 119837,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fancy_picture_frame_01/fancy_picture_frame_01_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/hanging_picture_frame_02.bin",
+    "sha256": "0ed5813c8b30f63807ffac962e47135d3248b3804e07cb93862c13e29bed83d8",
+    "bytes": 115080,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/hanging_picture_frame_02/hanging_picture_frame_02.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/hanging_picture_frame_02.gltf",
+    "sha256": "ea9a1d44e8d794e224a5342204669a328b57d64d5df629d1d5d86e60e27245e5",
+    "bytes": 6433,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hanging_picture_frame_02/hanging_picture_frame_02_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_arm_1k.jpg",
+    "sha256": "67378630bc6bb69799f8ee0fde4ab11ecd9e7a43ed3dfef402fdd784d8c2cea3",
+    "bytes": 113780,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_artwork_diff_1k.jpg",
+    "sha256": "7e26aee962965fb201975ef5a99e2751a24c4b461b48e8348cea9f31cde027c2",
+    "bytes": 138383,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_artwork_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_artwork_nor_gl_1k.jpg",
+    "sha256": "8a700c0d7d3f464177ead95879d60a8bf43ef77c034881379b2c036406ab9e27",
+    "bytes": 45035,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_artwork_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_artwork_roughness_1k.jpg",
+    "sha256": "305018ab800cbd02d61c08f9c5a422c2777f2b5cbb20579f671be56a1fb21853",
+    "bytes": 74142,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_artwork_roughness_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_diff_1k.jpg",
+    "sha256": "575f2b6481b9e02474750ded776a0b490744228cb64d9b346f28bd78b9cf5897",
+    "bytes": 146402,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_02/textures/hanging_picture_frame_02_nor_gl_1k.jpg",
+    "sha256": "79367cf9d7e4981263dd1439297585148d6c93500acaffa7afeb534351e68b86",
+    "bytes": 56776,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_02/hanging_picture_frame_02_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/hanging_picture_frame_03.bin",
+    "sha256": "e96c6046c6e5b6c8174a53d5956b6147eeec16cb426aa2a8d761216381b75561",
+    "bytes": 643304,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/hanging_picture_frame_03/hanging_picture_frame_03.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/hanging_picture_frame_03.gltf",
+    "sha256": "39223fc47a8714cdf4db3b4d68042a02207db5ec3947bf021e47203540e21ddd",
+    "bytes": 7644,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hanging_picture_frame_03/hanging_picture_frame_03_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/textures/hanging_picture_frame_03_arm_1k.jpg",
+    "sha256": "f2fe1ad0978bc9a7fcdbd55158e481fcb1519c62d6fc850603433b3eb9a7c080",
+    "bytes": 110215,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_03/hanging_picture_frame_03_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/textures/hanging_picture_frame_03_artwork_diff_1k.jpg",
+    "sha256": "1f6c82a48a0ea02d7a66956282d734ee39860ac5ca98afb4dd81f6a496f2176e",
+    "bytes": 131410,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_03/hanging_picture_frame_03_artwork_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/textures/hanging_picture_frame_03_artwork_nor_gl_1k.jpg",
+    "sha256": "9dccb54616b192a1c56b52891de27d1a047da9dfee0fa4b2bff540e89220a8b5",
+    "bytes": 17121,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_03/hanging_picture_frame_03_artwork_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/textures/hanging_picture_frame_03_artwork_rough_1k.jpg",
+    "sha256": "5d64b06ca0862436e3836b6bfe021565a30126d89ec0bb820a918d9fc4a86559",
+    "bytes": 12683,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_03/hanging_picture_frame_03_artwork_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/textures/hanging_picture_frame_03_diff_1k.jpg",
+    "sha256": "a75f9cd4535bbdbf46d8be686b9a6c1edc5db6fd00ae373c7469f349665f52bd",
+    "bytes": 108895,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_03/hanging_picture_frame_03_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/textures/hanging_picture_frame_03_nor_gl_1k.jpg",
+    "sha256": "09d7ac399afbcecbef406b72242bde538a0533bc0f509da40bbcafeb9e050137",
+    "bytes": 110456,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_03/hanging_picture_frame_03_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/hanging_picture_frame_03/textures/hanging_picture_frame_03_rough_1k.jpg",
+    "sha256": "acbb5cfb61e68c5fd966768624fc1851f60feae06ae50aa96affaabc8d05be7b",
+    "bytes": 120448,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hanging_picture_frame_03/hanging_picture_frame_03_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/horse_statue_01/horse_statue_01.bin",
+    "sha256": "5099dc5709aa5935031c1e9121e590ba3b0c09f58eef64bcbe390bb46c1aa8f4",
+    "bytes": 839480,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/horse_statue_01/horse_statue_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/horse_statue_01/horse_statue_01.gltf",
+    "sha256": "64e33e68ef427d0e7e401808d605b7d24208ae72b63f97ddf6716bc423b374ba",
+    "bytes": 5858,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/horse_statue_01/horse_statue_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/horse_statue_01/textures/horse_statue_01_arm_1k.jpg",
+    "sha256": "80703e3f6455374fde4ca83e8d813b09a83856068b538d2154f7d5caacb4109e",
+    "bytes": 169527,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/horse_statue_01/horse_statue_01_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/horse_statue_01/textures/horse_statue_01_diff_1k.jpg",
+    "sha256": "539eedfb40d73eaad8e719f928bf0af82622271bd58afd9f417e75fad4ebab82",
+    "bytes": 143564,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/horse_statue_01/horse_statue_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/horse_statue_01/textures/horse_statue_01_nor_gl_1k.jpg",
+    "sha256": "868a7226c7b2e1e09dd0f49a40e6ceb62a45fc644f50988d566af5da34eb7a2f",
+    "bytes": 125167,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/horse_statue_01/horse_statue_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/mantel_clock_01/mantel_clock_01.bin",
+    "sha256": "95e2b4820daaea592aa3e354bb06aa78c2e747fb89939b54eaf51140294d40c7",
+    "bytes": 641880,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/mantel_clock_01/mantel_clock_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/mantel_clock_01/mantel_clock_01.gltf",
+    "sha256": "e4c4f264175626fa14f12409ee5d687cf7f0d68fd1881cb7eb927c5f112de6ab",
+    "bytes": 5628,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mantel_clock_01/mantel_clock_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/mantel_clock_01/textures/mantel_clock_01_arm_1k.jpg",
+    "sha256": "08dea26547315f6a081bfe0763da8eb987430833cd82f65bd472de165aaa6ba7",
+    "bytes": 700545,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/mantel_clock_01/textures/mantel_clock_01_diff_1k.jpg",
+    "sha256": "278062fa68c0f763ecd55d59ed31873bfb7fb004a83ec7a3e5e26b31d3d1e23f",
+    "bytes": 542895,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/mantel_clock_01/textures/mantel_clock_01_nor_gl_1k.jpg",
+    "sha256": "faa4e33a64fee23010abc03fff82f277ed1b1f115ab0651259e9c7df0aca6d5f",
+    "bytes": 536272,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/marble_bust_01/marble_bust_01.bin",
+    "sha256": "0bb757c1bd00bfe42005c84e7f76df98ce04a532e595a2ddda8a0335cd959e33",
+    "bytes": 416608,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/marble_bust_01/marble_bust_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/marble_bust_01/marble_bust_01.gltf",
+    "sha256": "b6f192fc01be4349470b66f6f6948bd37620267bdbc86f4568e4d078f97ff09b",
+    "bytes": 2793,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/marble_bust_01/marble_bust_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/marble_bust_01/textures/marble_bust_01_diff_1k.jpg",
+    "sha256": "cbb7dccdc62d7eaa240eef7b4956969bf6e73c7338b64f1378629838ea22383c",
+    "bytes": 160337,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/marble_bust_01/textures/marble_bust_01_nor_gl_1k.jpg",
+    "sha256": "3d355904cd54c2de90d5d4310b80d43816fa2dd509f0a3445d654eab8e237c5f",
+    "bytes": 124627,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/marble_bust_01/textures/marble_bust_01_rough_1k.jpg",
+    "sha256": "1c4502352dc936dd1f1c1a81b418706df1ce0445949874215015325f9b8921fb",
+    "bytes": 193918,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/marble_bust_01/marble_bust_01_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/metal_office_desk/metal_office_desk.bin",
+    "sha256": "65b558f41a75ad4822e31cc2a97eb34ed359199279a6bfbd650deb27cef78767",
+    "bytes": 229700,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_office_desk/metal_office_desk.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/metal_office_desk/metal_office_desk.gltf",
+    "sha256": "f07032a5ee89aacceebf10fd9fa192c22775ae81861cfb0bdb1594497179373c",
+    "bytes": 13510,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_office_desk/metal_office_desk_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/metal_office_desk/textures/metal_office_desk_arm_1k.jpg",
+    "sha256": "752916dd9bf8a163dc7e0d3673900791ee6d558bbe23894263ac92b42387f51b",
+    "bytes": 721614,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/metal_office_desk/textures/metal_office_desk_diff_1k.jpg",
+    "sha256": "1f02e3e77e8f82a3600664c991bd45c1c187452d61e9ede4336c6f90f7fa3139",
+    "bytes": 470831,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/metal_office_desk/textures/metal_office_desk_nor_gl_1k.jpg",
+    "sha256": "f57eb004937e46392151b803e0cb1d88983958d01ad11d93df78a82cfcc6c407",
+    "bytes": 170875,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/modern_arm_chair_01.bin",
+    "sha256": "8755f2f498c0bb165660379d1b045465751c16bbeaf553c8dd76bb14c16d1ff6",
+    "bytes": 240728,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_arm_chair_01/modern_arm_chair_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/modern_arm_chair_01.gltf",
+    "sha256": "d31be520add2603447b43acedbdacf9516866f7c89e9ea9230c9edbac9cc6e6a",
+    "bytes": 5121,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_arm_chair_01/modern_arm_chair_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/textures/modern_arm_chair_01_legs_arm_1k.jpg",
+    "sha256": "c76b65200a52cf649a865baf7f879dc34277b923edaac7ec8164eaf7c51c935d",
+    "bytes": 577931,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_legs_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/textures/modern_arm_chair_01_legs_diff_1k.jpg",
+    "sha256": "6291421a8db6cd9bbbc8c141aa087465d698427249f813d24c6e5ccdbf0bf536",
+    "bytes": 460937,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_legs_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+    "sha256": "af328e8530884907cf0d38a675338bb4e2b03c56ed2d21eb5abf505bb67c11de",
+    "bytes": 560864,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+    "sha256": "fec333290ddfd70e78428251874d30d5410d6d0a956dd84922b0d3f3596e4b7a",
+    "bytes": 321223,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_pillow_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_diff_1k.jpg",
+    "sha256": "f1935436b460ad5c03ac7ff9d1e1b4aaedcdc9a503d79c257beb8cdac2e9e1f7",
+    "bytes": 228851,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_pillow_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+    "sha256": "2717b9d22e1d3533e3c7436a0230b00b1d25bf396246679825c8db08edaba0a8",
+    "bytes": 302377,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_arm_chair_01/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_ceiling_lamp_01/modern_ceiling_lamp_01.bin",
+    "sha256": "ae5140a64e12e639554158901a5e92340bb37c706096ff255804e3220fb96367",
+    "bytes": 146828,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_ceiling_lamp_01/modern_ceiling_lamp_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_ceiling_lamp_01/modern_ceiling_lamp_01.gltf",
+    "sha256": "f88b5d0a81fa813457a77474e7e4e812f97ad5fac2109ba03ddb183274be3f8c",
+    "bytes": 6177,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_arm_1k.jpg",
+    "sha256": "f4c6a8e7c86b1deaaf0f74099539ff635063b63f594b0fadfc3ec8fac805df4e",
+    "bytes": 124022,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_diff_1k.jpg",
+    "sha256": "c08bfbf7576a86a4a09d386ae9f0a92965fc652bf82f3a8dba1c796b1aa9e535",
+    "bytes": 79705,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+    "sha256": "dd75bd21a901581325f5c363bd89b45430b8531cb27dead314cd087196a33c27",
+    "bytes": 79333,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_coffee_table_01/modern_coffee_table_01.bin",
+    "sha256": "b8fe0d49041b879a5d5962685a39e3daf009679f7b6a88ced1347e6dc6c0851e",
+    "bytes": 154864,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modern_coffee_table_01/modern_coffee_table_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_coffee_table_01/modern_coffee_table_01.gltf",
+    "sha256": "a35d811da4c174d0c888f23353dda21501763dbf5505c66f57fef4b3f613e50c",
+    "bytes": 2771,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_coffee_table_01/modern_coffee_table_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_coffee_table_01/textures/modern_coffee_table_01_diff_1k.jpg",
+    "sha256": "069b89dd3ef03ddcbb7b2e6a124b1903aa7848394509121aa19f87bd0ef0218c",
+    "bytes": 410569,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_coffee_table_01/textures/modern_coffee_table_01_nor_gl_1k.jpg",
+    "sha256": "43e0d317d0f8418b130c0058c645225ee83b808b1dc0e5e7236bead3bdd77139",
+    "bytes": 359134,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/modern_coffee_table_01/textures/modern_coffee_table_01_rough_1k.jpg",
+    "sha256": "8013b48b0ebb845907f840afcae9cbc915a5205ac82ed99cbba31771febacb0f",
+    "bytes": 403959,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modern_coffee_table_01/modern_coffee_table_01_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/potted_plant_01.bin",
+    "sha256": "a8dd1f7ce75f50dc25bbedc20809da02ee4193815c155b883a329925fa5548f7",
+    "bytes": 5345188,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_01/potted_plant_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/potted_plant_01.gltf",
+    "sha256": "23b30294407684b02f14800d6685bd8938da5d2111e17753ac8dd3c37d8c88a0",
+    "bytes": 7969,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_01/potted_plant_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/textures/potted_plant_01_leaves_diff_1k.jpg",
+    "sha256": "b73891a0a606e139d0fcdd9e6fe503cd1210be3fc9c55fbd033941288231ccaa",
+    "bytes": 124730,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_leaves_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/textures/potted_plant_01_leaves_nor_gl_1k.jpg",
+    "sha256": "2faa756e0ee2b8341c752b283b93599157bf56f4083a9f61b825cdfa0c7138ff",
+    "bytes": 177105,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_leaves_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/textures/potted_plant_01_leaves_rough_1k.jpg",
+    "sha256": "765e3bd1bfdad39dd0d1cd755eafd1f9f1d46cbbb6013988cbfd1197de27a1f9",
+    "bytes": 91706,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_leaves_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/textures/potted_plant_01_pot_diff_1k.jpg",
+    "sha256": "51c9d80e8abe585bd3dbcebe7cba1d3ed1a22b137c7cb66baf0e462c08dca312",
+    "bytes": 204900,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_pot_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/textures/potted_plant_01_pot_nor_gl_1k.jpg",
+    "sha256": "ec02e51751e0822d229d48bea1373b06e2675c3725ff04fd1f87ac516719e620",
+    "bytes": 200349,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_pot_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_01/textures/potted_plant_01_pot_rough_1k.jpg",
+    "sha256": "1256199fe3a88a0534bcd4c8bf141cfa9a28b68fce3f286193d0713796fd8561",
+    "bytes": 173192,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_01/potted_plant_01_pot_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/potted_plant_02.bin",
+    "sha256": "9c9812482c78a59789ed32fa842b4cbd9365e09c900c31ebb998e5efe627fe97",
+    "bytes": 1852244,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_02/potted_plant_02.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/potted_plant_02.gltf",
+    "sha256": "c533dcce0d1aa4379eb7db04601a04983f8df2422b28578de922655a416e64a9",
+    "bytes": 6653,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_02/potted_plant_02_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/textures/potted_plant_02_leaves_diff_1k.jpg",
+    "sha256": "3643dce6e6c0a9f40129bd837ec1a11802e8f43ea43cb29e58219d82e0ac632b",
+    "bytes": 167700,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_leaves_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/textures/potted_plant_02_leaves_nor_gl_1k.jpg",
+    "sha256": "e0fe090ff7a511729c9bbe59df7288b400430fdab178529443dec75e0f06007d",
+    "bytes": 127232,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_leaves_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/textures/potted_plant_02_leaves_rough_1k.jpg",
+    "sha256": "ac8959f70c0e91e77f3cd6fd3f73578b8aed64ac6c33fc34ac027a4e88276960",
+    "bytes": 102396,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_leaves_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/textures/potted_plant_02_pot_diff_1k.jpg",
+    "sha256": "684949bf24821d7e951d46915366b5a388d2e4ccaaa9d5284e718c83604705e9",
+    "bytes": 155244,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_pot_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/textures/potted_plant_02_pot_nor_gl_1k.jpg",
+    "sha256": "981a68721c8b7b9ac26b96d0210334599d5e8f529362f505082c071a0a58e86c",
+    "bytes": 108343,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_pot_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_02/textures/potted_plant_02_pot_rough_1k.jpg",
+    "sha256": "4e92ad8ee0f098050785d9a025e2c5a7d55bc7a7f7e1916cc7627fc7824a938f",
+    "bytes": 114886,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_02/potted_plant_02_pot_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_04/potted_plant_04.bin",
+    "sha256": "158c1d27503d4845eb3573f00c01ae3f4f77f1d6ca8754c67bf1762745946f7f",
+    "bytes": 241800,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_04/potted_plant_04.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_04/potted_plant_04.gltf",
+    "sha256": "b3a3bc3e97da75844999c4da07b7104b6c023f729a7c045979929b9504184339",
+    "bytes": 7081,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_04/potted_plant_04_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_04/textures/potted_plant_04_arm_1k.jpg",
+    "sha256": "7f3288345570ef700c851ea382ed267490ffc8c901ccc31f2ec5507e4d098e48",
+    "bytes": 478413,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_04/textures/potted_plant_04_diff_1k.jpg",
+    "sha256": "8693a971557fbafb12a24a2e23c1a04ab6b04ecdc4d26808c5ad3516a4971f24",
+    "bytes": 577545,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/potted_plant_04/textures/potted_plant_04_nor_gl_1k.jpg",
+    "sha256": "66e4627f6691a2d8104a6c53a39b41daddbd5bad8103e73f372c39166a3dcb07",
+    "bytes": 817786,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/potted_plant_04/potted_plant_04_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/Shelf_01/Shelf_01.bin",
+    "sha256": "21ee76dda6320ba423e76d192cfd38885e334ae394c03978d092f96b508f175b",
+    "bytes": 12676,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Shelf_01/Shelf_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/Shelf_01/Shelf_01.gltf",
+    "sha256": "715bce6ff1886eccdd43d558f5cf9242a24396e0eb9e8ae391905186bb339e52",
+    "bytes": 2617,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Shelf_01/Shelf_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/Shelf_01/textures/Shelf_01_arm_1k.jpg",
+    "sha256": "d5d180b15c48ed6ab7b27a663de8f399f813ed0c32ff2706520d677a1e387cdc",
+    "bytes": 205542,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Shelf_01/Shelf_01_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/Shelf_01/textures/Shelf_01_diff_1k.jpg",
+    "sha256": "875bb8110dec4f409d9127cba95f7c0ead02bdfeef6dd47232df939e4de35a5c",
+    "bytes": 153220,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Shelf_01/Shelf_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/Shelf_01/textures/Shelf_01_nor_gl_1k.jpg",
+    "sha256": "c817d7966974be2da13e4b0a57918e8e142edc50eb41d438229c3bad70df0f91",
+    "bytes": 231393,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Shelf_01/Shelf_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/sofa_02/sofa_02.bin",
+    "sha256": "cb337e03211be0309afa1ded2b6cbb2d402c0f794aaf8828fba559d27a42d3f5",
+    "bytes": 74864,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/sofa_02/sofa_02.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/sofa_02/sofa_02.gltf",
+    "sha256": "5df114209f9b956ccd4831eaeef469a81339ab371d0056eb6d5d29eee08eb431",
+    "bytes": 4183,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/sofa_02/sofa_02_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/sofa_02/textures/sofa_02_arm_1k.jpg",
+    "sha256": "f2813f32cd9ec42a9080590d0953ac9e272d9baa0b22fdb5910bf325157393c6",
+    "bytes": 121752,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/sofa_02/textures/sofa_02_diff_1k.jpg",
+    "sha256": "4ff65c782578b52eee89cb96cc4e258ce1b6848e1a7655019af1f7207c749840",
+    "bytes": 86514,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/sofa_02/textures/sofa_02_nor_gl_1k.jpg",
+    "sha256": "c97a359703a8ce1cee62cbd9dc4013b611d821afb7769810983b464ebc5d0cfe",
+    "bytes": 139858,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/sofa_02/sofa_02_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/standing_picture_frame_01.bin",
+    "sha256": "bdaf666c5011671c55d5661171d2395cee7d80f1558e92760c663050cba39b49",
+    "bytes": 55424,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/standing_picture_frame_01/standing_picture_frame_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/standing_picture_frame_01.gltf",
+    "sha256": "cd8a0326db53a48c918940c9a7ad016236d825a6b487e5d312fcac33897074bc",
+    "bytes": 6936,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/standing_picture_frame_01/standing_picture_frame_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/textures/standing_picture_frame_01_arm_1k.jpg",
+    "sha256": "1092eae6ea8c312fbb3acdd3ab90e80a83658b9a593ff8c8412151dbddac2250",
+    "bytes": 107611,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/textures/standing_picture_frame_01_artwork_diff_1k.jpg",
+    "sha256": "d65a41f6391563f3c5e35b66fb6a96949d166072d174406223412ac4dfb0c11e",
+    "bytes": 116687,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/textures/standing_picture_frame_01_artwork_nor_gl_1k.jpg",
+    "sha256": "2b1cabd85ed19872b1df2d509a8906fea80003925ae71e773b1fb0f6010ffbf0",
+    "bytes": 17077,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/textures/standing_picture_frame_01_artwork_rough_1k.jpg",
+    "sha256": "62d875e9427f5d71f1bb4d9dc9569e34465bfd3067b8b13f5644b73e23a09fa3",
+    "bytes": 12684,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/textures/standing_picture_frame_01_diff_1k.jpg",
+    "sha256": "e9d1030940b00ed576cafd704f7fc44226a255ed8d2db5ef3b8fd02d5521a763",
+    "bytes": 94436,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/standing_picture_frame_01/textures/standing_picture_frame_01_nor_gl_1k.jpg",
+    "sha256": "75899a4f4bc80ec69383b148076c054fb1d61f0bf62a32bb913bc151f1d26f04",
+    "bytes": 36570,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/throw_pillows_01/textures/throw_pillows_01_diff_1k.jpg",
+    "sha256": "1d52fb47f06b88b5079f20a99309ae1e94547e778a5f89614d70f842c0696412",
+    "bytes": 299887,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/throw_pillows_01/textures/throw_pillows_01_nor_gl_1k.jpg",
+    "sha256": "074da9df1286aecf0d107bdd0839f0ec382fa99b16313626c7f6690d2765b4d7",
+    "bytes": 404720,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/throw_pillows_01/textures/throw_pillows_01_rough_1k.jpg",
+    "sha256": "05518d80893cd4b0a1390ccf1330e94ecae7f386b60e2b55761a1e9856e29f9b",
+    "bytes": 339241,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_rough_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/throw_pillows_01/throw_pillows_01.bin",
+    "sha256": "cac134c38612894a301d265a0b2ad4ddbe57d15d7473d57592c397d445366476",
+    "bytes": 146012,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/throw_pillows_01/throw_pillows_01.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/throw_pillows_01/throw_pillows_01.gltf",
+    "sha256": "dd3f985a4446c82035028392ae905b9d996b8be10316a4572a870561a57f76fa",
+    "bytes": 4548,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/throw_pillows_01/throw_pillows_01_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/wall_clock/textures/wall_clock_arm_1k.jpg",
+    "sha256": "c78aabec7bb4af4fd6818be1099523e59bf12d88c872530b2260cdea08d81968",
+    "bytes": 444044,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/wall_clock/textures/wall_clock_diff_1k.jpg",
+    "sha256": "012bfc3ceecd5e35679fe5764e33b6d1b8a631ad4fc9f5b267af25ad10468672",
+    "bytes": 366683,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_diff_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/wall_clock/textures/wall_clock_glass_arm_1k.jpg",
+    "sha256": "42804955958b3d0fdc1da8d4c4e8e909b04f659ae1b02911e148abe0741b8b84",
+    "bytes": 376244,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_glass_arm_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/wall_clock/textures/wall_clock_nor_gl_1k.jpg",
+    "sha256": "6138946e055828e92d5e0d8d50c75e3d2da0ea789dd6512b30f85f0e18435d00",
+    "bytes": 236489,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wall_clock/wall_clock_nor_gl_1k.jpg",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/wall_clock/wall_clock.bin",
+    "sha256": "61d9fe03e871508230160de546ef505f3f4405b1e82c167536945a483a8bb639",
+    "bytes": 132412,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wall_clock/wall_clock.bin",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "models/wall_clock/wall_clock.gltf",
+    "sha256": "4e67385443e808bc709c054c1de5be1e83d4bf07eb0893884c301fec0bae8bc6",
+    "bytes": 9008,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wall_clock/wall_clock_1k.gltf",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "rocketbox/animations/f_cell_phone_textmessage.max.fbx",
+    "sha256": "fec5b09446c1f097d87490005157979a49053cd2462547794b9bdeababdae97b",
+    "bytes": 3647440,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/f_cell_phone_textmessage.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/f_drink_idle.max.fbx",
+    "sha256": "3e486b8aa0e5d4aac1907536ff04f1c8b55a350095496ad10e513d797f1e1f67",
+    "bytes": 5017600,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/f_drink_idle.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/f_idle_neutral_01.max.fbx",
+    "sha256": "fd68b33ea9e290dc734ca8c3a71ef5842bb2dfe719853ff84f6336d06d39fdcb",
+    "bytes": 2959360,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/f_idle_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/f_sit_chair_idle_neutral_01.max.fbx",
+    "sha256": "45a11c11fa22364eb0ea0a0f20c05771aeefa92a7fbe89361eed90e218e58abb",
+    "bytes": 5562720,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/f_sit_chair_idle_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/f_sit_table_idle_neutral_01.max.fbx",
+    "sha256": "518e3790c39fbda5de67cbbec5f72d0b1f1912e988d3a56ed1944bef6062afaa",
+    "bytes": 4516208,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/f_sit_table_idle_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/f_walk_neutral_01.max.fbx",
+    "sha256": "20238709c689d46f5864aebaa58918cc1233cb9045b24aa4d58cf2752786a73b",
+    "bytes": 993792,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/f_walk_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/m_cell_phone_textmessage.max.fbx",
+    "sha256": "fe358efe720533691589b3f16d43bfb7719f51be7ae23abaa66459477fb4250b",
+    "bytes": 5693776,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_cell_phone_textmessage.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/m_drink_idle.max.fbx",
+    "sha256": "44a8183dd457dbbac3e56b8dc93dcec99eb26e9eb10c36d73987ab70beb1f2b2",
+    "bytes": 5229184,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_drink_idle.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/m_idle_neutral_01.max.fbx",
+    "sha256": "818cc185af21390575f7fbfdeb3012ba2ce5969fbcb220ea725a2617b339a6e2",
+    "bytes": 2418544,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/m_sit_chair_idle_neutral_01.max.fbx",
+    "sha256": "c5aeab85a7daa50770f70644b1651ff7811594500a702e8b454e7386566e1df2",
+    "bytes": 5868640,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/m_sit_table_idle_neutral_01.max.fbx",
+    "sha256": "b0d32e673184f5907332ff5094518834cd838bd68591a410ce06298126a1815c",
+    "bytes": 7189408,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_sit_table_idle_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/animations/m_walk_neutral_01.max.fbx",
+    "sha256": "e6805ae6b6b49fe10f06c1b17b14ddde90d09b9fea689ac34793df252f44dcd0",
+    "bytes": 994336,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Business_Female_01.fbx",
+    "sha256": "7a13fa1e633d7718fe53bc5a26d96552fd271db7dd48a4fe3ab93f520df23fc2",
+    "bytes": 616576,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Export/Business_Female_01.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Textures/f014_body_color.tga",
+    "sha256": "168c58454bf7c28171c6f4bf2e7be2106bd0285aea576ff4076a2168d8d97aec",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Textures/f014_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Textures/f014_body_normal.tga",
+    "sha256": "afef9ffc32cc32a98fa874861bf88047a5a465af657dc998af4007912841f1fc",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Textures/f014_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Textures/f014_body_specular.tga",
+    "sha256": "7208f6c22f5de2b28a1a479dcfe829de296b0020ed593ca40c225082d9870962",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Textures/f014_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Textures/f014_head_color.tga",
+    "sha256": "8a4f4762f69b67a4f40e80436b66e359d319606874895e0e02e51aba15a9ffd2",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Textures/f014_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Textures/f014_head_normal.tga",
+    "sha256": "31a9b1e4343698b58a2fc34b3b630e3672067b20b5c05849c3dea37b1710f3d1",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Textures/f014_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Textures/f014_head_specular.tga",
+    "sha256": "16b10139caf59c79b31d4a290504a5684d3c65270889e09ff3758b25b9ffcbc4",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Textures/f014_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_01/Textures/f014_opacity_color.tga",
+    "sha256": "2bbcf46ac04f0e913e06e36c90a7d53198c7db99d614c70dca80f0d1a95d8390",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_01/Textures/f014_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Business_Female_02.fbx",
+    "sha256": "0819b017327f4293d522fea3f2dba94d1d8b2d408ec9253fb89f530523e24671",
+    "bytes": 612848,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Export/Business_Female_02.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_body_color.tga",
+    "sha256": "60b84f3ba5315a76d324569e4ebee6d6bd7a461344158e5b0ef782d667db8285",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_body_normal.tga",
+    "sha256": "104603dc18c9569e44592c6f168fe7d28e666d1bd1439d72035fe006a6d917ba",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_body_specular.tga",
+    "sha256": "f770fce029c9d484b1e6bba7cfc82da2e10fa65a642e7df1d82333c61089eecb",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_glasses_normal.tga",
+    "sha256": "1b40b39bff1898c79e9ddbc0fea240018f0c0950c0ea90d759eb0fd68cb5c4c5",
+    "bytes": 393260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_glasses_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_glasses_opacity_color.tga",
+    "sha256": "f9ece0a65d4771eaf9b6db864bb5898519f84fc23345ad0fa05b9dadb47d3555",
+    "bytes": 524332,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_glasses_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_glasses_specular.tga",
+    "sha256": "1e79b1554e562236d4acf97e1dd5a2296fa7361b6af07c13d4982fb078dcfd8e",
+    "bytes": 393260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_glasses_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_head_color.tga",
+    "sha256": "0df4e3f107cb1b06576894617121e53642e5b2d480b88c2a321ba2c4632a1014",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_head_normal.tga",
+    "sha256": "7ff5ade4f86f7fd2f4425f7417515c50491bfefcaada01a11563c9c5e068c65d",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_head_specular.tga",
+    "sha256": "e4f586d6e379ca29a41427d8447ca1eb9574c6b12a003d0ae5a64565c603378b",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_02/Textures/f015_opacity_color.tga",
+    "sha256": "15cff3cd49521da8679ee0087c8aa2b8414c2b3a0cc9ec775c5225ef1dec6b81",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_02/Textures/f015_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Business_Female_03.fbx",
+    "sha256": "5ed65d8591d7117adde33fb6896af98840a7cc52f21db298ae71a1e8ac0cd090",
+    "bytes": 603024,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Export/Business_Female_03.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Textures/f016_body_color.tga",
+    "sha256": "25876a06194932b7e36d5b10cf123e6f317e8055dd335690851d23812cf916ea",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Textures/f016_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Textures/f016_body_normal.tga",
+    "sha256": "5ae33c019ad8319ce69e67c8ad40c4e5d8a5a70681558c976e1450069d239f03",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Textures/f016_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Textures/f016_body_specular.tga",
+    "sha256": "22df1864ba1fa3b0ba915681c358f88bb3a83ccea4f942a5443ca6778e5dcbd4",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Textures/f016_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Textures/f016_head_color.tga",
+    "sha256": "cd7b9b7fa318866143cb1c5b118455545e36b5ef3cd86155f4096bcacfe2f4e2",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Textures/f016_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Textures/f016_head_normal.tga",
+    "sha256": "4572172bff449872dd78854f243b1b441cab367732af9b313762cbf9a29dbdda",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Textures/f016_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Textures/f016_head_specular.tga",
+    "sha256": "8734f566067c1af6f68804627af36f6f2ba51eeeec07b50db28a9f6cc3e6f984",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Textures/f016_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_03/Textures/f016_opacity_color.tga",
+    "sha256": "b474fbbead89fbbecf6d05d152295c5fe9e1dab2cc0c76aa7ab49d5da70b24f8",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_03/Textures/f016_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Business_Female_04.fbx",
+    "sha256": "68515701a9fd49a3e1f3632314da5def1169fe35896d34fbb10c5dcd78f2ca18",
+    "bytes": 588672,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Export/Business_Female_04.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Textures/f020_body_color.tga",
+    "sha256": "5bf0a4789c1bd3f73c63062c68dacc70c09144b0be48c08095e35ddbbb6f060a",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Textures/f020_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Textures/f020_body_normal.tga",
+    "sha256": "a4b3cf6c1098f5b639b5a31b4c4be46896cc9fa1239b51d063ef221c4dad136c",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Textures/f020_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Textures/f020_body_specular.tga",
+    "sha256": "7662ec0ca9b89dc234c085b9f5152f7f26a87f42bfcfeadeead3e3e6aea4c18b",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Textures/f020_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Textures/f020_head_color.tga",
+    "sha256": "b2ea878de23e30d80ce5a1097b1a51b3736a4deee4c6b20dc8b3c996ac9a91a5",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Textures/f020_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Textures/f020_head_normal.tga",
+    "sha256": "2f703a3d84582605d61adc6d604a85bda6c91b0fd775614e9e98b4f823426960",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Textures/f020_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Textures/f020_head_specular.tga",
+    "sha256": "c013ff875e1a8c7040c3cba71cc4a754e8e3d051fe34c5b7e4f7dcf45523643a",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Textures/f020_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Female_04/Textures/f020_opacity_color.tga",
+    "sha256": "d6bb4ddde05c1dcddd829db99e0f0ef4416d05cdb94e1e6770779724aa3f696f",
+    "bytes": 2097196,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Female_04/Textures/f020_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Business_Male_01.fbx",
+    "sha256": "c39987e44c031674946c2a6929abceb99b21ef3322023bbf2e31bd1705e8a130",
+    "bytes": 520704,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Export/Business_Male_01.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Textures/m005_body_color.tga",
+    "sha256": "d60e18359910606900af6a5eff1aeb46b7e4dcbe981964af53be4a9342e17c14",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Textures/m005_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Textures/m005_body_normal.tga",
+    "sha256": "602bf01daadd93e65d0c87200f1363c885da984b3fa3a5c657ec03e72f434301",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Textures/m005_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Textures/m005_body_specular.tga",
+    "sha256": "cfebf9fe037585fe15f4e068366524cccbab43e565e71abe63df0dcb51586b42",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Textures/m005_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Textures/m005_head_color.tga",
+    "sha256": "a0f95b2f4b17b92c6c0bd21c2a76ae7e2b561f6623c33ef3e83c35dba75d210a",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Textures/m005_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Textures/m005_head_normal.tga",
+    "sha256": "230763a0bb95886e03f623172aeb16daa456c0a47c43c052eccd3cd91608a138",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Textures/m005_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Textures/m005_head_specular.tga",
+    "sha256": "3c24a87f1856bd4dfd36378645da7f9c4b1b1b6b7f8a38988db6a773f2dc8e5d",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Textures/m005_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_01/Textures/m005_opacity_color.tga",
+    "sha256": "7793ea45a31c2153cf1ef7319ce67c60fd6c84d59767ceb3e9f7f88160a720d9",
+    "bytes": 4194348,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_01/Textures/m005_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Business_Male_02.fbx",
+    "sha256": "8f00396b5038034bfa69d2f48b33d473ac2a99c915c9e265cb34f4e1ecea3374",
+    "bytes": 521088,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Export/Business_Male_02.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Textures/m008_body_color.tga",
+    "sha256": "63155667b314dd4a3352dd6652ff47ac007010468c020fb4ae9cc7ed5b6c8065",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Textures/m008_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Textures/m008_body_normal.tga",
+    "sha256": "c0c2156e63f06a5a32c53e85fc1f78b6671f3e5a23855ffd1f76f370f9714c50",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Textures/m008_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Textures/m008_body_specular.tga",
+    "sha256": "dea983f32df77af793fe218b4bc95c5a079af9c13ca03b187b82cba807dec55b",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Textures/m008_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Textures/m008_head_color.tga",
+    "sha256": "4a8a1591ef002a79518913fe47f33018341886bc956096a6f63f9fdace4b478b",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Textures/m008_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Textures/m008_head_normal.tga",
+    "sha256": "b68a53588ad659a21046ef9dd687671f41efa7745d1e4ebd1d6f86e3adcef46d",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Textures/m008_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Textures/m008_head_specular.tga",
+    "sha256": "ef346dd86f49f2ca9d8fa088f9107f82067c8ff75121dde1cf034c62cd443782",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Textures/m008_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_02/Textures/m008_opacity_color.tga",
+    "sha256": "a17361aecc6a53a6b0cede4bebddb36f3a8cb67ed6f469814d5a511e2eef4dd2",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_02/Textures/m008_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Business_Male_03.fbx",
+    "sha256": "585c82ebdea20203a18d64c2ec0cfafd3cfe064c3c58b70af25ebd9b8c4ac38f",
+    "bytes": 534112,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Export/Business_Male_03.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Textures/m020_body_color.tga",
+    "sha256": "fc5b3f2b9f54c720365b6f7feffe48e6a3bf8b923087a1b9983ce9304f4030f6",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Textures/m020_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Textures/m020_body_normal.tga",
+    "sha256": "62db1e8829feeb12721a86d28e97049505181044606022d6f3381e2707127a41",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Textures/m020_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Textures/m020_body_specular.tga",
+    "sha256": "8d40270b4107797cbd86fbf258d5f0dfb859371c373d6b07a269c35a160be646",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Textures/m020_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Textures/m020_head_color.tga",
+    "sha256": "a2991d6c6a313ed9e8483ba94e0d5fc16c981a09873a792adebde5b8736bc3c5",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Textures/m020_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Textures/m020_head_normal.tga",
+    "sha256": "d8285d5ea2ad747a3d8659f4c33a7283926f853d0b427f5e5f12d076318f6270",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Textures/m020_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Textures/m020_head_specular.tga",
+    "sha256": "38a8fbd35386804fd550fa01f37a604ba2758aaa71d0515ec9a2f3679235b2e6",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Textures/m020_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_03/Textures/m020_opacity_color.tga",
+    "sha256": "bdf589201336169ca659fac8652fc2b4105fc1634363a5cc461c8a8fa32679a2",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_03/Textures/m020_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_04/Business_Male_04.fbx",
+    "sha256": "eb550af41c5a3db4218a22fed0f0c2033387152fd526c86a2d7a5663703125df",
+    "bytes": 505728,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Export/Business_Male_04.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_04/Textures/m015_body_color.tga",
+    "sha256": "cb5e2a26dbd67f2ebe4cae00c204d5740f17c3eeec3dd1376568df9f26f49ba6",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_04/Textures/m015_body_normal.tga",
+    "sha256": "00772b8335ca947db9ef0aaeb839ff3289cfc6b3b4667d7205f964df59069fc3",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_04/Textures/m015_body_specular.tga",
+    "sha256": "83b2adb6a57f4b90e48615e6778bf5fb0e620d2954b8c3c088c264acb7fdbc0a",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_04/Textures/m015_head_color.tga",
+    "sha256": "45c56d522276b146a824d76aaa7167d96f8b6a2849e0682246f4b161464e6e9c",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_04/Textures/m015_head_normal.tga",
+    "sha256": "2d66095b9e84b49f57b4171b7e0450510d6a299dffeedcb6dc4a466e43196e2b",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_04/Textures/m015_head_specular.tga",
+    "sha256": "f35bd168df11dce1efc8df4aa81829707c175dcf19437ad9f42a5028db071368",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_05/Business_Male_05.fbx",
+    "sha256": "9df6ccb0a2cd72118a6377b966263c570710808655ced1ff075b0bc71a8f2b5d",
+    "bytes": 501296,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_05/Export/Business_Male_05.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_05/Textures/m016_body_color.tga",
+    "sha256": "2c4b2bae2ce46ba75516ee23d4e58e63c75183fde3b9336f079f071d33276a89",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_05/Textures/m016_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_05/Textures/m016_body_normal.tga",
+    "sha256": "4054353329588fc7e88aaaf708132bc135e0a041ec76d13f2551d05b21145b1a",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_05/Textures/m016_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_05/Textures/m016_body_specular.tga",
+    "sha256": "783ed9007e3b119c5b0853e5c7f0d6fe0c29b68c6e37c406277803b7926488d7",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_05/Textures/m016_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_05/Textures/m016_head_color.tga",
+    "sha256": "fc70452d6916baa122078ffe759a1278b8ae44993b3aa570c250b5d40f0ea666",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_05/Textures/m016_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_05/Textures/m016_head_normal.tga",
+    "sha256": "3a02e39319b23c3bc239a9807991e37370778a5c7f432b1ea7973f49a31584e5",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_05/Textures/m016_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_05/Textures/m016_head_specular.tga",
+    "sha256": "3351449bda306a1c705b5012dd6856485ed1d412302c39d4f94a8baee5b3b3fc",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_05/Textures/m016_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_06/Business_Male_06.fbx",
+    "sha256": "f0892405f3193c09c85a8391efd5219d8a6bc45ff293e6356175efd457e67b0b",
+    "bytes": 507712,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_06/Export/Business_Male_06.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_06/Textures/m025_body_color.tga",
+    "sha256": "36abf3edc359181188961d24fa59e7140f32e2f328d1ba7b3d644aa8477b3a22",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_06/Textures/m025_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_06/Textures/m025_body_normal.tga",
+    "sha256": "cc7f8ba1360808bc82d122746f2a76fd38d590bbb92a265040363a4f895124a7",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_06/Textures/m025_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_06/Textures/m025_body_specular.tga",
+    "sha256": "148eeb11be849c11353db8d20ee1ad89868ca193cd403b41e07cd3050e683d8f",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_06/Textures/m025_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_06/Textures/m025_head_color.tga",
+    "sha256": "5f0ab4b879f0bd8834390a2ad6f3c99b6a7821c6293ec1bcb17fa1ba87f0cf39",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_06/Textures/m025_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_06/Textures/m025_head_normal.tga",
+    "sha256": "9f699e14d05b13a1823df73e9ed1da11054075df524cbebdce548f02e3d038ff",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_06/Textures/m025_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_06/Textures/m025_head_specular.tga",
+    "sha256": "f45068b872e5ba3cebf4b0f03101aa02b78a32b98e72589643604d4bc4f1e989",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_06/Textures/m025_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_07/Business_Male_07.fbx",
+    "sha256": "efe9d0cda6fa6f9c8365e026d9cda1dbbd8903b624b56fee77027efcd3c9ad5b",
+    "bytes": 487360,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_07/Export/Business_Male_07.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_07/Textures/m018_body_color.tga",
+    "sha256": "e95d6b706c641e72f45ab02191e8edc1af6b25839ae6362762b39d0958e4cea0",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_07/Textures/m018_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_07/Textures/m018_body_normal.tga",
+    "sha256": "911523a8f0884276b0799d88f2b835f86dd96ed119ae7eb96e5b1dcbd706e644",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_07/Textures/m018_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_07/Textures/m018_body_specular.tga",
+    "sha256": "aa3cf9165b917994fe0805f4c6e9e8abf997d843df99565eb8998872feec65fd",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_07/Textures/m018_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_07/Textures/m018_head_color.tga",
+    "sha256": "2e25f8fd67c914a5c01ace3768b78584a778344793ac63982b33ac6e86f1eff2",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_07/Textures/m018_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_07/Textures/m018_head_normal.tga",
+    "sha256": "23fad7841cbb211a2da20477c3016722af1dfca24407e2bd5a34db5b4496d87e",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_07/Textures/m018_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Business_Male_07/Textures/m018_head_specular.tga",
+    "sha256": "9fc44615ea034c466cf3286168cf59f6960a9ecdd59a3b11cdb0ab0f2342e97b",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_07/Textures/m018_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Female_Adult_01.fbx",
+    "sha256": "8cbaf86576004b96469bc80df123b97fef788f4a7bb3f3eaa616fcfaf55698a3",
+    "bytes": 609152,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Export/Female_Adult_01.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_body_color.tga",
+    "sha256": "c038b01c5d05831c3f4e8c6daa18394e8a4851372acd3fcbdf30e7ee53c56cae",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_body_normal.tga",
+    "sha256": "86b9b5a5aa73bd97244b35f97f3799c31b3db70426d7d607cbdc2dd271ace346",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_body_specular.tga",
+    "sha256": "9b813e68b243074f74c4bbfb26d41cce2a70361efa09fcabe1962b4267bedb90",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_head_color.tga",
+    "sha256": "0d3153c59c54908d5f5194ffe3a7d882351f0dd74f9ef44ab3a2f164a3bf9d8e",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_head_normal_wrinkle.tga",
+    "sha256": "a61ff1f6e6b9b4723561152ebfa8509a8153138ee86f79643efc1feaf2bf0235",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_normal_wrinkle.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_head_normal.tga",
+    "sha256": "522f3372283ea4161ed56d85471be15e02628df73a966447e4456bc169d310b2",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_head_specular.tga",
+    "sha256": "302c56927d1d032084fb4faca784591dd8ab42e8bafb1029db157f73608eb251",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/f001_opacity_color.tga",
+    "sha256": "12c9c366814e665687fe64056421213686b50a972a5ad47295f247d6a8ff7369",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/f001_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/head.mat",
+    "sha256": "8d9a392fb390c7d83c26a45c6d87b1882f8bcadb65e08787afd948eb70763915",
+    "bytes": 2824,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/head.mat",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_01/Textures/WrinklesNormal.shader",
+    "sha256": "4c99b700ab4823e51c595129f72e6b0dace8638a1a891f882a49075f4e9df3bb",
+    "bytes": 699,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_01/Textures/WrinklesNormal.shader",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Female_Adult_03.fbx",
+    "sha256": "d8930ca41e72166310622c9ffacd752d93459518ca5e59c84a32b07a10acaebd",
+    "bytes": 791312,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Export/Female_Adult_03.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Textures/f003_body_color.tga",
+    "sha256": "fc22fd6bd6686d5638bab7d24cdb435d180e6065325796b41b1966f047843e2c",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Textures/f003_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Textures/f003_body_normal.tga",
+    "sha256": "32dcbdb41b263b0286313bb1ff3bce05dd45e177080aefe4da9f42aa64af4993",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Textures/f003_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Textures/f003_body_specular.tga",
+    "sha256": "e00d7111fe7cad599a511c85335c4070a3a0e381b70b4cec3a2d72af3c772cf6",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Textures/f003_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Textures/f003_head_color.tga",
+    "sha256": "4c45609d3385a5358378424f72615637e061ff56c66343a71045adc04b7a27df",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Textures/f003_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Textures/f003_head_normal.tga",
+    "sha256": "8b42537bb2d57cb5255b71072a424a0385e5c799af0e0fcfb5d8adefd7290aeb",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Textures/f003_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Textures/f003_head_specular.tga",
+    "sha256": "cbf4fc752c09c94f326ac3611441c9b686d9028411b83e35577d348982bc44d2",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Textures/f003_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_03/Textures/f003_opacity_color.tga",
+    "sha256": "31c5ae34c355c71aef8ec8c67ece37009f385a1081db378df5e7987158aec523",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_03/Textures/f003_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Female_Adult_05.fbx",
+    "sha256": "fffbb46af5f0f0323abad47f04f6067ec6f8757a345d5e53804601bbb77feca4",
+    "bytes": 594160,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Export/Female_Adult_05.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Textures/f005_body_color.tga",
+    "sha256": "e15c1c5c0a7fca62be865c426c69ecad703da904d2456d040bbba73cedae8e81",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Textures/f005_body_normal.tga",
+    "sha256": "ec9178c102448266f0c910a5ba9b0e87ee4d57c8d3428a6db5cdb4e28e5d15c2",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Textures/f005_body_specular.tga",
+    "sha256": "c3787081a845994f8852e83a8b4e6ec71a9b96c811f08466c52293f806999aba",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Textures/f005_head_color.tga",
+    "sha256": "4e3be559aab4a52d5b55c65447daa8922e633cac049361386a185753d072f1e6",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Textures/f005_head_normal.tga",
+    "sha256": "9a700fa27b8d840c22b42534a34e69e47d919524885e589dba2394e055ae2c25",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Textures/f005_head_specular.tga",
+    "sha256": "3bb55a2332d762e319620e30b4c53c98c5b6e1dd284c69335009ba8c2707d8b6",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Female_Adult_05/Textures/f005_opacity_color.tga",
+    "sha256": "8573246d70931d4a2b0fc330024c2b3df4f450de368b4eedd21bb3276855d456",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_05/Textures/f005_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Male_Adult_01.fbx",
+    "sha256": "8d1edb51b4dc3427ae2456f4407fc105532c145dd019e53cd42bab31cc948a29",
+    "bytes": 521472,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Export/Male_Adult_01.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Textures/m002_body_color.tga",
+    "sha256": "6a048a6b2140a1f5293798ca286be64fd0de6d79572e1273ff5765bd578f463f",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Textures/m002_body_normal.tga",
+    "sha256": "c9892e80c56890f6f5365627835286c2d4d2cc34cc473f6788fe3d560a52fb69",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Textures/m002_body_specular.tga",
+    "sha256": "c071a46bf86f2cc0062ccddae770a9bc21ebae325634439ac3cc1ed4d92fd684",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Textures/m002_head_color.tga",
+    "sha256": "f5b64e4894930d438f7c419c3c9d0bba1f95fa4de9af078b762ea55bfca1ab85",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Textures/m002_head_normal.tga",
+    "sha256": "5ef5ae404c9276f17641e392d0d4bdbe5fb23e94f28238b23a381e6a357c42ea",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Textures/m002_head_specular.tga",
+    "sha256": "c051336b12d443cbd0e04dc3f1ce4109d420f426198aa02a1a1451b87e9a7831",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_01/Textures/m002_opacity_color.tga",
+    "sha256": "53818d3f45519451edd2bc60d6e59cd4057ecd381827463c5503da0439d0a5cf",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_01/Textures/m002_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Male_Adult_03.fbx",
+    "sha256": "7064a9f50c95975c6d64ab0c5f5504364bad4ac987750728d0b5f1788fd59dcf",
+    "bytes": 513728,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Export/Male_Adult_03.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Textures/m004_body_color.tga",
+    "sha256": "13686c52f5a8552a7263545f22d79aeef7269112f8b48fc1e7864a13de0b045b",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Textures/m004_body_normal.tga",
+    "sha256": "27cba209d0091dc9865a08f0e5e8cf9521c673c68fddbdf9feca9a3dd2f14b05",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Textures/m004_body_specular.tga",
+    "sha256": "8aaa39ab5c7dd4b55d456c3268996f62cbb929d1916ffdf6ae3ca0c43c9f3e05",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Textures/m004_head_color.tga",
+    "sha256": "96130ef4c94702d8ee6004ce7d1c48f4b5fb6383ad70410f7316ff4031b031e4",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Textures/m004_head_normal.tga",
+    "sha256": "bd2b02627b56103f33e8c74b5ac1ac6f32fd396884869dcb6d3d2bcca5173a6a",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Textures/m004_head_specular.tga",
+    "sha256": "5ef06d4323549e77c0d2e267d44e6ef9e2b83292d387d87eeb1c21500466c391",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_03/Textures/m004_opacity_color.tga",
+    "sha256": "7b7255ae4042577edbf3dff253b2a32231db6fe281cd8781306d9e26fcf9d03a",
+    "bytes": 8388652,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_03/Textures/m004_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Male_Adult_05.fbx",
+    "sha256": "cd0e17505d7b4148cf3b19ccdec9a90f063671f841b60d193d3527a0980052d0",
+    "bytes": 536496,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Export/Male_Adult_05.fbx",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Textures/m009_body_color.tga",
+    "sha256": "cf5704a0c083d57dab9b7cfdb797d8440fffd0128c7b560b8daad15c5dbcaad7",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Textures/m009_body_normal.tga",
+    "sha256": "17fe756165fb9d39ee0c1bbae956bcc01360fd2a333c258b95bbe4002975458d",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Textures/m009_body_specular.tga",
+    "sha256": "9c2240291c1c3bddac51036a894fb47b8c5d4fd3ff8fc9f448183ace34669b61",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Textures/m009_head_color.tga",
+    "sha256": "2ff27ddb9b4b63ec75ab121813890c34be569c26de99687cbf29e84cb814a22e",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Textures/m009_head_normal.tga",
+    "sha256": "c7077420b31c5146ce30d2ead43d530d7ceeb432ead7f56db185f64496e26b6c",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_normal.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Textures/m009_head_specular.tga",
+    "sha256": "0ca98624af25a348b71715ca187be77c399def7cb47464979b4cad614b7d7871",
+    "bytes": 12582956,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_specular.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "rocketbox/avatars/Male_Adult_05/Textures/m009_opacity_color.tga",
+    "sha256": "959801169cfd2274b72d8c7a052d4b83029c5f9a8afddf8d69837361fd411cf2",
+    "bytes": 16777260,
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_opacity_color.tga",
+    "license": "MIT"
+  },
+  {
+    "path": "textures/Carpet016/Carpet016_1K-JPG.zip",
+    "sha256": "b9e67b5d42cb47cead082dedae3767ae228175c857b6b3af6fe7bd4e69237b81",
+    "bytes": 9371762,
+    "url": "https://ambientcg.com/get?file=Carpet016_1K-JPG.zip",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "textures/Concrete048/Concrete048_1K-JPG.zip",
+    "sha256": "af13b985a7a72c89f2a8e0c8ef5651a8f13126bf792b5ca5f6a0861712156df6",
+    "bytes": 7536748,
+    "url": "https://ambientcg.com/get?file=Concrete048_1K-JPG.zip",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "textures/PaintedPlaster017/PaintedPlaster017_1K-JPG.zip",
+    "sha256": "bae0380d82b6ccac8943b4980417cb3c9de5c896218339c108056f1dfb8e886c",
+    "bytes": 4721132,
+    "url": "https://ambientcg.com/get?file=PaintedPlaster017_1K-JPG.zip",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "textures/Tiles143/Tiles143_1K-JPG.zip",
+    "sha256": "afbda7adaf4c0048a9224a09ab326fe0f8313e9add1343ad8c09c157a98d881f",
+    "bytes": 5102319,
+    "url": "https://ambientcg.com/get?file=Tiles143_1K-JPG.zip",
+    "license": "CC0-1.0"
+  },
+  {
+    "path": "textures/WoodFloor070/WoodFloor070_1K-JPG.zip",
+    "sha256": "a8b11f1d6632faa674a5dcd903d7a932fd328e1239ef598f2b38014424547137",
+    "bytes": 4349181,
+    "url": "https://ambientcg.com/get?file=WoodFloor070_1K-JPG.zip",
+    "license": "CC0-1.0"
+  }
+]

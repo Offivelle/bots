@@ -1,0 +1,7 @@
+{
+  "name": "offivelle-mcp-firecrawl",
+  "private": true,
+  "dependencies": {
+    "firecrawl-mcp": "3.27.1"
+  }
+}

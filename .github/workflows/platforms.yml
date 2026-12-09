@@ -1,0 +1,321 @@
+name: Platforms — Ubuntu and Windows
+
+# The app's tests on Ubuntu and on Windows, on demand: it runs only for a push to a branch named
+# ci/… (so it never spends Actions minutes by itself; a Windows minute counts double on a private
+# repository). What each system found is written to the branch `ci-results`, in a folder named
+# after the commit, so the results can be read with `git fetch origin ci-results` and no website.
+#
+# Three kinds of job, so that nothing that runs outside code can write to the repository:
+# Branch names choose what runs: ci/win… only Windows, ci/linux… only Ubuntu, a name with
+# "-e2e" in it only the click-through tests (to save minutes), and one with "-installer" everything
+# but the click-through tests. An installer to try by hand comes from the Release workflow
+# started by hand (a test folder on your site, for a week): this run keeps only its small logs
+# on GitHub, for three days, and no installers.
+#
+#   started  writes "started" at once (if even that never arrives, Actions is not running at all)
+#   test     read-only: installs, tests and packages, and hands its logs over as an artifact
+#   results  the only one that may write: it runs no outside code, only git and GitHub's own
+#            download action, and adds the logs to the ci-results branch
+on:
+  push:
+    branches: ['ci/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: platforms-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  started:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Say that the run has started
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          git config --global user.name "ci"
+          git config --global user.email "ci@users.noreply.github.com"
+          url="https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if ! git clone --quiet --depth 1 --branch ci-results "$url" out 2>/dev/null; then
+            mkdir out && cd out && git init --quiet && git checkout --quiet -b ci-results && git remote add origin "$url" && cd ..
+          fi
+          cd out
+          mkdir -p "results/${GITHUB_SHA:0:10}"
+          date -u +"started %Y-%m-%dT%H:%M:%SZ" > "results/${GITHUB_SHA:0:10}/started.txt"
+          git add -A && git commit --quiet -m "Started ${GITHUB_SHA:0:10}"
+          git push --quiet origin ci-results
+
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        # A branch named ci/win… runs Windows only, ci/linux… Ubuntu only, any other ci/… both.
+        os: ${{ fromJSON(startsWith(github.ref_name, 'ci/win') && '["windows-2025"]' || startsWith(github.ref_name, 'ci/linux') && '["ubuntu-24.04"]' || '["ubuntu-24.04","windows-2025"]') }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      OUT: ${{ github.workspace }}/ci-out
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      # Pinned to the exact commit of v4.4.0.
+      - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.11.1
+          cache: pnpm
+      - name: A folder for the results
+        shell: bash
+        env:
+          OS: ${{ matrix.os }}
+        run: |
+          mkdir -p "$OUT"
+          { echo "commit: $GITHUB_SHA"; echo "os: $OS"; node --version; } > "$OUT/about.txt"
+      # Windows' virus scanner reads every file a program opens; with tens of thousands of small
+      # files that makes each test world many times slower. Not for this throwaway machine.
+      - name: No live virus scanning of the test folders (Windows)
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          Add-MpPreference -ExclusionPath "$env:GITHUB_WORKSPACE", "$env:RUNNER_TEMP", "$env:TEMP", "$env:LOCALAPPDATA\pnpm"
+          Add-MpPreference -ExclusionProcess "node.exe", "chrome.exe"
+          Set-MpPreference -DisableRealtimeMonitoring $true
+          Get-MpComputerStatus | Select-Object RealTimeProtectionEnabled | Out-File "$env:OUT\virus-scanner.txt"
+      - name: Install
+        id: install
+        continue-on-error: true
+        shell: bash
+        run: pnpm install --frozen-lockfile > "$OUT/install.log" 2>&1
+      - name: The box for local programs (bubblewrap)
+        if: runner.os == 'Linux'
+        continue-on-error: true
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q bubblewrap xvfb
+          # How Ubuntu ships it (what a person gets), written down; then switched on for the tests.
+          F="$OUT/bubblewrap-as-shipped.txt"
+          if bwrap --ro-bind / / true 2>"$F"; then echo "works as shipped" >> "$F"; else echo "blocked as shipped" >> "$F"; fi
+          { echo "--- system"; lsb_release -ds; apparmor_parser --version | head -1; sysctl kernel.apparmor_restrict_unprivileged_userns; echo "--- profiles that name bwrap"; ls /etc/apparmor.d | grep -i -E "bwrap|userns" || echo none; } >> "$F" 2>&1 || true
+          # Would a small AppArmor profile for bubblewrap alone be enough (instead of the system-wide switch)?
+          printf '%s\n' 'abi <abi/4.0>,' 'include <tunables/global>' 'profile offivelle-bwrap /usr/bin/bwrap flags=(unconfined) {' '  userns,' '}' | sudo tee /etc/apparmor.d/offivelle-bwrap > /dev/null
+          { echo "--- with a profile for bubblewrap only"; sudo apparmor_parser --replace /etc/apparmor.d/offivelle-bwrap && { bwrap --ro-bind / / true && echo "works with the profile" || echo "still blocked with the profile"; }; } >> "$F" 2>&1 || true
+          sudo apparmor_parser --remove /etc/apparmor.d/offivelle-bwrap >> "$F" 2>&1 || true
+          sudo rm -f /etc/apparmor.d/offivelle-bwrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          bwrap --ro-bind / / true && echo "bubblewrap works"
+      - name: Types
+        id: types
+        if: ${{ !contains(github.ref_name, '-e2e') }}
+        continue-on-error: true
+        shell: bash
+        run: pnpm typecheck > "$OUT/typecheck.log" 2>&1
+      - name: Unit tests
+        id: unit
+        if: ${{ !contains(github.ref_name, '-e2e') }}
+        continue-on-error: true
+        shell: bash
+        env:
+          TMPDIR: ${{ runner.temp }}
+        run: pnpm test > "$OUT/unit.log" 2>&1
+      - name: Build the web app
+        id: web
+        continue-on-error: true
+        shell: bash
+        run: pnpm --filter @offivelle/web build > "$OUT/web-build.log" 2>&1
+      # What the push checks also build (their own results cannot be read from outside GitHub).
+      - name: The browser demo, the website and the public copy
+        id: builds
+        if: runner.os == 'Linux'
+        continue-on-error: true
+        shell: bash
+        run: |
+          { pnpm demo:build && pnpm site:build && pnpm public:export --check && pnpm i18n --check; } > "$OUT/builds.log" 2>&1
+      - name: Click-through tests
+        id: e2e
+        if: ${{ !contains(github.ref_name, '-installer') }}
+        continue-on-error: true
+        timeout-minutes: 30
+        shell: bash
+        env:
+          TMPDIR: ${{ runner.temp }}
+        run: |
+          if [ "$RUNNER_OS" = "Linux" ]; then
+            xvfb-run -a pnpm exec playwright test --max-failures=8 --retries=0 > "$OUT/e2e.log" 2>&1
+          else
+            # One world at a time, and a part of the tests: this machine is slow and counts double.
+            pnpm exec playwright test e2e/boot.spec.ts e2e/chat-view.spec.ts e2e/work.spec.ts e2e/onboarding.spec.ts e2e/programs.spec.ts --workers=1 --max-failures=6 --retries=0 --global-timeout=1560000 > "$OUT/e2e.log" 2>&1
+          fi
+      - name: Package the desktop app (not signed)
+        id: pack
+        if: ${{ !contains(github.ref_name, '-e2e') }}
+        continue-on-error: true
+        shell: bash
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          cd apps/desktop
+          pnpm exec tsx scripts/bundle.ts > "$OUT/bundle.log" 2>&1
+          # The real things people download: the .deb and the AppImage, or the Windows installer.
+          if [ "$RUNNER_OS" = "Linux" ]; then
+            pnpm exec electron-builder --linux deb AppImage --x64 --publish never > "$OUT/package.log" 2>&1
+          else
+            pnpm exec electron-builder --win nsis --x64 --publish never > "$OUT/package.log" 2>&1
+          fi
+          ls -la release > "$OUT/package-files.txt" 2>&1 || true
+      # Installed the way a person installs it, then started once: it must open its window,
+      # connect to its own service and save a picture of the window.
+      - name: Install the app and start it
+        id: smoke
+        if: ${{ !contains(github.ref_name, '-e2e') }}
+        continue-on-error: true
+        timeout-minutes: 12
+        shell: bash
+        run: |
+          export OFFIVELLE_HOME="$RUNNER_TEMP/smoke-home" OFFIVELLE_VAULT="$RUNNER_TEMP/smoke-vault"
+          export OFFIVELLE_DAEMON_PORT=7550 OFFIVELLE_SMOKE="$OUT/smoke.png" OFFIVELLE_SMOKE_WAIT=30000
+          cd apps/desktop/release
+          if [ "$RUNNER_OS" = "Linux" ]; then
+            # Back to how Ubuntu ships: the tests above switched its sandbox rule off.
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=1 || true
+            sudo apt-get install -y ./*.deb > "$OUT/install-deb.log" 2>&1 || true
+            { dpkg -s offivelle-bots | head -8; ls -la "/opt/Offivelle Bots" | head -20; ls /etc/apparmor.d | grep -i offivelle; } >> "$OUT/install-deb.log" 2>&1 || true
+            # Does the safety box start for a program that runs as part of the installed app?
+            { echo "--- bubblewrap under the installed app's own AppArmor profile"; aa-exec -p offivelle-bots -- bwrap --ro-bind / / true && echo "works under the app's profile" || echo "blocked under the app's profile"; } >> "$OUT/bubblewrap-as-shipped.txt" 2>&1 || true
+            timeout 300 xvfb-run -a "/opt/Offivelle Bots/offivelle-bots" > "$OUT/smoke.log" 2>&1 || true
+            cp "$HOME/.config/Offivelle Bots/logs/daemon.log" "$OUT/smoke-app.log" 2>/dev/null || true
+            # The AppImage, as it is (a second, separate world).
+            export OFFIVELLE_HOME="$RUNNER_TEMP/smoke-home-2" OFFIVELLE_VAULT="$RUNNER_TEMP/smoke-vault-2"
+            export OFFIVELLE_DAEMON_PORT=7560 OFFIVELLE_SMOKE="$OUT/smoke-appimage.png"
+            chmod +x ./*.AppImage
+            # As shipped first (Ubuntu 24.04 no longer installs the FUSE library an AppImage needs)…
+            ./*.AppImage --version > "$OUT/appimage-as-shipped.txt" 2>&1 && echo "starts as shipped" >> "$OUT/appimage-as-shipped.txt" || echo "does not start as shipped" >> "$OUT/appimage-as-shipped.txt"
+            # …then unpacked on the fly, to check the app inside it.
+            APPIMAGE_EXTRACT_AND_RUN=1 timeout 300 xvfb-run -a ./*.AppImage > "$OUT/smoke-appimage.log" 2>&1 || true
+          else
+            # The installer, without questions, as a double-click does it for this person only.
+            ./*-setup.exe //S || true
+            for i in $(seq 1 60); do
+              exe=$(find "$LOCALAPPDATA/Programs" -maxdepth 2 -name "Offivelle Bots.exe" 2>/dev/null | head -1)
+              [ -n "$exe" ] && break
+              sleep 2
+            done
+            echo "installed: ${exe:-nowhere}" > "$OUT/install-win.log"
+            ls -la "$LOCALAPPDATA/Programs" >> "$OUT/install-win.log" 2>&1 || true
+            if [ -n "$exe" ]; then timeout 300 "$exe" > "$OUT/smoke.log" 2>&1 || true; fi
+            # (If the program handed over to another copy of itself, give that one time to finish.)
+            for i in $(seq 1 45); do [ -s "$OUT/smoke.png.json" ] && break; sleep 2; done
+            cp "$APPDATA/Offivelle Bots/logs/daemon.log" "$OUT/smoke-app.log" 2>/dev/null || true
+          fi
+          cat "$OUT"/smoke*.json 2>/dev/null || true
+          test -s "$OUT/smoke.png" && grep -q '"connection":"live"' "$OUT/smoke.png.json"
+      # The app's own installers for the two brains, for real (nothing is signed in, no AI is used).
+      - name: Install Claude Code and Codex the way the app does
+        id: brains
+        if: ${{ !contains(github.ref_name, '-e2e') }}
+        continue-on-error: true
+        timeout-minutes: 12
+        shell: bash
+        run: pnpm exec tsx e2e/tools/real-install.ts > "$OUT/real-install.log" 2>&1
+      - name: What happened
+        if: always()
+        shell: bash
+        env:
+          INSTALL: ${{ steps.install.outcome }}
+          TYPES: ${{ steps.types.outcome }}
+          UNIT: ${{ steps.unit.outcome }}
+          WEB: ${{ steps.web.outcome }}
+          E2E: ${{ steps.e2e.outcome }}
+          PACK: ${{ steps.pack.outcome }}
+          SMOKE: ${{ steps.smoke.outcome }}
+          BRAINS: ${{ steps.brains.outcome }}
+          BUILDS: ${{ steps.builds.outcome }}
+        run: |
+          mkdir -p "$OUT"
+          {
+            echo "install: $INSTALL"
+            echo "types: $TYPES"
+            echo "unit: $UNIT"
+            echo "web: $WEB"
+            echo "e2e: $E2E"
+            echo "pack: $PACK"
+            echo "smoke: $SMOKE"
+            echo "brains: $BRAINS"
+            echo "builds: $BUILDS"
+          } > "$OUT/summary.txt"
+          cat "$OUT/summary.txt"
+          # Keep the logs small enough to read: the end of each is what matters.
+          for f in "$OUT"/*.log; do
+            [ -f "$f" ] || continue
+            tail -c 400000 "$f" > "$f.tail" && mv "$f.tail" "$f"
+          done
+          # The test logs also go into this run's own log: when the upload below is refused
+          # (storage full), they can still be read from the run.
+          for f in "$OUT/unit.log" "$OUT/e2e.log"; do
+            [ -f "$f" ] || continue
+            echo "::group::$(basename "$f") (the end)"
+            tail -n 400 "$f"
+            echo "::endgroup::"
+          done
+          # What each failed test's page showed at the end, in words (the pictures are in the upload).
+          for f in e2e/.results/*/error-context.md; do
+            [ -f "$f" ] || continue
+            echo "::group::$f"
+            head -c 12000 "$f"
+            echo "::endgroup::"
+          done
+      # A refused upload (storage full) must not turn a run with passing tests red: the step above
+      # has already printed the logs into the run. The ci-results branch then gets no files for it.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: results-${{ matrix.os }}
+          path: ci-out
+          retention-days: 3
+          if-no-files-found: warn
+
+  results:
+    needs: test
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # the one job that may write: it runs no outside code
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Add the logs to the ci-results branch
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          git config --global user.name "ci"
+          git config --global user.email "ci@users.noreply.github.com"
+          url="https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          for attempt in 1 2 3 4 5; do
+            rm -rf out
+            if ! git clone --quiet --depth 1 --branch ci-results "$url" out 2>/dev/null; then
+              mkdir out && (cd out && git init --quiet && git checkout --quiet -b ci-results && git remote add origin "$url")
+            fi
+            dir="out/results/${GITHUB_SHA:0:10}"
+            mkdir -p "$dir"
+            for a in artifacts/results-*; do
+              [ -d "$a" ] || continue
+              os="${a#artifacts/results-}"
+              rm -rf "$dir/$os" && mkdir -p "$dir/$os" && cp -r "$a"/. "$dir/$os/"
+            done
+            date -u +"finished %Y-%m-%dT%H:%M:%SZ" > "$dir/finished.txt"
+            (cd out && git add -A && git commit --quiet -m "Results for ${GITHUB_SHA:0:10}" && git push --quiet origin ci-results) && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "could not write the results" && exit 1

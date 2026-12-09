@@ -1,0 +1,82 @@
+{
+  "about": "Local model families the device check may recommend. Sizes, memory use and capabilities are measured automatically by scripts/models/build-catalog.ts; quality (0-5) is a reviewed judgment per size. Families found on Ollama that aren't listed here are added with an estimated quality and never become the top pick until reviewed.",
+  "families": {
+    "gpt-oss": {
+      "name": "gpt-oss",
+      "maker": "OpenAI",
+      "license": "Apache-2.0",
+      "quality": { "20b": 4, "120b": 5 }
+    },
+    "muse-glimmer": {
+      "name": "Muse Glimmer",
+      "maker": "Meta",
+      "license": "Apache-2.0",
+      "quality": { "30b": 4.5 },
+      "note": "Tuned for tool use and long agent tasks."
+    },
+    "qwen3.8": { "name": "Qwen 3.8", "maker": "Alibaba", "license": "Apache-2.0", "quality": { "27b": 4.6 } },
+    "qwen3.6": {
+      "name": "Qwen 3.6",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "quality": { "27b": 4.4, "35b-a3b": 4 }
+    },
+    "qwen3.5": {
+      "name": "Qwen 3.5",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "quality": { "0.8b": 1, "2b": 1.6, "4b": 2.4, "9b": 3.2, "27b": 4.1, "35b": 4, "122b": 4.8 }
+    },
+    "gemma4": {
+      "name": "Gemma 4",
+      "maker": "Google",
+      "license": "Gemma",
+      "quality": { "e2b": 1.6, "e4b": 2.2, "12b": 3.2, "26b": 4, "31b": 4.3 }
+    },
+    "nemotron-3.5-lightning": {
+      "name": "Nemotron 3.5 Lightning",
+      "maker": "NVIDIA",
+      "license": "NVIDIA Open Model",
+      "quality": { "30b-a3b": 4 }
+    },
+    "nemotron-3-nano": {
+      "name": "Nemotron 3 Nano",
+      "maker": "NVIDIA",
+      "license": "NVIDIA Open Model",
+      "quality": { "4b": 2.2, "30b": 3.6 }
+    },
+    "granite4.1": {
+      "name": "Granite 4.1",
+      "maker": "IBM",
+      "license": "Apache-2.0",
+      "quality": { "3b": 1.6, "8b": 2.6, "30b": 3.5 }
+    },
+    "ministral-3": {
+      "name": "Ministral 3",
+      "maker": "Mistral",
+      "license": "Apache-2.0",
+      "quality": { "3b": 1.6, "8b": 2.6, "14b": 3.1 }
+    },
+    "lfm2.5": {
+      "name": "LFM 2.5",
+      "maker": "Liquid AI",
+      "license": "LFM Open",
+      "quality": { "8b": 2.6 },
+      "note": "Very fast: only about 1B of its 8B parameters work on each word."
+    },
+    "devstral-small-2": {
+      "name": "Devstral Small 2",
+      "maker": "Mistral",
+      "license": "Apache-2.0",
+      "quality": { "24b": 3.6 },
+      "note": "Best at code."
+    },
+    "qwen3-vl": {
+      "name": "Qwen3 VL",
+      "maker": "Alibaba",
+      "license": "Apache-2.0",
+      "quality": { "2b": 1.5, "4b": 2.2, "8b": 3, "30b": 3.8, "32b": 4 }
+    }
+  },
+  "exclude": ["cloud", "coding", "instruct", "thinking", "-it-", "qat"]
+}

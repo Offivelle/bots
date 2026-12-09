@@ -1,0 +1,15 @@
+node_modules
+**/node_modules
+apps/web/dist
+apps/desktop/stage
+apps/desktop/release
+assets-src/cache
+assets-src/characters
+assets-src/build
+test-results
+playwright-report
+.git
+.claude/settings.local.json
+research
+*.log
+.DS_Store

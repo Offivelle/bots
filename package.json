@@ -1,0 +1,72 @@
+{
+  "name": "offivelle",
+  "version": "0.2.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "description": "A living 3D world where your AI agents do real work — local-first, open source.",
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=24.11"
+  },
+  "scripts": {
+    "start": "pnpm --filter @offivelle/web build && OFFIVELLE_SERVE_WEB=1 tsx apps/daemon/src/index.ts",
+    "start:phone": "pnpm --filter @offivelle/web build && OFFIVELLE_SERVE_WEB=1 OFFIVELLE_LAN=1 tsx apps/daemon/src/index.ts",
+    "dev": "concurrently -k -n daemon,web -c blue,green \"pnpm --filter @offivelle/daemon dev\" \"pnpm --filter @offivelle/web dev\"",
+    "daemon": "pnpm --filter @offivelle/daemon dev",
+    "web": "pnpm --filter @offivelle/web dev",
+    "offivelle": "tsx apps/cli/src/main.ts",
+    "setup-builder": "tsx apps/cli/src/index.ts setup-builder",
+    "test": "vitest run",
+    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm assets:check && pnpm i18n --check",
+    "perf": "pnpm --filter @offivelle/web build && tsx scripts/perf-gate.ts",
+    "e2e": "pnpm --filter @offivelle/web build && playwright test",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "lint": "biome check .",
+    "shots": "tsx scripts/shots.ts",
+    "check:onboarding": "tsx scripts/check-onboarding.ts",
+    "check:look": "tsx scripts/check-look.ts",
+    "voice:latency": "tsx scripts/voice-latency.ts",
+    "assets:fetch": "tsx scripts/fetch/fetch-assets.ts",
+    "world:build": "tsx scripts/build-world.ts",
+    "demo:day": "tsx scripts/demo/make-day.ts",
+    "demo:dev": "pnpm --filter @offivelle/web exec vite --mode demo --port 7431",
+    "demo:build": "pnpm --filter @offivelle/web exec vite build --mode demo --outDir dist-demo --emptyOutDir",
+    "demo:deploy": "VITE_DOWNLOAD_URL=https://offivelle.com/download.html pnpm demo:build && npx -y wrangler deploy --config apps/web/wrangler.demo.jsonc",
+    "i18n": "tsx scripts/i18n/extract.ts",
+    "check:languages": "tsx scripts/check-languages.ts",
+    "logo:icons": "tsx scripts/logo-icons.ts",
+    "site:build": "tsx apps/site/build.ts",
+    "site:deploy": "pnpm site:build && npx -y wrangler deploy --config apps/site/wrangler.jsonc",
+    "site:preview": "tsx apps/site/serve.ts",
+    "site:stills": "tsx apps/site/capture.ts",
+    "launch:capture": "tsx launch/capture.ts",
+    "launch:film": "tsx launch/film.ts",
+    "avatars:build": "tsx scripts/build-avatars.ts",
+    "assets:check": "tsx scripts/check-assets.ts",
+    "remote": "tsx apps/cli/src/index.ts remote",
+    "dev:phone": "OFFIVELLE_LAN=1 pnpm dev",
+    "phone": "tsx apps/cli/src/index.ts phone",
+    "models:catalog": "tsx scripts/models/build-catalog.ts",
+    "compat": "tsx scripts/compat-probe.ts",
+    "public:export": "tsx scripts/public-export.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@gltf-transform/cli": "4.5.1",
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "26.6.4",
+    "concurrently": "10.0.5",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.0.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

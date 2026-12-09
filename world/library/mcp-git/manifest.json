@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.git",
+  "name": "Git",
+  "version": "2026.8.18",
+  "kind": "mcp",
+  "summary": "See history and changes, branch and commit in one local repository.",
+  "description": "The official MCP Git server, for one repository you pick. Looking at history and changes runs on its own; staging, committing and switching branches ask you. It uses your Mac's git (Apple's Command Line Tools).",
+  "category": "Code",
+  "publisher": {
+    "name": "Model Context Protocol (Anthropic and contributors)",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git"
+  },
+  "license": "Apache-2.0 AND MIT",
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "af03c4db221e72f5807d9d9e45a7f1bbde7774c96c35700f24cb46b7b2ec0d83",
+      "bytes": 41086
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "folder",
+      "label": "Repository folder",
+      "type": "folder",
+      "required": true,
+      "help": "A folder that is a git repository."
+    },
+    {
+      "key": "author",
+      "label": "Commit as (name)",
+      "type": "string",
+      "default": "Offivelle agents"
+    },
+    {
+      "key": "email",
+      "label": "Commit as (email)",
+      "type": "string",
+      "default": "agents@offivelle.invalid"
+    }
+  ],
+  "spec": {
+    "runtime": "python",
+    "command": "mcp-server-git",
+    "package": {
+      "name": "mcp-server-git",
+      "version": "2026.8.18"
+    },
+    "args": [
+      "--repository",
+      "${option.folder}"
+    ],
+    "env": {
+      "GIT_AUTHOR_NAME": "${option.author}",
+      "GIT_COMMITTER_NAME": "${option.author}",
+      "GIT_AUTHOR_EMAIL": "${option.email}",
+      "GIT_COMMITTER_EMAIL": "${option.email}"
+    },
+    "folders": {
+      "folder": "write"
+    },
+    "tools": {
+      "git_status": {
+        "readOnly": true
+      },
+      "git_diff_unstaged": {
+        "readOnly": true
+      },
+      "git_diff_staged": {
+        "readOnly": true
+      },
+      "git_diff": {
+        "readOnly": true
+      },
+      "git_log": {
+        "readOnly": true
+      },
+      "git_show": {
+        "readOnly": true
+      },
+      "git_branch": {
+        "readOnly": true
+      },
+      "git_add": {
+        "access": "ask"
+      },
+      "git_commit": {
+        "access": "ask"
+      },
+      "git_create_branch": {
+        "access": "ask"
+      },
+      "git_checkout": {
+        "access": "ask"
+      },
+      "git_init": {
+        "access": "ask"
+      },
+      "git_reset": {
+        "access": "off"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "fcB9GvSl8Oj0h9thmcIADdDTELC4qABf2v/71IzYcPYcSi2va/nd9Mm/RQKM+MsWztiI45oBzAtSIpfFc+t5BA=="
+  }
+}

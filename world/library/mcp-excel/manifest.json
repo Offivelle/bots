@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.excel",
+  "name": "Excel builder",
+  "version": "1.1.1",
+  "kind": "mcp",
+  "summary": "Create and edit real .xlsx spreadsheets — formulas, charts, pivot tables — without Excel.",
+  "description": "Excel MCP server: agents build and change spreadsheets in the folder you pick. Reading runs on its own; changing a file asks you first.",
+  "category": "Documents",
+  "publisher": {
+    "name": "Haris Musa",
+    "url": "https://github.com/haris-musa/excel-mcp-server"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/haris-musa/excel-mcp-server",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "d1ab307a923dd93d37068691e07c1c89459854be75c8024115e63c1c7d305e36",
+      "bytes": 48561
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [
+    {
+      "key": "folder",
+      "label": "Spreadsheets folder",
+      "type": "folder",
+      "required": true,
+      "help": "Where it reads and saves spreadsheets."
+    }
+  ],
+  "spec": {
+    "runtime": "python",
+    "command": "excel-mcp-server",
+    "package": {
+      "name": "excel-mcp-server",
+      "version": "1.1.1"
+    },
+    "args": [
+      "stdio"
+    ],
+    "env": {
+      "EXCEL_FILES_PATH": "${option.folder}"
+    },
+    "folders": {
+      "folder": "write"
+    },
+    "tools": {
+      "create_workbook": {
+        "access": "ask"
+      },
+      "import_workbook": {
+        "access": "ask"
+      },
+      "create_sheet": {
+        "access": "ask"
+      },
+      "rename_sheet": {
+        "access": "ask"
+      },
+      "copy_sheet": {
+        "access": "ask"
+      },
+      "insert_rows_or_columns": {
+        "access": "ask"
+      },
+      "write_range": {
+        "access": "ask"
+      },
+      "clear_range": {
+        "access": "ask"
+      },
+      "copy_range": {
+        "access": "ask"
+      },
+      "format_range": {
+        "access": "ask"
+      },
+      "merge_cells": {
+        "access": "ask"
+      },
+      "set_sheet_layout": {
+        "access": "ask"
+      },
+      "add_conditional_format": {
+        "access": "ask"
+      },
+      "add_data_validation": {
+        "access": "ask"
+      },
+      "create_table": {
+        "access": "ask"
+      },
+      "create_chart": {
+        "access": "ask"
+      },
+      "create_summary_table": {
+        "access": "ask"
+      },
+      "delete_sheet": {
+        "access": "off"
+      },
+      "delete_rows_or_columns": {
+        "access": "off"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "EUEpbXMWVs5wXJpsFZgchmCPVeP8HMIl+r4GGG6NikZoUEz3lYNlzSXpk0SN8uGWwCwqNRTRzQNYCRPOu+mCBA=="
+  }
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<!--head-->
+    <title>Download Offivelle Bots — Mac, Windows, Ubuntu</title>
+    <meta name="description" content="Download Offivelle Bots — free and open source. For Mac (Apple silicon and Intel), Windows 10 and 11, and Ubuntu." />
+    <meta property="og:title" content="Download Offivelle Bots" />
+    <meta property="og:url" content="{{url}}/download.html" />
+  </head>
+  <body>
+<!--nav-->
+    <main class="page wrap">
+      <h1>Download Offivelle Bots</h1>
+      <p class="section-lead" style="margin-left: 0">Free and open source · Mac, Windows and Ubuntu</p>
+
+      <!-- On a phone: site.js shows this (it stays hidden without it). -->
+      <div class="note device-note" data-for="phone" hidden>
+        <b>Offivelle Bots runs on your computer</b> — then you check, approve and talk to your team from this phone.
+        Open this page on your computer, or send it there:
+        <span class="send-row">
+          <button type="button" class="btn small" data-share>Send this link to my computer</button>
+          <code data-link>{{url}}/download.html</code>
+        </span>
+        <!--if:demo--><br />Or <a href="{{demo}}">try it here, in your browser</a>.<!--end-->
+      </div>
+
+      <!--if:downloads-->
+      <!-- One part per system. site.js puts the visitor's own system first; without it all three show in this order. -->
+      <div class="systems">
+        <section class="system" data-system="mac">
+          <h2>Mac</h2>
+          <p class="system-needs">macOS 13 Ventura or later</p>
+          <div class="downloads">
+            <div class="download" data-arch="arm">
+              <h3>Apple silicon</h3>
+              <p>Macs with an M1, M2, M3, M4 or newer chip — most Macs from late 2020 on.</p>
+              <a class="btn gold" href="{{downloads}}/download/Offivelle-mac-apple-silicon.dmg">Download</a>
+            </div>
+            <div class="download" data-arch="x86">
+              <h3>Intel</h3>
+              <p>Macs with an Intel processor.</p>
+              <a class="btn" href="{{downloads}}/download/Offivelle-mac-intel.dmg">Download</a>
+            </div>
+          </div>
+          <div class="note">
+            <b>Not sure which Mac you have?</b> Open the Apple menu → About This Mac. "Chip: Apple M…" means Apple
+            silicon; "Processor: Intel" means Intel.
+          </div>
+          <div class="prose">
+            <p>Open the downloaded file and drag Offivelle Bots into Applications. Then open it.</p>
+            <!--if:install-->
+            <h3>Or in one line, in Terminal</h3>
+            <p>
+              It picks the right version for your Mac, checks it against its fingerprint and Apple's signature,
+              puts Offivelle Bots in Applications and opens the setup:
+            </p>
+            <div class="command">
+              <pre data-command>curl -fsSL {{url}}/install | sh</pre>
+              <button type="button" class="btn small" data-copy>Copy</button>
+            </div>
+            <!--end-->
+          </div>
+        </section>
+
+        <section class="system" data-system="windows">
+          <h2>Windows<!--if:windows--> <span class="beta">Beta</span><!--end--></h2>
+          <!--if:windows-->
+          <p class="system-needs">Windows 10 or 11, 64-bit</p>
+          <div class="downloads">
+            <div class="download">
+              <h3>Windows installer</h3>
+              <p>Installs for you only. No administrator password needed.</p>
+              <a class="btn gold" href="{{downloads}}/download/Offivelle-Bots-windows.exe">Download</a>
+            </div>
+          </div>
+          <div class="note">
+            <b>The Windows version is a beta.</b> It is new and has been tried on fewer computers than the Mac
+            and Ubuntu versions. If something goes wrong, tell us from the app: open <b>Settings</b>, then
+            <b>About</b>, and choose <b>Report a problem or send an idea</b>.
+          </div>
+          <div class="note">
+            <b>Windows may say "unknown publisher".</b> The installer is not signed with a paid certificate yet.
+            Choose <b>More info</b>, then <b>Run anyway</b>.<!--if:github--> The code is open, and
+            <a href="{{github}}/releases">each release lists the file's fingerprint</a> so you can check it.<!--end-->
+          </div>
+          <div class="prose">
+            <p>Open the downloaded file. Offivelle Bots installs itself and opens.</p>
+            <p>
+              One difference from Mac and Ubuntu: Windows has no built-in safety box for extra tools from the
+              Library that run on your computer. Those are shown as unavailable on Windows; everything else
+              works the same.
+            </p>
+          </div>
+          <!--else-->
+          <div class="note">
+            <b>The Windows version is being tested.</b> It arrives with the public launch.
+            <!--if:demo-->Meanwhile, <a href="{{demo}}">try Offivelle Bots in your browser</a>: a sample
+            company's day, nothing to install.<!--end-->
+          </div>
+          <!--end-->
+        </section>
+
+        <section class="system" data-system="linux">
+          <h2>Ubuntu and other Linux</h2>
+          <!--if:linux-->
+          <p class="system-needs">Ubuntu 24.04 or later · other Linux desktops with the AppImage</p>
+          <div class="downloads">
+            <div class="download" data-arch="x86">
+              <h3>Ubuntu (.deb)</h3>
+              <p>For most PCs (Intel or AMD processor).</p>
+              <a class="btn gold" href="{{downloads}}/download/Offivelle-Bots-linux-amd64.deb">Download</a>
+              <a class="quiet-link" href="{{downloads}}/download/Offivelle-Bots-linux-arm64.deb">ARM computers (.deb)</a>
+            </div>
+            <div class="download">
+              <h3>AppImage</h3>
+              <p>
+                One file that runs as it is, on other Linux desktops. On Ubuntu 24.04 and later take the .deb: an
+                AppImage needs a system library (FUSE 2) that Ubuntu no longer installs by itself.
+              </p>
+              <a class="btn" href="{{downloads}}/download/Offivelle-Bots-linux-x86_64.AppImage">Download</a>
+              <a class="quiet-link" href="{{downloads}}/download/Offivelle-Bots-linux-arm64.AppImage">ARM computers (AppImage)</a>
+            </div>
+          </div>
+          <div class="prose">
+            <p>On Ubuntu, open the downloaded .deb file and choose Install. Or in a terminal:</p>
+            <div class="command">
+              <pre data-command>sudo apt install ./Offivelle-Bots-linux-amd64.deb</pre>
+              <button type="button" class="btn small" data-copy>Copy</button>
+            </div>
+            <p>
+              Extra tools from the Library run inside a safety box made with <b>bubblewrap</b>, which Ubuntu
+              installs along with the app. If your system blocks it, the app says so and those tools stay off.
+            </p>
+          </div>
+          <!--else-->
+          <div class="note">
+            <b>The Ubuntu version is being tested.</b> It arrives with the public launch.
+            <!--if:demo-->Meanwhile, <a href="{{demo}}">try Offivelle Bots in your browser</a>: a sample
+            company's day, nothing to install.<!--end-->
+          </div>
+          <!--end-->
+        </section>
+      </div>
+      <!--else-->
+      <div class="note">
+        <b>Downloads open soon.</b>
+        <!--if:demo-->Meanwhile, <a href="{{demo}}">try Offivelle Bots in your browser</a> — a sample company's day,
+        no install.<!--end-->
+      </div>
+      <!--end-->
+
+      <div class="prose">
+        <h2>Getting started</h2>
+        <ol>
+          <li>Open Offivelle Bots. It checks your computer and suggests the free models that fit it.</li>
+          <li>Pick your AI: sign in with ChatGPT or Claude right in the app, or use a free model.</li>
+          <li>Tell your CEO about your business and give the first job.</li>
+          <li>Watch each bot work on its Screen, in plain words. You approve anything that leaves your computer.</li>
+        </ol>
+        <p>Offivelle Bots updates itself: new versions download in the background and install when you quit.</p>
+      </div>
+    </main>
+<!--footer-->
+    <script src="site.js"></script>
+  </body>
+</html>

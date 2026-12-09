@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Autumn Blend — Northwind Coffee</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #2b1d14;
+        --soft: #6f5a4b;
+        --paper: #f6efe6;
+        --card: #fffaf3;
+        --accent: #b4532a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font: 16px/1.55 Georgia, "Times New Roman", serif;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 28px;
+        font-family: system-ui, sans-serif;
+        font-size: 14px;
+        letter-spacing: 0.04em;
+      }
+      header b {
+        font-size: 16px;
+        letter-spacing: 0.12em;
+      }
+      header span {
+        color: var(--soft);
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+        gap: 36px;
+        max-width: 920px;
+        margin: 12px auto 40px;
+        padding: 0 28px;
+        align-items: center;
+      }
+      .bag {
+        aspect-ratio: 4 / 5;
+        border-radius: 18px;
+        background: radial-gradient(120% 90% at 30% 20%, #d98b4f, #8a3d1c 60%, #4a2412);
+        display: grid;
+        place-items: center;
+        color: #fff3e2;
+        text-align: center;
+        box-shadow: 0 18px 40px rgb(74 36 18 / 0.28);
+      }
+      .bag small {
+        display: block;
+        font: 600 11px/1 system-ui, sans-serif;
+        letter-spacing: 0.3em;
+        opacity: 0.8;
+        margin-bottom: 10px;
+      }
+      .bag strong {
+        font-size: 34px;
+        line-height: 1.05;
+      }
+      .tag {
+        font: 600 12px/1 system-ui, sans-serif;
+        letter-spacing: 0.16em;
+        color: var(--accent);
+      }
+      h1 {
+        margin: 8px 0 10px;
+        font-size: 40px;
+        line-height: 1.05;
+      }
+      p {
+        margin: 0 0 14px;
+        color: var(--soft);
+      }
+      .sizes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin: 18px 0;
+        font-family: system-ui, sans-serif;
+      }
+      .size {
+        padding: 12px 14px;
+        border-radius: 12px;
+        background: var(--card);
+        border: 1px solid #e6d8c6;
+      }
+      .size b {
+        display: block;
+        font-size: 20px;
+        color: var(--ink);
+      }
+      button {
+        width: 100%;
+        padding: 14px;
+        border: 0;
+        border-radius: 12px;
+        background: var(--ink);
+        color: #fff;
+        font: 600 15px/1 system-ui, sans-serif;
+      }
+      .note {
+        margin-top: 10px;
+        font: 13px/1.4 system-ui, sans-serif;
+      }
+      @media (max-width: 640px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><b>NORTHWIND COFFEE</b><span>Shop · Subscriptions · Wholesale</span></header>
+    <main>
+      <div class="bag">
+        <div><small>SMALL BATCH</small><strong>Autumn<br />Blend</strong></div>
+      </div>
+      <section>
+        <span class="tag">NEW THIS SEASON</span>
+        <h1>Autumn Blend</h1>
+        <p>
+          Warm notes of fig and cocoa, with a soft, round finish. Roasted on Tuesdays and sent the same week.
+        </p>
+        <div class="sizes">
+          <div class="size">250 g<b>€15.50</b></div>
+          <div class="size">1 kg<b>€52.00</b></div>
+        </div>
+        <button type="button">Add to basket</button>
+        <p class="note">Free shipping on orders over €40. Whole bean or ground for your brewer.</p>
+      </section>
+    </main>
+  </body>
+</html>

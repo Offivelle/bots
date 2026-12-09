@@ -1,0 +1,332 @@
+.modal.wide.thread-modal {
+  width: min(1060px, calc(100vw - 32px));
+  max-width: 1060px;
+  padding: 0;
+  overflow-y: auto;
+  background: #f4f0e7;
+  color: #293831;
+  border: 1px solid #cbd0bd;
+}
+.thread-modal > header {
+  padding: 16px 24px;
+  border-bottom: 1px solid #dcded1;
+}
+.thread-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 30px 22px;
+}
+.thread-kicker {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  font-weight: 750;
+  color: #667260;
+}
+.thread-heading h3 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  font-size: 43px;
+  letter-spacing: -1.5px;
+  margin: 7px 0 4px;
+}
+.thread-heading .thread-volume {
+  vertical-align: super;
+  font: 12px system-ui;
+  margin-left: 5px;
+}
+.thread-heading p {
+  margin: 0;
+  font-size: 13px;
+  color: #65705f;
+}
+.thread-edition {
+  text-align: right;
+  font-size: 9px;
+  line-height: 1.7;
+  letter-spacing: 0.13em;
+}
+.thread-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  padding: 0 24px 0;
+  gap: 28px;
+}
+.thread-stage {
+  position: relative;
+  background: #dfd9c9;
+  border-radius: 16px;
+  min-height: 490px;
+  overflow: hidden;
+  align-self: stretch;
+}
+.thread-canvas {
+  position: absolute;
+  inset: 50px 0 70px;
+}
+.thread-tabs {
+  position: absolute;
+  top: 15px;
+  left: 18px;
+  z-index: 1;
+  display: flex;
+  padding: 4px;
+  border: 1px solid #b7bba8;
+  border-radius: 30px;
+  background: #eeeadbba;
+}
+.thread-tabs button,
+.thread-poses button {
+  border: 0;
+  background: transparent;
+  color: #4f5e50;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.thread-tabs button[aria-pressed="true"] {
+  background: #344c3c;
+  color: #fff5e0;
+}
+.thread-drag {
+  position: absolute;
+  bottom: 61px;
+  width: 100%;
+  text-align: center;
+  font-size: 10px;
+  color: #66705e;
+  pointer-events: none;
+}
+.thread-poses {
+  position: absolute;
+  bottom: 17px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.thread-poses button {
+  padding: 7px 9px;
+}
+.thread-poses button[aria-pressed="true"] {
+  background: #f7f1e2;
+  color: #263d2e;
+}
+.thread-details {
+  padding: 10px 4px 0 0;
+}
+.thread-product-heading h4 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+.thread-description {
+  color: #63705f;
+  font-size: 12px;
+  line-height: 1.75;
+  margin: 0 0 16px;
+}
+.thread-swatches {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+.thread-swatches > span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #0001;
+}
+.thread-swatches small {
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  margin-left: 6px;
+  color: #63705f;
+}
+.thread-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+.thread-field select {
+  color: #2f4335;
+  background: #faf8f1;
+  border: 1px solid #ccd1c2;
+  border-radius: 8px;
+  padding: 9px 10px;
+  font: 12px system-ui;
+  width: 100%;
+}
+.thread-scope {
+  font-size: 10px;
+  color: #717b6b;
+  line-height: 1.65;
+  margin: 12px 0;
+}
+.thread-primary {
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  padding: 12px;
+  background: #344e3c;
+  color: #fff8e8;
+  font-weight: 650;
+  cursor: pointer;
+}
+.thread-modal button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.thread-modal button:focus-visible,
+.thread-modal summary:focus-visible {
+  outline: 3px solid #bd704c;
+  outline-offset: 3px;
+}
+.thread-bundle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #d6dacd;
+}
+.thread-bundle strong {
+  display: block;
+  font-size: 11px;
+}
+.thread-bundle small {
+  display: block;
+  font-size: 10px;
+  margin-top: 4px;
+  color: #6c7866;
+}
+.thread-bundle button {
+  background: #e6e9dc;
+  border: 1px solid #c0cab4;
+  color: #344e3c;
+  padding: 8px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 11px;
+}
+.thread-defaults {
+  margin: 13px 0;
+  font-size: 11px;
+}
+.thread-defaults summary {
+  cursor: pointer;
+}
+.thread-defaults p {
+  font-size: 10px;
+  color: #6c7866;
+  line-height: 1.7;
+}
+.thread-feedback {
+  font-size: 11px;
+  color: #526c42;
+}
+.thread-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 25px;
+  gap: 12px;
+}
+.thread-footer span {
+  font-size: 10px;
+  color: #6c7866;
+}
+.thread-footer .btn {
+  color: #344e3c;
+  background: #e6e9dc;
+}
+.thread-preview-fallback {
+  margin: 80px 25px;
+  font-size: 13px;
+}
+@media (max-width: 720px) {
+  .thread-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 0 16px;
+  }
+  .thread-stage {
+    min-height: 400px;
+  }
+  .thread-heading {
+    padding: 20px;
+  }
+  .thread-heading h3 {
+    font-size: 33px;
+  }
+  .thread-edition {
+    display: none;
+  }
+  .thread-footer {
+    flex-wrap: wrap;
+  }
+  .thread-details {
+    padding: 0 5px;
+  }
+}
+
+.thread-poses {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.thread-roster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  border: 0;
+  padding: 0;
+  margin: 0 0 14px;
+}
+.thread-roster button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #ccd1c2;
+  background: #faf8f1;
+  color: #3a4b3e;
+  border-radius: 20px;
+  padding: 5px 10px 5px 6px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.thread-roster button[aria-pressed="true"] {
+  background: #344c3c;
+  border-color: #344c3c;
+  color: #fff5e0;
+}
+.thread-roster button > span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #0002;
+}
+.thread-roster .thread-real {
+  background: linear-gradient(135deg, #d9b79a 50%, #5a6470 50%);
+}
+.thread-pair {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.thread-bundle > div:first-child {
+  min-width: 0;
+  padding-right: 10px;
+}
+
+.thread-modal > header .btn {
+  color: #344e3c;
+  background: #e6e9dc;
+}

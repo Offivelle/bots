@@ -1,0 +1,174 @@
+{
+  "$comment": "Every third-party asset Offivelle Bots uses. Fetched into assets-src/cache (gitignored) by `pnpm assets:fetch`; checksums pinned in assets.lock.json.",
+  "textures": {
+    "source": "ambientCG",
+    "license": "CC0-1.0",
+    "resolution": "1K-JPG",
+    "items": [
+      {
+        "id": "WoodFloor070",
+        "use": "light oak floor — corridor, CEO, meeting, library"
+      },
+      {
+        "id": "PaintedPlaster017",
+        "use": "white painted walls and ceilings"
+      },
+      {
+        "id": "Concrete048",
+        "use": "polished concrete — lobby, lab"
+      },
+      {
+        "id": "Carpet016",
+        "use": "plain carpet tiles (tinted warm grey) — team rooms"
+      },
+      {
+        "id": "Tiles143",
+        "use": "limestone tiles — break room"
+      }
+    ]
+  },
+  "hdris": {
+    "source": "Poly Haven",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "items": [
+      {
+        "id": "canary_wharf",
+        "use": "daytime city sky: image-based lighting and window view"
+      }
+    ]
+  },
+  "models": {
+    "source": "Poly Haven",
+    "license": "CC0-1.0",
+    "resolution": "1k",
+    "items": [
+      {
+        "id": "metal_office_desk",
+        "use": "CEO desk"
+      },
+      {
+        "id": "modern_arm_chair_01",
+        "use": "CEO chair"
+      },
+      {
+        "id": "sofa_02",
+        "use": "CEO lounge sofa"
+      },
+      {
+        "id": "modern_coffee_table_01",
+        "use": "CEO lounge table"
+      },
+      {
+        "id": "Shelf_01",
+        "use": "CEO bookshelf"
+      },
+      {
+        "id": "potted_plant_02",
+        "use": "plant"
+      },
+      {
+        "id": "modern_ceiling_lamp_01",
+        "use": "pendant lamp"
+      },
+      {
+        "id": "standing_picture_frame_01",
+        "use": "desk frame"
+      },
+      {
+        "id": "book_encyclopedia_set_01",
+        "use": "books on shelves"
+      },
+      {
+        "id": "potted_plant_01",
+        "use": "tall plant"
+      },
+      {
+        "id": "potted_plant_04",
+        "use": "desk succulent"
+      },
+      {
+        "id": "ceramic_vase_01",
+        "use": "vase"
+      },
+      {
+        "id": "ceramic_vase_03",
+        "use": "vase"
+      },
+      {
+        "id": "marble_bust_01",
+        "use": "CEO shelf bust"
+      },
+      {
+        "id": "horse_statue_01",
+        "use": "shelf statue"
+      },
+      {
+        "id": "mantel_clock_01",
+        "use": "shelf clock"
+      },
+      {
+        "id": "chess_set",
+        "use": "break room chess"
+      },
+      {
+        "id": "wall_clock",
+        "use": "wall clock"
+      },
+      {
+        "id": "hanging_picture_frame_02",
+        "use": "wall picture"
+      },
+      {
+        "id": "hanging_picture_frame_03",
+        "use": "wall picture"
+      },
+      {
+        "id": "fancy_picture_frame_01",
+        "use": "wall painting"
+      },
+      {
+        "id": "throw_pillows_01",
+        "use": "sofa pillows"
+      }
+    ]
+  },
+  "rocketbox": {
+    "source": "Microsoft Rocketbox (github.com/microsoft/Microsoft-Rocketbox, archived 2026-10-02)",
+    "license": "MIT",
+    "base": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets",
+    "avatars": [
+      "Avatars/Professions/Business_Female_01",
+      "Avatars/Professions/Business_Female_02",
+      "Avatars/Professions/Business_Female_03",
+      "Avatars/Professions/Business_Female_04",
+      "Avatars/Professions/Business_Male_01",
+      "Avatars/Professions/Business_Male_02",
+      "Avatars/Professions/Business_Male_03",
+      "Avatars/Professions/Business_Male_04",
+      "Avatars/Professions/Business_Male_05",
+      "Avatars/Professions/Business_Male_06",
+      "Avatars/Professions/Business_Male_07",
+      "Avatars/Adults/Female_Adult_01",
+      "Avatars/Adults/Female_Adult_03",
+      "Avatars/Adults/Female_Adult_05",
+      "Avatars/Adults/Male_Adult_01",
+      "Avatars/Adults/Male_Adult_03",
+      "Avatars/Adults/Male_Adult_05"
+    ],
+    "animations": [
+      "Animations/all_animations_max_motextr_static/f_idle_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_xy/f_walk_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_static/f_sit_table_idle_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_static/f_sit_chair_idle_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_static/f_cell_phone_textmessage.max.fbx",
+      "Animations/all_animations_max_motextr_static/f_drink_idle.max.fbx",
+      "Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_static/m_sit_table_idle_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx",
+      "Animations/all_animations_max_motextr_static/m_cell_phone_textmessage.max.fbx",
+      "Animations/all_animations_max_motextr_static/m_drink_idle.max.fbx"
+    ]
+  }
+}

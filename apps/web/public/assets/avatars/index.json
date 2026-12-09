@@ -1,0 +1,201 @@
+[
+  {
+    "id": "Business_Female_01",
+    "label": "Tailored F01",
+    "collection": "tailored",
+    "gender": "female",
+    "height": 1.73,
+    "portrait": "Business_Female_01.png"
+  },
+  {
+    "id": "Business_Female_02",
+    "label": "Tailored F02",
+    "collection": "tailored",
+    "gender": "female",
+    "height": 1.723,
+    "portrait": "Business_Female_02.png"
+  },
+  {
+    "id": "Business_Female_03",
+    "label": "Tailored F03",
+    "collection": "tailored",
+    "gender": "female",
+    "height": 1.736,
+    "portrait": "Business_Female_03.png"
+  },
+  {
+    "id": "Business_Female_04",
+    "label": "Tailored F04",
+    "collection": "tailored",
+    "gender": "female",
+    "height": 1.728,
+    "portrait": "Business_Female_04.png"
+  },
+  {
+    "id": "Business_Male_01",
+    "label": "Tailored M01",
+    "collection": "tailored",
+    "gender": "male",
+    "height": 1.801,
+    "portrait": "Business_Male_01.png"
+  },
+  {
+    "id": "Business_Male_01_Statesman",
+    "label": "Tailored M01 Statesman",
+    "collection": "tailored",
+    "variant": "Statesman",
+    "gender": "male",
+    "height": 1.801,
+    "portrait": "Business_Male_01_Statesman.png"
+  },
+  {
+    "id": "Business_Male_01_BigBoss",
+    "label": "Big Boss",
+    "collection": "tailored",
+    "variant": "BigBoss",
+    "gender": "male",
+    "height": 1.801,
+    "portrait": "Business_Male_01_BigBoss.png"
+  },
+  {
+    "id": "Business_Male_02",
+    "label": "Tailored M02",
+    "collection": "tailored",
+    "gender": "male",
+    "height": 1.805,
+    "portrait": "Business_Male_02.png"
+  },
+  {
+    "id": "Business_Male_03",
+    "label": "Tailored M03",
+    "collection": "tailored",
+    "gender": "male",
+    "height": 1.807,
+    "portrait": "Business_Male_03.png"
+  },
+  {
+    "id": "Business_Male_04",
+    "label": "Tailored M04",
+    "collection": "tailored",
+    "gender": "male",
+    "height": 1.796,
+    "portrait": "Business_Male_04.png"
+  },
+  {
+    "id": "Business_Male_04_Strong",
+    "label": "Tailored M04 Strong",
+    "collection": "tailored",
+    "variant": "Strong",
+    "gender": "male",
+    "height": 1.796,
+    "portrait": "Business_Male_04_Strong.png"
+  },
+  {
+    "id": "Business_Male_05",
+    "label": "Tailored M05",
+    "collection": "tailored",
+    "gender": "male",
+    "height": 1.796,
+    "portrait": "Business_Male_05.png"
+  },
+  {
+    "id": "Business_Male_05_Diplomat",
+    "label": "Tailored M05 Diplomat",
+    "collection": "tailored",
+    "variant": "Diplomat",
+    "gender": "male",
+    "height": 1.796,
+    "portrait": "Business_Male_05_Diplomat.png"
+  },
+  {
+    "id": "Business_Male_05_MrCool",
+    "label": "Mr. Cool",
+    "collection": "tailored",
+    "variant": "MrCool",
+    "gender": "male",
+    "height": 1.796,
+    "portrait": "Business_Male_05_MrCool.png"
+  },
+  {
+    "id": "Business_Male_06",
+    "label": "Tailored M06",
+    "collection": "tailored",
+    "gender": "male",
+    "height": 1.805,
+    "portrait": "Business_Male_06.png"
+  },
+  {
+    "id": "Business_Male_06_Founder",
+    "label": "Tailored M06 Founder",
+    "collection": "tailored",
+    "variant": "Founder",
+    "gender": "male",
+    "height": 1.805,
+    "portrait": "Business_Male_06_Founder.png"
+  },
+  {
+    "id": "Business_Male_06_MarsGuy",
+    "label": "Mars Guy",
+    "collection": "tailored",
+    "variant": "MarsGuy",
+    "gender": "male",
+    "height": 1.805,
+    "portrait": "Business_Male_06_MarsGuy.png"
+  },
+  {
+    "id": "Business_Male_07",
+    "label": "Tailored M07",
+    "collection": "tailored",
+    "gender": "male",
+    "height": 1.79,
+    "portrait": "Business_Male_07.png"
+  },
+  {
+    "id": "Female_Adult_01",
+    "label": "Everyday F01",
+    "collection": "everyday",
+    "gender": "female",
+    "height": 1.738,
+    "portrait": "Female_Adult_01.png"
+  },
+  {
+    "id": "Female_Adult_03",
+    "label": "Everyday F03",
+    "collection": "everyday",
+    "gender": "female",
+    "height": 1.728,
+    "portrait": "Female_Adult_03.png"
+  },
+  {
+    "id": "Female_Adult_05",
+    "label": "Everyday F05",
+    "collection": "everyday",
+    "gender": "female",
+    "height": 1.73,
+    "portrait": "Female_Adult_05.png"
+  },
+  {
+    "id": "Male_Adult_01",
+    "label": "Everyday M01",
+    "collection": "everyday",
+    "gender": "male",
+    "height": 1.809,
+    "portrait": "Male_Adult_01.png"
+  },
+  {
+    "id": "Male_Adult_03",
+    "label": "Everyday M03",
+    "collection": "everyday",
+    "gender": "male",
+    "height": 1.801,
+    "portrait": "Male_Adult_03.png"
+  },
+  {
+    "id": "Male_Adult_05",
+    "label": "Everyday M05",
+    "collection": "everyday",
+    "gender": "male",
+    "height": 1.791,
+    "portrait": "Male_Adult_05.png"
+  }
+]

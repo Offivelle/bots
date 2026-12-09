@@ -1,0 +1,7 @@
+{
+  "name": "offivelle-mcp-brave",
+  "private": true,
+  "dependencies": {
+    "@brave/brave-search-mcp-server": "2.1.4"
+  }
+}

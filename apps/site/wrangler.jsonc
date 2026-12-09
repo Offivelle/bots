@@ -1,0 +1,18 @@
+// Offivelle Bots's website on Cloudflare: plain static files (apps/site/dist) served by a Worker.
+//   pnpm site:deploy     builds the site, then publishes it to offivelle.com and www.offivelle.com
+// Needs `npx wrangler login` once, with the Cloudflare account that holds offivelle.com.
+{
+  "name": "offivelle-site",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "offivelle.com", "custom_domain": true },
+    { "pattern": "www.offivelle.com", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Offivelle Bots</title>
+  <defs>
+    <linearGradient id="ofv-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b313d"/><stop offset="1" stop-color="#0f1116"/></linearGradient>
+    <linearGradient id="ofv-sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset=".45" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ofv-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe09a"/><stop offset=".55" stop-color="#f2bd57"/><stop offset="1" stop-color="#d98e2f"/></linearGradient>
+    <linearGradient id="ofv-spill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2bd57" stop-opacity=".55"/><stop offset="1" stop-color="#f2bd57" stop-opacity="0"/></linearGradient>
+    <clipPath id="ofv-shape"><rect width="1024" height="1024" rx="230"/></clipPath>
+  </defs>
+  <g clip-path="url(#ofv-shape)">
+    <rect width="1024" height="1024" fill="url(#ofv-night)"/>
+    <rect width="1024" height="1024" fill="url(#ofv-sheen)"/>
+    <polygon points="375,776 649,776 860,969 164,969" fill="url(#ofv-spill)"/>
+    <path d="M353 776V398a159 159 0 0 1 318 0V776Z" fill="#2c313c"/>
+    <path d="M378 776V398a134 134 0 0 1 268 0V776Z" fill="url(#ofv-gold)"/>
+    <circle cx="512" cy="579" r="32" fill="#1a1d24"/>
+    <path d="M467 776V666a45 45 0 0 1 90 0V776Z" fill="#1a1d24"/>
+    <rect x="124" y="773" width="776" height="6" rx="3" fill="#ffffff" fill-opacity=".09"/>
+  </g>
+  <rect x="2" y="2" width="1020" height="1020" rx="228" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="4"/>
+</svg>

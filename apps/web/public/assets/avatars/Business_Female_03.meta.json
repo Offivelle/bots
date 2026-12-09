@@ -1,0 +1,39 @@
+{
+  "avatar": "Business_Female_03",
+  "gender": "female",
+  "clips": [
+    {
+      "name": "idle",
+      "source": "f_idle_neutral_01",
+      "frames": 466
+    },
+    {
+      "name": "walk",
+      "source": "f_walk_neutral_01",
+      "frames": 36
+    },
+    {
+      "name": "sit_desk",
+      "source": "f_sit_table_idle_neutral_01",
+      "frames": 787
+    },
+    {
+      "name": "sit_chair",
+      "source": "f_sit_chair_idle_neutral_01",
+      "frames": 997
+    },
+    {
+      "name": "phone",
+      "source": "f_cell_phone_textmessage",
+      "frames": 616
+    },
+    {
+      "name": "drink",
+      "source": "f_drink_idle",
+      "frames": 892
+    }
+  ],
+  "walkSpeed": 1.2138,
+  "fps": 30,
+  "height": 1.736
+}

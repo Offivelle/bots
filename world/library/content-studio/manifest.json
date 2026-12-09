@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "offivelle.content-studio",
+  "name": "Content studio",
+  "version": "1.0.0",
+  "kind": "template",
+  "summary": "A content team: a writer, an SEO specialist and a social media manager, with a brand voice and a weekly report.",
+  "description": "Opens Marketing & Content and hires three people who plan, write and grow your content together. Comes with a Brand voice to fill in, a content checklist, and a weekly content report made by a script (no AI) every Friday.",
+  "publisher": {
+    "name": "Offivelle",
+    "url": "https://github.com/Offivelle/bots"
+  },
+  "license": "CC0-1.0",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "memories/brand-voice.md",
+      "sha256": "f803dc017456fa43346aa5cbaf6ed8fd794c5e8a6fd0a816fe174dc88ce99515",
+      "bytes": 397
+    },
+    {
+      "path": "memories/content-checklist.md",
+      "sha256": "c822ca9502f5c0af7fe127c0229e117ef48231469e749471ad219e39217c900e",
+      "bytes": 393
+    },
+    {
+      "path": "team-report.mjs",
+      "sha256": "1c22a38ea817ca3e01fb9171b0a63b01189a5bbf9105962204deb15d6b9e9c0b",
+      "bytes": 2862
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "departments": [
+      {
+        "id": "marketing"
+      }
+    ],
+    "hires": [
+      {
+        "name": "Nora",
+        "department": "marketing",
+        "position": "content-writer",
+        "instructions": "Read the Brand voice and Content checklist memories before you write. Draft articles, newsletters and page copy as Markdown deliverables. Ask the SEO specialist for keywords first on anything for the web. Nothing is published without the owner's OK."
+      },
+      {
+        "name": "Sami",
+        "department": "marketing",
+        "position": "seo-specialist",
+        "instructions": "Find what our readers search for and turn it into a short keyword plan per piece. Review drafts for titles, headings and meta descriptions. Report what to fix, with sources."
+      },
+      {
+        "name": "Lea",
+        "department": "marketing",
+        "position": "social-media-manager",
+        "instructions": "Turn every finished piece into posts for each network we use, in the Brand voice. Keep a weekly posting plan as a deliverable. Posting itself waits for the owner (or a connected app with approval)."
+      }
+    ],
+    "automations": [
+      {
+        "name": "Weekly content report",
+        "description": "Every Friday at 16:00: what the content team delivered this week, from the vault (no AI).",
+        "files": [
+          "team-report.mjs"
+        ],
+        "command": "node team-report.mjs --department marketing --title \"Weekly content report\"",
+        "when": "week",
+        "weekday": "fri",
+        "at": "16:00",
+        "saveTo": "Reports/Weekly content report {date}.md",
+        "by": "Nora"
+      }
+    ],
+    "memories": [
+      {
+        "title": "Brand voice",
+        "file": "memories/brand-voice.md"
+      },
+      {
+        "title": "Content checklist",
+        "file": "memories/content-checklist.md"
+      }
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "LjiZFQSmgoTQKh6a1MoB9u5xGZ652gYyQFnZwtsZ0LTkumRojDojjxhTJg0XAp8VORgIV33r2Bep0JpoXzwzCg=="
+  }
+}

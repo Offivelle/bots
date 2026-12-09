@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.arxiv",
+  "name": "arXiv papers",
+  "version": "0.7.3",
+  "kind": "mcp",
+  "summary": "Search arXiv, download papers and read them.",
+  "description": "arXiv MCP server: find research papers, keep copies in its own folder and read them as text. Needs the internet to reach arXiv.",
+  "category": "Research",
+  "publisher": {
+    "name": "Joe Blazick",
+    "url": "https://github.com/blazickjp/arxiv-mcp-server"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/blazickjp/arxiv-mcp-server",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "c5ac437860b3ace41d0eb0a635240fdfa1b043f7a8a3233ac7d85c9aea59d233",
+      "bytes": 130862
+    }
+  ],
+  "permissions": {
+    "network": true,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runtime": "python",
+    "command": "arxiv-mcp-server",
+    "package": {
+      "name": "arxiv-mcp-server",
+      "version": "0.7.3"
+    },
+    "args": [
+      "--storage-path",
+      "${data}/papers"
+    ],
+    "tools": {
+      "download_paper": {
+        "readOnly": true
+      },
+      "get_paper_latex": {
+        "readOnly": true
+      },
+      "list_paper_latex_sections": {
+        "readOnly": true
+      },
+      "get_paper_latex_section": {
+        "readOnly": true
+      },
+      "check_alerts": {
+        "readOnly": true
+      },
+      "reindex": {
+        "access": "auto"
+      },
+      "watch_topic": {
+        "access": "auto"
+      },
+      "unwatch_topic": {
+        "access": "ask"
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "stsQ8pAwr4xSHwexw0tz4XcdSrN9XKxZVpASdex1S1tc5se7LJFfIZVdOnA9ZN6UpvZZ2ByD3veRn8d7cXzcCA=="
+  }
+}

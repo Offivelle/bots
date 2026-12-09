@@ -1,0 +1,17 @@
+[
+  {
+    "id": "house-blend",
+    "name": "House Blend",
+    "notes": "Hazelnut, caramel, an easy everyday cup",
+    "sizes": [{ "grams": 250, "price": 12.5 }, { "grams": 1000, "price": 42 }]
+  },
+  {
+    "id": "autumn-blend",
+    "name": "Autumn Blend",
+    "notes": "Fig, cocoa, a soft and round finish",
+    "season": "autumn",
+    "until": "2026-11-30",
+    "page": "pages/autumn-blend.html",
+    "sizes": [{ "grams": 250, "price": 15.5 }, { "grams": 1000, "price": 52 }]
+  }
+]

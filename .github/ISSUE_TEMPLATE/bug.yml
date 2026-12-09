@@ -1,0 +1,66 @@
+name: Bug report
+description: Something does not work, or works differently from what the app says.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Plain words are fine: you do not need to know the technical side.
+        **Never paste keys, passwords or sign-in links here.** For a security problem, use the Security tab instead.
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do?
+      description: The steps, one per line, from opening the app.
+      placeholder: |
+        1. I opened the app and asked my CEO to …
+        2. I pressed …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+      description: A screenshot helps more than anything. You can drag one in here.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Mac (Apple silicon)
+        - Mac (Intel)
+        - Windows
+        - Ubuntu
+        - Other Linux
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings → About shows it.
+      placeholder: "0.2.0"
+  - type: dropdown
+    id: brain
+    attributes:
+      label: Which AI were the bots using?
+      multiple: true
+      options:
+        - Claude (my Claude plan)
+        - ChatGPT (my ChatGPT plan)
+        - A free model on my computer
+        - An API key
+        - Not sure
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: In the app, Help → "Report a problem" can make a file with details (it shows you what is in it first). You can attach it here.

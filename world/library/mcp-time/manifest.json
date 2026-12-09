@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "offivelle.mcp.time",
+  "name": "Time zones",
+  "version": "2026.8.18",
+  "kind": "mcp",
+  "summary": "The current time anywhere, and converting times between time zones.",
+  "description": "The official MCP time server. It only reads the clock: nothing to set up, no internet.",
+  "category": "Everyday",
+  "publisher": {
+    "name": "Model Context Protocol (Anthropic and contributors)",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time"
+  },
+  "license": "Apache-2.0 AND MIT",
+  "homepage": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "requirements.txt",
+      "sha256": "5ae1d5298e93a107415b1d2542175908d57a827b0f3d6f316241c533e0fbb16c",
+      "bytes": 40934
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runtime": "python",
+    "command": "mcp-server-time",
+    "package": {
+      "name": "mcp-server-time",
+      "version": "2026.8.18"
+    },
+    "tools": {
+      "get_current_time": {
+        "readOnly": true
+      },
+      "convert_time": {
+        "readOnly": true
+      }
+    }
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "sFF7B0zWM+5pC/cjw9VbFyf8wQspi0+4R7ePEO9i9E3FyULKPl4iVW1RveC+2LnXrzqQtmleGlESSWI6DTsICQ=="
+  }
+}

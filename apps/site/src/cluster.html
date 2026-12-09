@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<!--head-->
+    <title>Offivelle Cluster — free AI on your own Macs</title>
+    <meta
+      name="description"
+      content="Run AI privately on the Macs you already own: one Mac, or several linked by a cable working as one. Free, no account."
+    />
+    <meta property="og:title" content="Offivelle Cluster" />
+    <meta property="og:url" content="{{url}}/cluster.html" />
+  </head>
+  <body>
+<!--nav-->
+    <main class="page wrap prose">
+      <p class="eyebrow"><a href="index.html">Offivelle</a></p>
+      <img class="product-icon" src="media/offivelle-cluster-icon.svg" alt="" width="96" height="96" />
+      <h1>Offivelle Cluster</h1>
+      <p class="section-lead" style="margin-left: 0">
+        Run AI privately on the Macs you already own: one Mac, or several linked by a cable working as one.
+      </p>
+
+      <h2>What it does</h2>
+      <ul>
+        <li>
+          Chat, writing, coding, reading pictures and making them, all on your Macs, with no account or
+          subscription.
+        </li>
+        <li>Picks models from Hugging Face that fit your Mac, and shows how fast they will run.</li>
+        <li>
+          Link Macs with a Thunderbolt cable to run models too big for one. It includes the first open-source
+          fast-link (RDMA) unlock for Thunderbolt 4 Macs (experimental).
+        </li>
+        <li>Opens in your browser, with a menu-bar icon.</li>
+        <li>
+          Your chats and files stay on your Macs, unless you switch on web search or a cloud model (web search
+          sends the search words out).
+        </li>
+      </ul>
+
+      <h2>Your team's brain in Offivelle Bots</h2>
+      <p>
+        In <a href="bots.html">Offivelle Bots</a>, Offivelle Cluster is one of the AIs your team can think with,
+        next to ChatGPT, Claude and Ollama. Bots finds it by itself, and installs it with one click if it isn't
+        there. Then your CEO and team work for free, on your own Macs.
+      </p>
+
+      <h2>What you need</h2>
+      <ul>
+        <li>
+          <b>A Mac with an Apple chip</b> (M1 or newer) and <b>macOS 14 Sonoma or newer</b>. It does not run on
+          Intel Macs, Windows or Linux.
+        </li>
+        <li>
+          Memory decides which models fit: 16 GB runs small models; 24 GB or more for medium ones. Several Macs
+          together run bigger ones.
+        </li>
+        <li>Models come from Hugging Face, so it needs a country where Hugging Face is reachable.</li>
+      </ul>
+
+      <h2>Open source</h2>
+      <p>Open source under AGPL-3.0. A commercial licence is available for companies.</p>
+
+      <h2>Get it</h2>
+      <!--if:clusterInstall-->
+      <p>
+        In one line, in Terminal. It installs into your own folders and starts by itself (about 4 GB to download,
+        5–15 minutes):
+      </p>
+      <div class="command">
+        <pre data-command>curl -fsSL {{url}}/cluster/install.sh | sh</pre>
+        <button type="button" class="btn small" data-copy>Copy</button>
+      </div>
+      <p>Or let Offivelle Bots install it: choose <b>Offivelle Cluster</b> when it asks which AI to use.</p>
+      <!--else-->
+      <div class="note">
+        <b>Offivelle Cluster is being built.</b> The download comes here when it is ready; Offivelle Bots will then
+        install it with one click. Nothing here is a promise of a date.
+      </div>
+      <p>
+        Meanwhile, <a href="bots.html">Offivelle Bots</a> already works with free models on your own computer
+        through Ollama: it checks what your computer can run and sets one up for you.
+      </p>
+      <!--end-->
+      <!--if:clusterDocs-->
+      <p><a href="{{clusterDocs}}">Offivelle Cluster's documentation</a></p>
+      <!--end-->
+    </main>
+<!--footer-->
+    <script src="site.js"></script>
+  </body>
+</html>

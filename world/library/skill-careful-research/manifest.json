@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "offivelle.skill-careful-research",
+  "name": "Careful research",
+  "version": "1.0.0",
+  "kind": "skill",
+  "summary": "Research a question on the web and report only what the sources support, with where each fact comes from.",
+  "description": "Research a question on the web and report only what the sources support, with where each fact comes from. Use for market, competitor, price and \"is it true that\" questions, and whenever a wrong number would cost the owner money.",
+  "category": "Research",
+  "publisher": {
+    "name": "Offivelle",
+    "url": "https://github.com/Offivelle/bots"
+  },
+  "license": "Apache-2.0",
+  "source": {
+    "type": "inline"
+  },
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "5726d55fd219f1cfe228917e6120f6538fd7a3d7846252c009d66f8b45dd5a9d",
+      "bytes": 1766
+    }
+  ],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "path": "."
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "bZ+30VqoH8YCbpjh8rugmfO6/FEchp0+kMi+TIDb0y9X++V+Z2962QwpKpCde8FaTkywH0she79w+rVRV7c1CA=="
+  }
+}

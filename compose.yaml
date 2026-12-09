@@ -1,0 +1,22 @@
+# Offivelle Bots on your own server. Guide: docs/cloud.md
+services:
+  offivelle:
+    build: .
+    image: offivelle:local
+    container_name: offivelle
+    restart: unless-stopped
+    # Shares the server's network so Offivelle Bots stays on 127.0.0.1 (never on a public port).
+    # `tailscale serve` on the server makes it reachable from your own devices only.
+    network_mode: host
+    environment:
+      # Your server's Tailscale name, e.g. offivelle.tail1234.ts.net (from `tailscale serve status`).
+      OFFIVELLE_ALLOWED_HOSTS: ${OFFIVELLE_ALLOWED_HOSTS:-}
+    volumes:
+      # Everything that must survive updates: the world, the vault, and your CLI sign-ins.
+      - owner-home:/home/owner
+    # Automations run in a bubblewrap box, which Docker's default seccomp profile blocks.
+    # Uncomment to allow it (the container still has no extra capabilities):
+    # security_opt:
+    #   - seccomp=unconfined
+volumes:
+  owner-home:

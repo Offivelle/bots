@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#121419" />
+    <!-- On a phone: add to the home screen and it opens like an app (sw.js, Settings → Phone). -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Offivelle Bots" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Offivelle Bots</title>
+    <!-- The app icon in miniature: a lit gold doorway, someone standing in it, on night glass. -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'><defs><linearGradient id='fn' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%232b313d'/><stop offset='1' stop-color='%230f1116'/></linearGradient><linearGradient id='fg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%23ffe09a'/><stop offset='.55' stop-color='%23f2bd57'/><stop offset='1' stop-color='%23d98e2f'/></linearGradient><linearGradient id='fs' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%23f2bd57' stop-opacity='.55'/><stop offset='1' stop-color='%23f2bd57' stop-opacity='0'/></linearGradient></defs><rect width='1024' height='1024' rx='230' fill='url(%23fn)'/><polygon points='375,776 649,776 860,969 164,969' fill='url(%23fs)'/><path d='M353 776V398a159 159 0 0 1 318 0V776Z' fill='%232c313c'/><path d='M378 776V398a134 134 0 0 1 268 0V776Z' fill='url(%23fg)'/><circle cx='512' cy='579' r='32' fill='%231a1d24'/><path d='M467 776V666a45 45 0 0 1 90 0V776Z' fill='%231a1d24'/></svg>" />
+    <style>
+      /* Shown the instant the page opens, until the office is ready (hud/Loader.tsx takes over). */
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: grid;
+        place-items: center;
+        background: #121419;
+        color: #c9ced8;
+        font: 650 13px/1 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+        letter-spacing: 0.12em;
+      }
+      #splash div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+      }
+      :root[data-splash="light"] #splash {
+        background: #eef0f4;
+        color: #3a3f4a;
+      }
+      #splash p {
+        max-width: 340px;
+        margin: 0;
+        font-weight: 450;
+        line-height: 1.5;
+        letter-spacing: 0;
+        text-align: center;
+      }
+      #splash button {
+        padding: 9px 18px;
+        border: 0;
+        border-radius: 10px;
+        color: #1a1d24;
+        background: #f2bd57;
+        font: inherit;
+        letter-spacing: 0;
+        cursor: pointer;
+      }
+    </style>
+    <script>
+      // Match the splash to the owner's light or dark choice (Settings → Appearance).
+      try {
+        const s = JSON.parse(localStorage.getItem('mw-settings') || '{}');
+        const light = s.mode === 'light' || (s.mode === 'auto' && matchMedia('(prefers-color-scheme: light)').matches);
+        if (light) document.documentElement.dataset.splash = 'light';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="splash" aria-hidden="true">
+      <div>
+        <svg width="64" height="64" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="spn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b313d"/><stop offset="1" stop-color="#0f1116"/></linearGradient><linearGradient id="spg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe09a"/><stop offset=".55" stop-color="#f2bd57"/><stop offset="1" stop-color="#d98e2f"/></linearGradient><linearGradient id="sps" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2bd57" stop-opacity=".55"/><stop offset="1" stop-color="#f2bd57" stop-opacity="0"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="url(#spn)"/><polygon points="375,776 649,776 860,969 164,969" fill="url(#sps)"/><path d="M353 776V398a159 159 0 0 1 318 0V776Z" fill="#2c313c"/><path d="M378 776V398a134 134 0 0 1 268 0V776Z" fill="url(#spg)"/><circle cx="512" cy="579" r="32" fill="#1a1d24"/><path d="M467 776V666a45 45 0 0 1 90 0V776Z" fill="#1a1d24"/></svg>
+        Offivelle Bots
+      </div>
+    </div>
+    <div id="root"></div>
+    <script>
+      // If the app never takes over (a file failed to load, an error before the first screen),
+      // say so and offer a way out instead of showing the logo forever.
+      setTimeout(() => {
+        const splash = document.getElementById('splash');
+        const box = splash && splash.querySelector('div');
+        if (!box) return; // the app is showing
+        splash.removeAttribute('aria-hidden');
+        splash.setAttribute('role', 'alert');
+        const note = document.createElement('p');
+        note.textContent = 'This is taking too long to open. Your team keeps working in the background.';
+        const again = document.createElement('button');
+        again.type = 'button';
+        again.textContent = 'Try again';
+        again.onclick = () => location.reload();
+        box.append(note, again);
+      }, 20000);
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

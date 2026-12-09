@@ -1,0 +1,56 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  "files": {
+    "includes": [
+      "**",
+      "!**/node_modules",
+      "!**/dist",
+      "!**/dist-demo",
+      "!**/dist-site",
+      "!research",
+      "!docs/shots",
+      "!apps/desktop/stage",
+      "!apps/desktop/release",
+      "!apps/desktop/native/voice/.deps",
+      "!apps/desktop/native/voice/.build",
+      "!.claude",
+      "!.remember",
+      "!graphify-out",
+      "!e2e/.results",
+      "!playwright-report",
+      "!apps/desktop/build/AppIcon.icon",
+      "!apps/web/src/ui/brands.generated.ts",
+      "!apps/web/public/assets/basis",
+      "!world/models/catalog.json",
+      "!world/library"
+    ]
+  },
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 110
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single",
+      "semicolons": "always"
+    }
+  },
+  "linter": {
+    "rules": {
+      "preset": "recommended"
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["apps/web/src/world/**"],
+      "linter": {
+        "rules": {
+          "a11y": {
+            "noStaticElementInteractions": "off"
+          }
+        }
+      }
+    }
+  ]
+}

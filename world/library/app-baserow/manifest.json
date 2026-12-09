@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "offivelle.app.baserow",
+  "name": "Baserow tables",
+  "version": "2.3.4",
+  "kind": "app",
+  "summary": "Spreadsheet-style databases for your team: tables, forms, views — like Airtable, on your Mac.",
+  "description": "Baserow: build databases as easily as spreadsheets — tables, linked records, forms, kanban and calendar views. It runs on this Mac in its own small Linux machine (Apple's container tool; it brings its own database), with its data in its folder. The core is MIT; the image also carries Baserow's paid features, which stay locked without their license.",
+  "category": "Data",
+  "caution": "New in Offivelle: it runs with Apple's container tool, which wasn't on the Mac it was checked on — if it doesn't start, tell us.",
+  "publisher": {
+    "name": "Baserow",
+    "url": "https://gitlab.com/baserow/baserow"
+  },
+  "license": "MIT AND LicenseRef-Baserow-Premium",
+  "homepage": "https://gitlab.com/baserow/baserow",
+  "source": {
+    "type": "oci",
+    "image": "docker.io/baserow/baserow",
+    "digest": "sha256:97e1818daf5dd64a0a8f7069db4199c2a79b9234cff450b60d97fc99b8c4ab39"
+  },
+  "files": [],
+  "permissions": {
+    "network": false,
+    "files": [],
+    "shell": false,
+    "connectors": []
+  },
+  "options": [],
+  "spec": {
+    "runs": "container",
+    "container": {
+      "port": 80,
+      "env": {
+        "BASEROW_PUBLIC_URL": "${url}"
+      },
+      "volumes": [
+        {
+          "name": "baserow",
+          "target": "/baserow/data"
+        }
+      ],
+      "memory": "4G",
+      "cpus": 2
+    },
+    "health": "/api/_health/",
+    "startSeconds": 600,
+    "idleMinutes": 60
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "hXJ0rpOeBrWEC5W4NVGswUP7TLrHpnLVZX6fC8DQpx4=",
+    "value": "J45NefmM/7IHhNlJ9Z9HZDQN+XVRFqXKRizww/eRjhd7PfXjBRIlPW7COfy/0HAZS4iTSrD0LHBYx6O8ef/FCg=="
+  }
+}

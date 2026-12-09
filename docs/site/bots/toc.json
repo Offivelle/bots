@@ -1,0 +1,94 @@
+{
+  "about": "Offivelle Bots' documentation: the sections and pages in order. Each page is docs/site/bots/<slug>.md, published at /docs/bots/<slug>.html (apps/site/docs.ts). A page's title is its first # heading.",
+  "title": "Offivelle Bots",
+  "sections": [
+    {
+      "title": "Get started",
+      "pages": ["welcome", "install-mac", "install-windows", "install-ubuntu", "first-run-setup"]
+    },
+    {
+      "title": "Your team",
+      "pages": ["office-and-chat", "your-ceo", "hiring", "giving-work", "approvals", "watching-work"]
+    },
+    {
+      "title": "Brains",
+      "pages": [
+        "choosing-an-ai",
+        "chatgpt",
+        "claude-plan",
+        "ollama",
+        "offivelle-cluster",
+        "models-and-limits"
+      ]
+    },
+    {
+      "title": "Hands",
+      "pages": ["abilities", "bot-computers", "projects-and-git", "web-browser"]
+    },
+    {
+      "title": "Apps and connectors",
+      "pages": ["connecting-apps", "composio", "email", "calendar", "telegram"]
+    },
+    {
+      "title": "Library",
+      "pages": ["library", "skills", "programs", "installed-apps"]
+    },
+    {
+      "title": "Automations",
+      "pages": ["automations", "webhooks", "schedules"]
+    },
+    {
+      "title": "Passwords",
+      "pages": ["saved-logins", "signing-in-safely"]
+    },
+    {
+      "title": "Phone",
+      "pages": ["phone", "phone-approvals"]
+    },
+    {
+      "title": "People and sharing",
+      "pages": ["team-members", "devices"]
+    },
+    {
+      "title": "Make it yours",
+      "pages": ["looks", "voices", "languages", "settings"]
+    },
+    {
+      "title": "Several companies",
+      "pages": ["companies-and-projects", "pausing-projects"]
+    },
+    {
+      "title": "Safety",
+      "pages": ["kill-switch", "risky-actions", "spending-limits", "prompt-injection"]
+    },
+    {
+      "title": "Data and privacy",
+      "pages": ["your-data", "vault-and-memory", "backups", "usage-and-crash-reports"]
+    },
+    {
+      "title": "Import",
+      "pages": ["import-chats", "import-other-apps"]
+    },
+    {
+      "title": "Troubleshooting",
+      "pages": ["troubleshooting", "report-a-problem"]
+    },
+    {
+      "title": "Reference",
+      "pages": ["shortcuts", "glossary", "faq"]
+    },
+    {
+      "title": "For developers",
+      "pages": [
+        "build-from-source",
+        "architecture",
+        "run-the-daemon",
+        "environment-variables",
+        "cli",
+        "library-format",
+        "automations-helper",
+        "contributing"
+      ]
+    }
+  ]
+}

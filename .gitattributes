@@ -1,0 +1,32 @@
+# Every text file keeps its line endings as they are in the repository (LF), on every system.
+# On Windows git would otherwise hand out CRLF, and then the files of Library items no longer
+# match the fingerprints in their manifests ("does not match its hash").
+* text=auto eol=lf
+
+# Never touched: pictures, models, fonts, archives.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.icns binary
+*.glb binary
+*.ktx2 binary
+*.hdr binary
+*.woff2 binary
+*.mp4 binary
+*.zip binary
+*.tgz binary
+*.gz binary
+*.db binary
+
+# Not part of the public copy (`pnpm public:export`, which uses `git archive`): internal research,
+# launch drafts, early screenshots, and the notes behind the comparison pages.
+research/ export-ignore
+docs/shots/ export-ignore
+docs/compare-notes/ export-ignore
+docs/bugs/ export-ignore
+docs/applications.md export-ignore
+launch/*.md export-ignore
+launch/github/ export-ignore

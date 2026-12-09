@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" data-scene="1">
+  <head>
+<!--head-->
+    <title>Offivelle Bots — watch what your AI team is really doing</title>
+    <meta
+      name="description"
+      content="A free, open-source app that runs a team of AI agents on your own computer and shows every step in plain words — on your own ChatGPT or Claude plan. Nothing risky happens without your OK."
+    />
+    <meta property="og:title" content="Offivelle Bots — watch what your AI team is really doing" />
+    <meta
+      property="og:description"
+      content="AI agents that do real work for your business on your own computer, with every step in plain words. Your own ChatGPT or Claude plan. Nothing risky without your OK."
+    />
+    <meta property="og:url" content="{{url}}/bots.html" />
+  </head>
+  <body class="home">
+<!--nav-->
+    <!-- The office behind the words: a picture first, then the live office (office/page-*.js) fades in. -->
+    <div class="office" aria-hidden="true">
+      <picture class="still" data-still="1">
+        <source media="(prefers-color-scheme: light) and (max-aspect-ratio: 4/5), (prefers-color-scheme: light) and (max-width: 600px)" srcset="media/scene-1-light-tall.webp" />
+        <source media="(max-aspect-ratio: 4/5), (max-width: 600px)" srcset="media/scene-1-dark-tall.webp" />
+        <source media="(prefers-color-scheme: light)" srcset="media/scene-1-light-wide.webp" />
+        <img src="media/scene-1-dark-wide.webp" alt="" fetchpriority="high" decoding="async" />
+      </picture>
+      <div class="still" data-still="2" style="--dw: url(media/scene-2-dark-wide.webp); --lw: url(media/scene-2-light-wide.webp); --dt: url(media/scene-2-dark-tall.webp); --lt: url(media/scene-2-light-tall.webp)"></div>
+      <div class="still" data-still="3" style="--dw: url(media/scene-3-dark-wide.webp); --lw: url(media/scene-3-light-wide.webp); --dt: url(media/scene-3-dark-tall.webp); --lt: url(media/scene-3-light-tall.webp)"></div>
+      <div class="still" data-still="4" style="--dw: url(media/scene-4-dark-wide.webp); --lw: url(media/scene-4-light-wide.webp); --dt: url(media/scene-4-dark-tall.webp); --lt: url(media/scene-4-light-tall.webp)"></div>
+      <div class="still" data-still="5" style="--dw: url(media/scene-5-dark-wide.webp); --lw: url(media/scene-5-light-wide.webp); --dt: url(media/scene-5-dark-tall.webp); --lt: url(media/scene-5-light-tall.webp)"></div>
+      <div class="still" data-still="6" style="--dw: url(media/scene-6-dark-wide.webp); --lw: url(media/scene-6-light-wide.webp); --dt: url(media/scene-6-dark-tall.webp); --lt: url(media/scene-6-light-tall.webp)"></div>
+      <div class="still" data-still="7" style="--dw: url(media/scene-7-dark-wide.webp); --lw: url(media/scene-7-light-wide.webp); --dt: url(media/scene-7-dark-tall.webp); --lt: url(media/scene-7-light-tall.webp)"></div>
+      <div class="still" data-still="8" style="--dw: url(media/scene-8-dark-wide.webp); --lw: url(media/scene-8-light-wide.webp); --dt: url(media/scene-8-dark-tall.webp); --lt: url(media/scene-8-light-tall.webp)"></div>
+      <div class="live" id="office" data-people="{{people}}" data-sky="{{sky}}"></div>
+
+      <!-- Scene 6: the office is a window on your Mac, locked. -->
+      <div class="mac">
+        <div class="mac-window">
+          <div class="mac-bar"><i></i><i></i><i></i><span>Offivelle Bots — Northwind Coffee</span></div>
+        </div>
+        <div class="mac-lock">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /><circle cx="12" cy="15.5" r="1.2" fill="currentColor" stroke="none" /></svg>
+        </div>
+      </div>
+
+      <!--
+        Scene 7: your phone's lock screen. A request arrives as Offivelle Bots' own notification, as the
+        app sends it (apps/daemon/src/push.ts, apps/web/public/sw.js). The buttons on the notification
+        show on Android and in Telegram; on an iPhone, tapping it opens the request in Offivelle Bots. So the
+        panel says "Approve with a tap", which is true on both.
+      -->
+      <div class="phone">
+        <div class="phone-screen">
+          <p class="phone-clock">9:41</p>
+          <p class="phone-date">Tuesday 6 October</p>
+          <div class="phone-notes">
+            <div class="push push-new" data-request data-state="waiting">
+              <p class="push-app"><img src="favicon.svg" alt="" width="16" height="16" /> Offivelle Bots <span>now</span></p>
+              <p class="push-title">
+                <span class="push-asking"><span data-name>Noor</span> needs your OK</span><span class="push-done">Approved</span>
+              </p>
+              <p class="push-body" data-title>Noor wants to send replies to 6 customers</p>
+              <div class="push-actions">
+                <span class="push-act">Approve<i class="phone-tap"></i></span>
+                <span class="push-act">Deny</span>
+              </div>
+            </div>
+            <div class="push">
+              <p class="push-app"><img src="favicon.svg" alt="" width="16" height="16" /> Offivelle Bots <span>2h ago</span></p>
+              <p class="push-title">Ava asks</p>
+              <p class="push-body">
+                Should the launch email go to all 2,140 subscribers, or only people who ordered in the last 6 months?
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="rail" aria-label="Scenes">
+      <a href="#arrival"><span class="sr">Your AI team</span></a>
+      <a href="#ceo"><span class="sr">Your CEO</span></a>
+      <a href="#team"><span class="sr">The team</span></a>
+      <a href="#work"><span class="sr">Real work</span></a>
+      <a href="#approve-scene"><span class="sr">Nothing risky without you</span></a>
+      <a href="#mac"><span class="sr">Your computer, your data</span></a>
+      <a href="#phone"><span class="sr">In your pocket</span></a>
+      <a href="#join"><span class="sr">Download</span></a>
+    </nav>
+
+    <main>
+      <div class="scenes">
+        <section class="scene" id="arrival" aria-labelledby="arrival-h">
+          <div class="panel glass">
+            <h1 id="arrival-h">Watch what your AI team is really doing.</h1>
+            <p>
+              Offivelle Bots runs a team of AI agents on your own computer. They research, write, code and answer
+              customers for your business, and every step is shown in plain words while it happens.
+            </p>
+            <div class="cta">
+              <a class="btn gold" href="download.html" data-cta>Download — free</a>
+              <a class="btn" href="#ceo">See how it works</a>
+            </div>
+            <p class="fine"><!--if:windows-->For Mac, Ubuntu and Windows (beta). Open source.<!--else-->For macOS 13 or later, on Apple silicon and Intel Macs. Windows and Ubuntu versions are being tested.<!--end--></p>
+          </div>
+        </section>
+
+        <section class="scene" id="ceo" aria-labelledby="ceo-h">
+          <div class="panel glass">
+            <h2 id="ceo-h">Give one goal. Your CEO plans it and hands it out.</h2>
+            <p>
+              Tell Mia, the CEO, what you need. She splits it into tasks and gives each one to the right
+              person, then tells you when it’s done.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene" id="team" aria-labelledby="team-h">
+          <div class="panel glass">
+            <h2 id="team-h">A real team, not a chat window.</h2>
+            <p>
+              Everyone has a role, a desk and a name. What they say to each other floats over their heads, so
+              you always know who is doing what.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene" id="work" aria-labelledby="work-h">
+          <div class="panel glass">
+            <h2 id="work-h">Every step, in plain words, while it happens.</h2>
+            <p>
+              Open any bot’s Screen: its plan ticks off, each step is one plain sentence, and the page or document
+              it is making is right there. Every job ends with a receipt, and one click undoes it.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene" id="approve-scene" aria-labelledby="approve-h">
+          <div class="panel glass">
+            <h2 id="approve-h">Sending, paying, publishing: it waits for your OK.</h2>
+            <p>Anything risky waits at the front desk until you approve it. Try it:</p>
+            <div class="request" data-request data-state="waiting">
+              <p class="request-who" data-role>Software Engineer</p>
+              <p class="request-what"><b data-name>Sam</b> <span data-what>wants to publish the new Autumn Blend page on your shop</span>.</p>
+              <p class="request-why">“<span data-why>The Autumn Blend page is ready and tested: 250 g and 1 kg bags, with photos and tasting notes.</span>”</p>
+              <button type="button" class="btn gold glow" id="approve">Approve</button>
+              <p class="request-done" role="status">Approved. Back to work.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="scene" id="mac" aria-labelledby="mac-h">
+          <div class="panel glass">
+            <h2 id="mac-h">Your company stays on your computer. Your AI plan, no extra bills.</h2>
+            <p>
+              Files, messages and company memory stay on your computer. Your agents run on the ChatGPT or Claude
+              plan you already have, or on free models on your computer.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene" id="phone" aria-labelledby="phone-h">
+          <div class="panel glass">
+            <h2 id="phone-h">Check, approve and talk from your phone.</h2>
+            <p>
+              Requests, questions and finished work arrive as notifications. Approve with a tap, and open
+              Offivelle Bots on your phone to talk to your team.
+            </p>
+          </div>
+        </section>
+
+        <section class="scene" id="join" aria-labelledby="join-h">
+          <div class="panel glass">
+            <h2 id="join-h">Meet your new team.</h2>
+            <p>Free and open source. Bring your own ChatGPT or Claude plan.</p>
+            <div class="cta">
+              <a class="btn gold" href="download.html" data-cta>Download — free</a>
+              <!--if:demo--><a class="btn" href="{{demo}}">Try it in your browser</a><!--end-->
+            </div>
+            <!--if:install-->
+            <p class="fine">Or paste this into Terminal:</p>
+            <div class="command">
+              <pre data-command>curl -fsSL {{url}}/install | sh</pre>
+              <button type="button" class="btn small" data-copy>Copy</button>
+            </div>
+            <!--end-->
+            <!--if:windows--><!--else--><p class="fine">Windows and Ubuntu versions are being tested.</p><!--end-->
+          </div>
+        </section>
+      </div>
+
+      <div class="after">
+        <section class="plain" id="screen" aria-labelledby="screen-h">
+          <div class="wrap narrow">
+            <h2 id="screen-h">See what each bot is really doing</h2>
+            <p class="section-lead">
+              You don’t need to read code to follow along. Every bot has a Screen: the plan it ticks off, each step
+              in a plain sentence, and the thing it is making, live. “Explain simply” tells you what it just did.
+            </p>
+            <img
+              class="screen-shot"
+              src="media/screen.jpg"
+              width="1600"
+              height="900"
+              loading="lazy"
+              alt="A bot’s Screen: its plan with every point ticked, its steps in plain words, and the shop page it built"
+            />
+          </div>
+        </section>
+        <section class="plain" id="compare-teaser" aria-labelledby="compare-h">
+          <div class="wrap narrow">
+            <h2 id="compare-h">How Offivelle Bots compares</h2>
+            <p class="section-lead">
+              Side by side with the AI agents people ask us about, with a source for every fact and a plain word on
+              where each one is the better pick.
+            </p>
+            <div class="chips">
+            {{compareLinks}}
+            </div>
+            <p><a class="more" href="compare.html">See the full comparison</a></p>
+          </div>
+        </section>
+
+        <section class="plain" id="privacy" aria-labelledby="privacy-h">
+          <div class="wrap narrow">
+            <h2 id="privacy-h">Private by design</h2>
+            <p class="section-lead">
+              Offivelle Bots runs on your computer. Your messages, files, company memory, passwords and keys stay there.
+              Your agents’ prompts go only to the AI you chose, or nowhere with a model on your computer. Anonymous usage
+              counts are off unless you turn them on.
+            </p>
+            <p><a class="more" href="privacy.html">Read exactly what is sent</a></p>
+          </div>
+        </section>
+
+        <section class="plain" id="faq" aria-labelledby="faq-h">
+          <div class="wrap narrow">
+            <h2 id="faq-h">Questions</h2>
+            <div class="faq">
+              <details>
+                <summary>Is Offivelle Bots free?</summary>
+                <p>
+                  Yes, the app is free and open source. Your agents use your own AI plan (ChatGPT or Claude), or
+                  free models that run on your computer.
+                </p>
+              </details>
+              <details>
+                <summary>Do I need to know how to code?</summary>
+                <p>
+                  No. Everything is set up inside the app. Your agents can write code if you want them to — in
+                  their own folder, and nothing goes live without your OK.
+                </p>
+              </details>
+              <details>
+                <summary>Is my data private?</summary>
+                <p>
+                  Your company, messages, files and memory stay on your computer. Your agents' prompts go to the AI
+                  you chose (or nowhere, with a local model). Anonymous usage counts are off unless you turn them
+                  on. <a href="privacy.html">Read exactly what is sent.</a>
+                </p>
+              </details>
+              <details>
+                <summary>Does it work while I'm away?</summary>
+                <p>
+                  Yes, while your computer is on: tasks keep going, automations run on schedule, and you can check in,
+                  approve or pause from your phone through Telegram.
+                </p>
+              </details>
+              <details>
+                <summary>Which Macs does it run on?</summary>
+                <p>Macs with macOS 13 Ventura or later — Apple silicon and Intel. A Windows version is coming.</p>
+              </details>
+              <details>
+                <summary>Is the office on this page real?</summary>
+                <p>
+                  Yes: it is Offivelle Bots’ own office, playing a day at Northwind Coffee, a sample company. Nobody’s
+                  real data is in it.
+                </p>
+              </details>
+              <!--if:github-->
+              <details>
+                <summary>Is it open source?</summary>
+                <p>Yes. The app's code is on <a href="{{github}}">GitHub</a> under the Apache-2.0 license.</p>
+              </details>
+              <!--end-->
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+<!--footer-->
+    <script src="site.js"></script>
+    {{officeScript}}
+  </body>
+</html>
